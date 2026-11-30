@@ -142,6 +142,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <a href="#main" className="skip-link">Skip to content</a>
         <MotionProvider>
           <CursorGlow />
           <LenisProvider>{children}</LenisProvider>

@@ -50,11 +50,11 @@ const crmRight = [
 ];
 
 const tools = [
-  { label: "CMA Engine", desc: "Score every comp", anchor: "cma" },
-  { label: "Market Intel", desc: "Read every ZIP", anchor: "market-insights" },
-  { label: "Koqi AI", desc: "Coach every move", anchor: "ai" },
-  { label: "CRM", desc: "Own every relationship", anchor: "crm" },
-  { label: "Campaigns", desc: "Reach every seller", anchor: "campaigns" },
+  { label: "Koqi AI", desc: "Prepares the next step", anchor: "ai" },
+  { label: "CMA", desc: "A price you can defend", anchor: "cma" },
+  { label: "Market", desc: "Know the neighborhood", anchor: "market-insights" },
+  { label: "CRM", desc: "Every client, in context", anchor: "crm" },
+  { label: "Campaigns", desc: "Outreach worth opening", anchor: "campaigns" },
 ];
 
 function ToolMap() {
@@ -68,7 +68,7 @@ function ToolMap() {
 
   return (
     <motion.div
-      initial={{ opacity: 0 }}
+      initial={false}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.8, delay: 0.3 }}
       className="relative mx-auto aspect-square w-full max-w-[380px]"
@@ -87,13 +87,13 @@ function ToolMap() {
         <motion.a
           key={tool.anchor}
           href={`#${tool.anchor}`}
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.5 + i * 0.08, ease }}
           className="group absolute -translate-x-1/2 -translate-y-1/2 text-center"
           style={pts[i]}
         >
-          <span className="block font-display text-[15px] text-white/50 transition-colors group-hover:text-white md:text-[19px]">
+          <span className="block font-display text-[15px] text-white/85 transition-colors group-hover:text-accent md:text-[19px]">
             {tool.label}
           </span>
           <span className="mt-1 block text-[11px] text-white/20 transition-colors group-hover:text-accent md:text-xs">
@@ -109,7 +109,7 @@ export default function SolutionsPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         {/* Hero */}
         <section className="relative overflow-hidden bg-[#0A0A0A] px-6 pb-24 pt-40 md:pb-32 md:pt-32">
           <div
@@ -125,30 +125,30 @@ export default function SolutionsPage() {
             <div className="grid items-center gap-16 md:grid-cols-2">
               <div>
                 <motion.h1
-                  initial={{ opacity: 0, scale: 0.92, filter: "blur(8px)" }}
+                  initial={{ scale: 0.92, filter: "blur(8px)" }}
                   animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
                   transition={{ duration: 1, ease }}
                   className="font-display text-[40px] leading-[1.08] text-white sm:text-6xl md:text-[72px]"
                 >
-                  Five tools that
+                  One conversation.
                   <br />
-                  talk to each other.
+                  Everything behind it.
                 </motion.h1>
 
                 <motion.p
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3, ease }}
                   className="mt-8 max-w-xl text-xl leading-relaxed text-white/50"
                 >
-                  CMA engine. Market intelligence. AI coaching.
-                  CRM and prospecting. Campaigns that convert. Each one is
-                  sharp alone. Together, they compound.
+                  Your CMAs, clients, market and outreach live in one place, and
+                  Koqi AI works across all of it. Ask for what you need. The
+                  work arrives prepared, for you to approve.
                 </motion.p>
               </div>
 
               <motion.div
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >

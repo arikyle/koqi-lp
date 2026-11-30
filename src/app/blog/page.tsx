@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Nav } from "@/components/Nav";
 import { getAllPosts, getAllCategories } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -25,24 +26,10 @@ export default function BlogPage() {
 
   return (
     <div className="min-h-screen bg-stone-bg">
-      <header className="border-b border-stone-200 px-6 py-6">
-        <nav className="mx-auto flex max-w-4xl items-center justify-between">
-          <Link
-            href="/"
-            className="font-display text-xl text-accent transition-opacity hover:opacity-80"
-          >
-            Koqi
-          </Link>
-          <Link
-            href="/"
-            className="text-sm text-muted transition-colors hover:text-ink"
-          >
-            &larr; Back to home
-          </Link>
-        </nav>
-      </header>
+      <Nav initialTone="light" />
+      <div className="h-24" aria-hidden="true" />
 
-      <main className="mx-auto max-w-4xl px-6 py-16">
+      <main id="main" className="mx-auto max-w-4xl px-6 py-16">
         <h1 className="font-display text-4xl text-ink md:text-5xl">
           The Koqi Blog
         </h1>

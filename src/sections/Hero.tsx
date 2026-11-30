@@ -40,10 +40,12 @@ export function Hero() {
   const contentOpacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches && videoRef.current) {
-      videoRef.current.pause();
-    }
+    const video = videoRef.current;
+    if (!video || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const start = () => video.play().catch(() => {});
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => window.removeEventListener("load", start);
   }, []);
 
   return (
@@ -54,7 +56,7 @@ export function Hero() {
       >
         <video
           ref={videoRef}
-          autoPlay
+          preload="none"
           muted
           loop
           playsInline
@@ -76,7 +78,7 @@ export function Hero() {
         style={{ y: contentY, opacity: contentOpacity }}
       >
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.15, ease: headlineEase }}
           className="text-xs font-medium uppercase tracking-[0.2em] text-white/50"
@@ -88,7 +90,7 @@ export function Hero() {
           {headlines.map((line, i) => (
             <motion.span
               key={i}
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
@@ -103,7 +105,7 @@ export function Hero() {
         </h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.9, ease: headlineEase }}
           className="max-w-[520px] text-lg leading-relaxed text-white/90"
@@ -115,7 +117,7 @@ export function Hero() {
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.1, ease: headlineEase }}
           className="mt-2 flex flex-col items-start gap-4 sm:flex-row sm:items-center"
@@ -129,7 +131,7 @@ export function Hero() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 1.3, ease: headlineEase }}
           className="mt-8 text-sm text-white/60"
@@ -139,7 +141,7 @@ export function Hero() {
       </motion.div>
 
       <motion.div
-        initial={{ opacity: 0 }}
+        initial={false}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 1.4 }}
       >

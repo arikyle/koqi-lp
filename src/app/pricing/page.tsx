@@ -43,7 +43,7 @@ export default function PricingPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         <section
           ref={heroRef}
           className="relative flex min-h-[70vh] items-center justify-center overflow-hidden bg-[#0A0A0A] px-6"
@@ -62,7 +62,7 @@ export default function PricingPage() {
             className="relative z-10 mx-auto max-w-3xl text-center"
           >
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease }}
               className="font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
@@ -73,7 +73,7 @@ export default function PricingPage() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2, ease }}
               className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-white/60"

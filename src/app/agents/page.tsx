@@ -61,7 +61,7 @@ export default function AgentsPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         {/* Hero */}
         <section
           ref={heroRef}
@@ -81,16 +81,16 @@ export default function AgentsPage() {
             className="relative z-10 mx-auto max-w-4xl text-center"
           >
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease }}
               className="text-xs font-medium uppercase tracking-[0.25em] text-accent"
             >
-              AI-native platform for real estate agents
+              The AI workspace for real estate agents
             </motion.p>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease }}
               className="mt-6 font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
@@ -103,20 +103,20 @@ export default function AgentsPage() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3, ease }}
               className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-white/60"
             >
-              Koqi is the AI operating system that measures your pricing
-              accuracy, coaches you on your blind spots, and builds a
-              reputation your competitors can&apos;t fake. Every CMA you
-              run makes you better. Every insight makes you faster. The
-              AI doesn&apos;t replace your instinct. It sharpens it.
+              Koqi prepares your day, builds the CMA with you, and keeps a
+              record that proves you price homes right. Every CMA you run
+              makes you better. Every morning starts with the work already
+              done. The AI doesn&apos;t replace your instinct. It sharpens
+              it.
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.5, ease }}
               className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center"

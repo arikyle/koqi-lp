@@ -1,7 +1,7 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/sections/Hero";
 import { Tension } from "@/sections/Tension";
-import { Platform } from "@/sections/Platform";
+import { Conversation } from "@/sections/Conversation";
 import { CMA } from "@/sections/CMA";
 import { AICoach } from "@/sections/AICoach";
 import { ACCSScore } from "@/sections/ACCSScore";
@@ -22,7 +22,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Tension />
-        <Platform />
+        <Conversation />
         <AICoach />
         <CMA />
         <FollowUpBoss />
