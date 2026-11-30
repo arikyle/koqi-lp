@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
+      // The consumer page is off for now; old links land on the homepage.
+      { source: "/consumers", destination: "/", permanent: false },
     ];
   },
 };

@@ -90,7 +90,6 @@ export function FinalCTA() {
           <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-muted">
             <a href="/solutions" className="hover:text-accent transition-colors">Solutions</a>
             <a href="/brokerages" className="hover:text-accent transition-colors">Brokerages</a>
-            <a href="/consumers" className="hover:text-accent transition-colors">Consumers</a>
             <a href="/blog" className="hover:text-accent transition-colors">Blog</a>
             <a href="#faq" className="hover:text-accent transition-colors">FAQ</a>
             <a href="https://app.koqi.ai/privacy" className="hover:text-accent transition-colors">Privacy</a>

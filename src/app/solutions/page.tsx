@@ -570,12 +570,6 @@ export default function SolutionsPage() {
                 Brokerages
               </Link>
               <Link
-                href="/consumers"
-                className="text-sm text-muted transition-colors hover:text-accent"
-              >
-                Consumers
-              </Link>
-              <Link
                 href="/solutions"
                 className="text-sm text-accent transition-colors"
               >

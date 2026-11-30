@@ -373,7 +373,6 @@ export default function BrokeragesPage() {
               <Link href="/" className="text-sm font-medium text-white/70 hover:text-accent transition-colors">koqi.ai</Link>
               <Link href="/agents" className="text-sm text-white/40 hover:text-accent transition-colors">Agents</Link>
               <Link href="/brokerages" className="text-sm text-accent transition-colors">Brokerages</Link>
-              <Link href="/consumers" className="text-sm text-white/40 hover:text-accent transition-colors">Consumers</Link>
             </div>
             <p className="text-xs text-white/30">&copy; {new Date().getFullYear()} Koqi. All rights reserved.</p>
           </div>

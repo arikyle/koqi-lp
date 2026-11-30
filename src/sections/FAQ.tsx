@@ -42,17 +42,12 @@ const faqs = [
   {
     question: "Is Koqi free to use?",
     answer:
-      "Koqi is completely free during the public beta. Your ACCS score starts building from day one, so early access members get a head start on establishing their performance profile. Post-launch pricing will be role-based, with separate tiers for individual agents, brokerages, and consumers.",
+      "Koqi is completely free during the public beta. Your ACCS score starts building from day one, so early access members get a head start on establishing their performance profile. Post-launch pricing will be role-based, with separate tiers for individual agents and brokerages.",
   },
   {
     question: "How does Koqi help brokerages?",
     answer:
       "Koqi gives brokerages visibility into agent pricing skill, not only deal volume. Track ACCS trends across your team, identify coaching opportunities before they become attrition, and build a recruiting pitch backed by performance data your competitors can't match.",
-  },
-  {
-    question: "How is Koqi different from Zillow or Redfin for consumers?",
-    answer:
-      "Zillow and Redfin are advertising platforms that connect you with agents who pay for placement. On Koqi no agent pays to appear. You see what the home is worth first, with an honest range, and the agent second.",
   },
   {
     question: "What markets does Koqi cover?",

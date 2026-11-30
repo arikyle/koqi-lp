@@ -29,12 +29,7 @@ const tiers = [
     name: "Brokerages",
     description: "Team ACCS tracking, coaching signals, recruiting data, and roster-wide performance visibility.",
     status: "Contact us",
-  },
-  {
-    name: "Consumers",
-    description: "Agent matching by verified skill, property valuations with confidence bands, and taste-based search.",
-    status: "Coming soon",
-  },
+  }
 ];
 
 export default function PricingPage() {
@@ -138,10 +133,10 @@ export default function PricingPage() {
               transition={{ duration: 0.6, delay: 0.1, ease }}
               className="mx-auto mt-4 max-w-lg text-center text-lg text-white/50"
             >
-              Separate tiers for agents, brokerages, and consumers. Details coming.
+              Separate tiers for agents and brokerages. Details coming.
             </motion.p>
 
-            <div className="mt-16 grid gap-8 md:grid-cols-3">
+            <div className="mt-16 grid gap-8 md:grid-cols-2">
               {tiers.map((tier, i) => (
                 <motion.div
                   key={i}
@@ -206,7 +201,6 @@ export default function PricingPage() {
               <Link href="/" className="text-sm font-medium text-ink hover:text-accent transition-colors">koqi.ai</Link>
               <Link href="/agents" className="text-sm text-muted hover:text-accent transition-colors">Agents</Link>
               <Link href="/brokerages" className="text-sm text-muted hover:text-accent transition-colors">Brokerages</Link>
-              <Link href="/consumers" className="text-sm text-muted hover:text-accent transition-colors">Consumers</Link>
               <Link href="/cma-tool" className="text-sm text-muted hover:text-accent transition-colors">CMA Tool</Link>
               <Link href="/pricing" className="text-sm text-accent transition-colors">Pricing</Link>
             </div>

@@ -6,7 +6,6 @@ import Link from "next/link";
 const navLinks = [
   { href: "/agents", label: "Agents" },
   { href: "/brokerages", label: "Brokerages" },
-  { href: "/consumers", label: "Consumers" },
   { href: "/solutions", label: "Solutions" },
   { href: "/pricing", label: "Pricing" },
 ];
