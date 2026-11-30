@@ -5,11 +5,11 @@ import { Platform } from "@/sections/Platform";
 import { CMA } from "@/sections/CMA";
 import { AICoach } from "@/sections/AICoach";
 import { ACCSScore } from "@/sections/ACCSScore";
-import { Rewards } from "@/sections/Rewards";
+
 import { FollowUpBoss } from "@/sections/FollowUpBoss";
 import { Territory } from "@/sections/Territory";
 import { Brokerage } from "@/sections/Brokerage";
-import { Consumer } from "@/sections/Consumer";
+
 import { Proof } from "@/sections/Proof";
 import { HowItWorks } from "@/sections/HowItWorks";
 import { FAQ } from "@/sections/FAQ";
@@ -23,15 +23,13 @@ export default function Home() {
         <Hero />
         <Tension />
         <Platform />
-        <CMA />
         <AICoach />
-        <ACCSScore />
-        <Rewards />
+        <CMA />
         <FollowUpBoss />
         <Territory />
-        <Brokerage />
-        <Consumer />
+        <ACCSScore />
         <Proof />
+        <Brokerage />
         <HowItWorks />
         <FAQ />
         <FinalCTA />

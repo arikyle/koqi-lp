@@ -15,7 +15,7 @@ const valueProps = [
     number: "01",
     title: "AI that learns how you work",
     description:
-      "Koqi watches your pricing patterns across every CMA, every market, every property type. It finds the gaps you can't see yourself. The neighborhoods where you over-correct. The price bands where your confidence drifts. Then it tells you, plainly, before your next listing appointment.",
+      "Koqi sees your pricing across every CMA you run and finds the gaps you can't see yourself. Then it tells you, plainly, before your next listing appointment.",
   },
   {
     number: "02",
@@ -39,13 +39,13 @@ const valueProps = [
     number: "05",
     title: "A CRM that prospects for you",
     description:
-      "Connect Follow Up Boss or Lofty and your pipeline flows in automatically. Import property owner lists, build farm areas by ZIP, and let the AI score seller opportunities across your territory. When a prospect is ready, promote them to your CRM with one tap. The AI reads your full pipeline and tells you where to focus.",
+      "Connect Follow Up Boss or Lofty and your pipeline flows in automatically. Draw a farm area, see the people in it, and let Koqi AI draft the first conversation. It reads your full pipeline and tells you where to focus.",
   },
   {
     number: "06",
     title: "Campaigns that prove you know the neighborhood",
     description:
-      "Build audiences from your prospecting database and let the AI draft personalized outreach backed by real property data and market conditions. Send through Gmail or export for direct mail. Every campaign includes compliance checks and holdout measurement so you know what works.",
+      "Koqi AI drafts outreach that reads like you did the homework, because it did: real homes, real market conditions, your voice. Send through your own Gmail. Unsubscribes are always honoured.",
   },
 ];
 
@@ -202,7 +202,7 @@ export default function AgentsPage() {
                   ACCS measures the five dimensions that actually predict
                   success: pricing accuracy, confidence calibration, local
                   specialization, property type expertise, and consistency.
-                  In real time. Always decaying. Impossible to coast on.
+                  Always current. Impossible to coast on.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/55">
                   The agents who score highest aren&apos;t always the ones
@@ -210,10 +210,9 @@ export default function AgentsPage() {
                   best. And now, for the first time, that&apos;s provable.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/55">
-                  Every CMA you run feeds into your score. The AI tracks
-                  your accuracy over time, across markets, across property
-                  types. Your score doesn&apos;t just measure you. It
-                  teaches you where to improve.
+                  Every CMA you run feeds into your score. Koqi tracks how your pricing holds up over time. Your score
+                  doesn&apos;t just measure you. It shows you where to
+                  improve.
                 </p>
               </motion.div>
             </div>
@@ -455,11 +454,10 @@ export default function AgentsPage() {
               transition={{ duration: 0.6, delay: 0.2, ease }}
               className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-white/55"
             >
-              Consumers will soon be matched with agents based on verified
-              performance data. The agents who build their score now, who
-              let the AI coach them, who run CMAs consistently, who treat
-              every deal as training data, will be the ones who get matched
-              first.
+              Sellers are starting to ask for proof, not promises. The
+              agents who build their record now, who run CMAs consistently
+              and show up prepared, will be the ones holding it when it
+              counts.
             </motion.p>
 
             <motion.div

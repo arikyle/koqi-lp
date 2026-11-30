@@ -9,20 +9,20 @@ import { MagneticButton } from "@/components/MagneticButton";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const included = [
-  "ACCS scoring across all five dimensions",
+  "Your ACCS score, built from verified sales",
   "Unlimited CMA reports with live market data",
   "AI coach with CRM and MLS access",
   "Follow Up Boss and Lofty integration",
-  "Prospecting database with seller scoring",
-  "AI-drafted campaigns with compliance built in",
-  "GPS-verified pricing estimates",
+  "Farm areas and prospecting",
+  "AI-drafted campaigns you review before sending",
+  "Pricing estimates scored against real sales",
   "ZIP-level territory intelligence",
 ];
 
 const tiers = [
   {
     name: "Agents",
-    description: "Performance scoring, CMA tool, AI coaching, prospecting, campaigns, and GPS-verified pricing estimates.",
+    description: "Performance scoring, CMA tool, Koqi AI, prospecting, campaigns, and pricing estimates.",
     status: "Free during beta",
   },
   {

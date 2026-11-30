@@ -546,7 +546,7 @@ In real estate, confidence calibration is the difference between an agent who gi
 
 When you submit a pricing estimate through Koqi's Estimate-to-Earn system, you also indicate your confidence level. After the property sells, Koqi compares your confidence to your accuracy.
 
-Over time, Koqi builds a calibration curve for each agent, a visual map of how well your confidence tracks with reality. This becomes one of the five dimensions that feed your ACCS score.
+Over time, Koqi builds a calibration curve for each agent, a visual map of how well your confidence tracks with reality. This feeds your ACCS score.
 
 ## Can You Improve Calibration?
 
@@ -618,7 +618,7 @@ Generic coaching can't make these distinctions. Data-driven coaching can.
 
 ## How Koqi's AI Coaching Works
 
-Koqi's AI coaching module analyzes your ACCS data across all five dimensions and delivers personalized recommendations based on your actual performance patterns.
+Koqi's AI coaching module reads your ACCS record and delivers personalized recommendations based on your actual performance patterns.
 
 **Pattern recognition.** The AI identifies systematic biases in your estimates. Maybe you consistently overprice properties above $1M. Maybe you're sharp on single-family homes but lose accuracy on condos. These patterns become coaching inputs.
 

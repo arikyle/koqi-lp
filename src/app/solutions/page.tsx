@@ -171,7 +171,7 @@ export default function SolutionsPage() {
                 CMA Engine
               </p>
               <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                A CMA that gets smarter every time a home closes.
+                A CMA you can defend in the living room.
               </h2>
               <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-ink/70">
                 Most CMA tools hand you comps and walk away. Koqi walks you
@@ -235,10 +235,9 @@ export default function SolutionsPage() {
               transition={{ duration: 0.6, ease }}
               className="max-w-[640px] text-lg leading-relaxed text-ink/60"
             >
-              Every comp gets a similarity score. Adjustments show dollar
-              amounts. The report includes confidence bands and three pricing
-              scenarios (conservative, market, aspirational) with expected
-              days on market for each. Share it as a live link or export a
+              Every comp shows why it is there. Every adjustment is in dollars
+              a seller can follow. The report gives an honest range and
+              pricing positions for the conversation. Share it as a live link or export a
               polished PDF with your branding on every page.
             </motion.p>
           </div>
@@ -324,17 +323,16 @@ export default function SolutionsPage() {
                   Koqi AI
                 </p>
                 <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[56px] md:leading-[1.1]">
-                  An AI that doesn&apos;t summarize. It thinks.
+                  One thing worth your time today. Already prepared.
                 </h2>
                 <p className="mt-8 text-xl leading-relaxed text-ink/70">
-                  Ask it to analyze a ZIP and it pulls active listings, scores
-                  negotiation pressure, finds the new listings worth noting,
-                  and tells you which of your hot contacts might be shopping
-                  there. It reads your CRM, your CMAs, and live MLS data.
+                  Ask about a neighborhood and Koqi AI brings the listings worth
+                  noting and the clients of yours who might care. It works
+                  from your contacts, your CMAs, and live MLS data.
                   You review everything before it ships.
                 </p>
                 <p className="mt-6 text-base leading-relaxed text-ink/40">
-                  Every data access is verified, authorized, and logged.
+                  Nothing leaves your account without your approval.
                 </p>
               </motion.div>
 
@@ -434,9 +432,8 @@ export default function SolutionsPage() {
               className="max-w-[640px] text-lg leading-relaxed text-white/40"
             >
               The AI reads your full pipeline: prospects, contacts, deals, and
-              live market data. Ask which neighborhood to prospect next and it
-              cross-references your accuracy scores with seller signals to show
-              you where you&apos;ll win.
+              live market data. Ask where to prospect next and it shows you where
+              you&apos;ll win.
             </motion.p>
           </div>
         </section>
@@ -472,11 +469,11 @@ export default function SolutionsPage() {
                 },
                 {
                   title: "Audience builder",
-                  body: "Filter your prospecting database by ZIP, property type, equity estimate, or ownership duration. Build targeted audiences and the AI tailors the message to each segment.",
+                  body: "Choose a farm area or a list and Koqi AI tailors the message to the people in it.",
                 },
                 {
-                  title: "Compliance and measurement",
-                  body: "CAN-SPAM and DNC checks built in. Holdout groups on every campaign so you can measure lift. Send through your connected Gmail or export for direct mail. You know what works because you measured it.",
+                  title: "Sent as you, reviewed by you",
+                  body: "Campaigns go out through your own connected Gmail after you review them. Unsubscribes are always honoured.",
                 },
               ].map((item, i) => (
                 <motion.div

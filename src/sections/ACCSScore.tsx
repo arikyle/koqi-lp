@@ -6,11 +6,10 @@ import { ACCSRing } from "@/components/ACCSRing";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const dimensions = [
-  { label: "Pricing accuracy" },
-  { label: "Confidence calibration" },
-  { label: "Local expertise" },
-  { label: "Property type mastery" },
-  { label: "Consistency over time" },
+  { label: "Built from your real pricing record" },
+  { label: "Checked against verified sale prices" },
+  { label: "Current, because it moves as you work" },
+  { label: "Yours to show any seller" },
 ];
 
 export function ACCSScore() {
@@ -25,16 +24,15 @@ export function ACCSScore() {
             transition={{ duration: 0.8, ease }}
           >
             <h2 className="font-display text-[28px] leading-snug text-ink sm:text-4xl md:text-[48px] md:leading-tight">
-              One score. Five dimensions. Zero ways to fake it.
+              One score that proves you price homes right.
             </h2>
             <p className="mt-2 text-xs text-muted/60">Patent pending</p>
 
             <div className="mt-8 space-y-4 text-lg leading-relaxed text-ink/80">
               <p>
-                ACCS measures what actually makes a great agent: pricing accuracy,
-                confidence calibration, local expertise, property-type mastery,
-                and consistency over time. It&apos;s computed from verified outcomes,
-                updates as you work, and can&apos;t be bought.
+                Every agent says they know the market. ACCS shows it. It is
+                built from how your pricing holds up against verified sales,
+                it stays current as you work, and it can&apos;t be bought.
               </p>
               <p className="font-medium text-ink">
                 Put it in your listing presentation and watch what it does in the room.

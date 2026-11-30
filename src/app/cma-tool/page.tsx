@@ -11,7 +11,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const differentiators = [
   {
     title: "Live market data",
-    body: "Appreciation rates and comp scoring pulled from current sales, not quarterly snapshots.",
+    body: "Built on current sales in your market, not a table someone updated last quarter.",
   },
   {
     title: "Accuracy builds over time",
@@ -148,13 +148,13 @@ export default function CMAToolPage() {
                   Intelligent comp selection
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-white/60">
-                  Koqi surfaces comps ranked by relevance: recency, similarity,
-                  and local market patterns. You pick the ones that fit. Koqi
-                  flags outliers before they skew your valuation.
+                  Koqi brings the sales that truly compare to the subject home.
+                  You pick the ones that fit. Koqi flags the ones that would
+                  skew your number before they do.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/60">
-                  Each comp card shows a relevance score, selection rationale,
-                  and applied adjustments with dollar amounts.
+                  Each comp shows why it is there and what it adds or takes away,
+                  in dollars a seller can follow.
                 </p>
               </motion.div>
 
@@ -205,9 +205,9 @@ export default function CMAToolPage() {
                   Market-aware adjustments
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-muted">
-                  Hyperlocal data for your ZIP: months of supply, absorption rate,
-                  sale-to-list ratio, median $/sqft, and days on market. With
-                  12-month trend charts so you see where the market is heading.
+                  The market around the home, in plain view: supply, pace, what
+                  homes are selling for against their list price, and where the
+                  trend is heading.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-muted">
                   Your adjustments reflect what the market is doing right now,

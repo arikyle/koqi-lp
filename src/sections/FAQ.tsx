@@ -12,12 +12,12 @@ const faqs = [
   {
     question: "What is the ACCS score?",
     answer:
-      "ACCS stands for Agent Competency & Calibration Score. It combines five dimensions: pricing accuracy, confidence calibration, local specialization, property type expertise, and engagement consistency. Your score always reflects current form. It decays with inactivity, so it can't be gamed or inflated by past performance alone.",
+      "ACCS stands for Agent Competency & Calibration Score. It is one number built from how your pricing holds up against verified sale prices. It reflects your current form, not a result from years ago, and it cannot be bought or inflated. Agents use it in listing presentations as proof they price homes right.",
   },
   {
     question: "What is the CMA tool?",
     answer:
-      "Koqi's CMA (Comparative Market Analysis) walks you through property valuation step by step: subject property lookup, comp selection, adjustments, risk assessment, and pricing scenarios. It uses live market data, scores comps by relevance, and feeds each CMA into your ACCS accuracy record. You get more precise each time you use it.",
+      "Koqi's CMA (Comparative Market Analysis) walks you from the subject property to a client-ready report: comparable sales from live MLS data, your read of the home, a value you can explain, and pricing positions for the conversation. Share it as a live link or a branded PDF. Each finished CMA also builds your pricing record.",
   },
   {
     question: "Which CRMs does Koqi integrate with?",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "How do pricing estimates work?",
     answer:
-      "You submit GPS-verified pricing estimates on real properties listed in your market. After the property sells, Koqi compares your estimate to the final sale price. Every estimate builds your accuracy record and sharpens your ACCS score. It turns the work you already do into deliberate practice.",
+      "You give your price opinion on real homes in your market. When a home sells, Koqi compares your call to the sale price and adds it to your record. It turns work you already do into practice, and into proof.",
   },
   {
     question: "Is Koqi free to use?",
@@ -52,7 +52,7 @@ const faqs = [
   {
     question: "How is Koqi different from Zillow or Redfin for consumers?",
     answer:
-      "Zillow and Redfin are advertising platforms that connect you with agents who pay for placement. Koqi matches you with agents based on verified performance data: pricing accuracy, local expertise, and property type specialization. No agent pays to appear. Valuations include confidence bands and expandable methodology. You see the data first, the agent second.",
+      "Zillow and Redfin are advertising platforms that connect you with agents who pay for placement. On Koqi no agent pays to appear. You see what the home is worth first, with an honest range, and the agent second.",
   },
   {
     question: "What markets does Koqi cover?",

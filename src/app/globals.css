@@ -27,6 +27,8 @@ body {
   background: var(--color-stone-bg);
   color: var(--color-ink);
   font-family: var(--font-body), system-ui, sans-serif;
+  /* Tilted phone frames and wide rows must not make phones scroll sideways. */
+  overflow-x: clip;
 }
 
 .hero-gradient {

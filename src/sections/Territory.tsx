@@ -29,18 +29,18 @@ export function Territory() {
           className="text-center"
         >
           <h2 className="font-display text-[28px] leading-snug text-ink sm:text-4xl md:text-[48px] md:leading-tight">
-            Know your ZIP better than anyone selling in it.
+            Find your next client before they call someone else.
           </h2>
 
           <p className="mx-auto mt-8 max-w-[640px] text-lg leading-relaxed text-ink/80">
-            Multi-year sales history, price-per-foot trends, and ZIP-level
-            performance turn &ldquo;I know this area&rdquo; into something you
-            can show a seller. See where you&apos;re strongest, where you&apos;re
-            gaining ground, and where to plant your flag next.
+            Draw the neighborhood you want to own. Koqi keeps its market
+            report current, shows you the people in it, and drafts the
+            outreach for you to review. &ldquo;I know this area&rdquo; becomes
+            something you can show a seller.
           </p>
 
           <p className="mt-4 text-lg font-medium text-ink">
-            Draw a farm area and Koqi shows you who to reach first.
+            Your farm, your market, your next conversation. In one place.
           </p>
         </motion.div>
 

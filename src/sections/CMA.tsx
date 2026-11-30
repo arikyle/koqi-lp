@@ -24,12 +24,12 @@ const rightScreens = [
 
 const features = [
   {
-    title: "Comp scoring that thinks like an appraiser",
-    body: "Comps ranked by likeness, recency, and market movement, not just distance.",
+    title: "Comps chosen the way you would choose them",
+    body: "Koqi brings the sales that truly compare and shows why each one is there. Keep them, swap them, add your own.",
   },
   {
-    title: "Adjustments you control",
-    body: "Change a condition rating or an adjustment and the estimate recomputes through the full model, never a shortcut.",
+    title: "Your judgment stays in charge",
+    body: "Change your read of the home or any adjustment and the whole report follows. The number is always one you can explain.",
   },
   {
     title: "Client-ready in minutes",
