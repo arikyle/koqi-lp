@@ -8,23 +8,23 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const callouts = [
   {
     label: "Does real work",
-    desc: "Drafts CMAs, pulls comps, summarizes your pipeline, preps listing appointments.",
+    desc: "Preps the meeting, drafts the follow-up, builds the collection and starts the CMA.",
   },
   {
     label: "Grounded in your data",
-    desc: "Every answer draws on your actual CRM records and live MLS data, never a guess.",
+    desc: "Every answer draws on your own contacts, deals and notes, plus live MLS data.",
   },
   {
-    label: "Permissioned by design",
-    desc: "Every data access is verified, authorized, and logged.",
+    label: "Nothing goes out without you",
+    desc: "Emails, texts and invites wait as drafts in Tasks until you approve them.",
   },
 ];
 
 const aiScreens = [
-  { src: "/media/screen-ai-listings.png", alt: "Koqi AI surfacing new listings with coaching angle" },
-  { src: "/media/screen-ai-analysis.png", alt: "Koqi AI market snapshot for 90403" },
-  { src: "/media/screen-ai-working.png", alt: "Koqi AI crunching market stats" },
-  { src: "/media/screen-ai-home.png", alt: "Koqi AI command center with ACCS score" },
+  { src: "/media/app-koqi-chat.png", alt: "Koqi AI greeting the agent with the one thing worth their time today" },
+  { src: "/media/app-today.png", alt: "Today view with the next step: prepare for the Smith buyers meeting" },
+  { src: "/media/app-tasks.png", alt: "Tasks list with a drafted follow-up waiting for the agent's approval" },
+  { src: "/media/app-make.png", alt: "Make folders holding saved CMAs, presentations, collections, campaigns and client drafts" },
 ];
 
 export function AICoach() {
@@ -39,7 +39,7 @@ export function AICoach() {
             transition={{ duration: 0.6, ease }}
           >
             <h2 className="font-display text-[28px] leading-snug text-ink sm:text-4xl md:text-[48px] md:leading-tight">
-              An AI that doesn&apos;t just answer. It does the work.
+              One thing worth your time today. Already prepared.
             </h2>
 
             <div className="mt-8 space-y-4 text-lg leading-relaxed text-ink/80">

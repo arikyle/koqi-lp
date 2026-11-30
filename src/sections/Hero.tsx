@@ -9,9 +9,8 @@ import { AppStoreBadge } from "@/components/AppStoreBadge";
 const headlineEase = [0.22, 1, 0.36, 1] as const;
 
 const headlines = [
-  { text: "The agents who price it right", className: "text-[32px] sm:text-5xl md:text-7xl" },
-  { text: "don’t guess.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
-  { text: "They know.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
+  { text: "Clients, comps and follow-ups.", className: "text-[32px] sm:text-5xl md:text-7xl" },
+  { text: "One conversation.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
 ];
 
 function FilmGrain() {
@@ -82,7 +81,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.15, ease: headlineEase }}
           className="text-xs font-medium uppercase tracking-[0.2em] text-white/50"
         >
-          The performance OS for real estate
+          The AI workspace for real estate agents
         </motion.p>
 
         <div className="flex flex-col gap-0">
@@ -109,9 +108,10 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.9, ease: headlineEase }}
           className="max-w-[520px] text-lg leading-relaxed text-white/90"
         >
-          Koqi is the AI-powered operating system for your real estate business.
-          A CMA engine that learns from every closing. A score that proves your
-          accuracy. An AI that knows your pipeline and does the work.
+          Koqi puts your CMAs, contacts, listings and pipeline in one place, with
+          Koqi AI working beside you. It tells you the one thing worth your time
+          today, drafts the work, and waits for your approval before anything
+          goes out.
         </motion.p>
 
         <motion.div

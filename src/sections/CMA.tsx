@@ -12,6 +12,7 @@ const centerScreens = [
 ];
 
 const leftScreens = [
+  { src: "/media/app-cma-reports.png", alt: "CMA Reports list showing four reports, three marked as needing review before sharing" },
   { src: "/media/screen-cma-property.png", alt: "CMA property entry showing 538 14th Street with MLS photo and details" },
   { src: "/media/screen-cma-market-context.png", alt: "ZIP 90402 market evidence with active supply and market data coverage" },
 ];
@@ -55,14 +56,14 @@ export function CMA() {
           </span>
 
           <h2 className="mt-6 font-display text-[28px] leading-snug text-white sm:text-4xl md:text-[48px] md:leading-tight">
-            A CMA that gets smarter every time a home closes.
+            A CMA you can defend in the living room.
           </h2>
 
           <p className="mt-6 max-w-[640px] text-lg leading-relaxed text-white/60">
-            Koqi&apos;s valuation engine scores every comp, checks itself
-            against verified sale prices, and recalibrates as your market moves.
-            You&apos;re not running reports. You&apos;re training a model on
-            your own judgment.
+            Koqi&apos;s valuation engine scores every comp against the subject
+            home, then asks for your read. Rate the condition, adjust a comp,
+            set your price, and the report rebuilds around your judgment.
+            Every figure a seller sees traces back to a sale.
           </p>
         </motion.div>
 

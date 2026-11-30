@@ -51,7 +51,7 @@ export function FinalCTA() {
           transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
           className="relative mt-6 max-w-md text-center text-lg leading-relaxed text-white/60"
         >
-          Run a CMA. Your estimate scores automatically. See what your accuracy actually looks like.
+          Run a CMA, bring your contacts, and let Koqi tell you what is worth your time tomorrow morning.
         </motion.p>
 
         <motion.div

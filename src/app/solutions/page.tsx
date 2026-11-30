@@ -33,20 +33,20 @@ const marketRight = [
 ];
 
 const aiScreens = [
-  { src: "/media/screen-ai-listings.png", alt: "AI surfacing new listings with coaching" },
-  { src: "/media/screen-ai-analysis.png", alt: "AI market snapshot analysis" },
-  { src: "/media/screen-ai-working.png", alt: "AI processing market data" },
-  { src: "/media/screen-ai-home.png", alt: "AI command center" },
+  { src: "/media/app-koqi-chat.png", alt: "Koqi AI with the one thing worth your time today" },
+  { src: "/media/app-today.png", alt: "Today view with your next step" },
+  { src: "/media/app-tasks.png", alt: "Tasks waiting for your approval" },
+  { src: "/media/app-make.png", alt: "Saved work folders" },
 ];
 
 const crmLeft = [
-  { src: "/media/screen-crm-contacts.png", alt: "CRM contacts list" },
-  { src: "/media/screen-crm-leads.png", alt: "CRM leads pipeline" },
+  { src: "/media/app-contacts.png", alt: "CRM contacts list" },
+  { src: "/media/app-leads.png", alt: "CRM leads pipeline" },
 ];
 const crmRight = [
-  { src: "/media/screen-crm-ai-deals.png", alt: "AI reviewing deals" },
-  { src: "/media/screen-crm-deal.png", alt: "Deal detail view" },
-  { src: "/media/screen-crm-contact-detail.png", alt: "Contact profile" },
+  { src: "/media/app-pipeline.png", alt: "Deal pipeline by stage" },
+  { src: "/media/app-notifications.png", alt: "Notifications for new leads and opened reports" },
+  { src: "/media/app-contact.png", alt: "Contact profile" },
 ];
 
 const tools = [

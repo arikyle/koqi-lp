@@ -6,11 +6,13 @@ import { IPhoneFrame } from "@/components/IPhoneFrame";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const leftScreens = [
+  { src: "/media/app-farm-areas.png", alt: "Farm areas: draw the neighborhood you want to prospect on an aerial map" },
   { src: "/media/screen-market-perspective.png", alt: "Market geography showing perspective signal by ZIP with heat map overlay" },
   { src: "/media/screen-market-negotiation.png", alt: "Market geography showing negotiation pressure by ZIP" },
 ];
 
 const rightScreens = [
+  { src: "/media/app-find-business.png", alt: "Find new business: choose a farm area or the agent network to see its people" },
   { src: "/media/screen-market-decision.png", alt: "Decision brief showing buyer leverage score of 60 with market statistics" },
   { src: "/media/screen-market-price-detail.png", alt: "Price context showing housing mix breakdown by property type" },
 ];
@@ -38,7 +40,7 @@ export function Territory() {
           </p>
 
           <p className="mt-4 text-lg font-medium text-ink">
-            Your scoreboard. Updated with every closing.
+            Draw a farm area and Koqi shows you who to reach first.
           </p>
         </motion.div>
 

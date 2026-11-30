@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is Koqi and how does it work?",
     answer:
-      "Koqi is the AI-powered operating system for real estate. Your CRM stores your business. Koqi runs it. It measures pricing accuracy, market knowledge, and confidence calibration, distills them into one score called ACCS, and connects everything through an AI that works across your pipeline, your estimates, and live MLS data.",
+      "Koqi is a workspace for real estate agents. Your CMAs, contacts, leads, deals, listings and client collections live in one place, and Koqi AI works across all of it. Each day it points you to the one thing worth your time, prepares the work, and waits for your approval before anything is sent. Your pricing accuracy builds into one score called ACCS.",
   },
   {
     question: "What is the ACCS score?",
@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "Which CRMs does Koqi integrate with?",
     answer:
-      "Koqi integrates with Follow Up Boss and Lofty. Contacts, deals, notes, and call logs sync automatically. When you run a CMA, Koqi matches the client to your existing contacts and links or creates deals on the fly. More integrations are coming.",
+      "Koqi connects to Follow Up Boss and Lofty. Contacts, deals, notes, and call logs sync into Koqi on a schedule, one way: Koqi never writes back to your CRM. You can also connect Google, Google Calendar and Microsoft for email and scheduling. More integrations are coming.",
   },
   {
     question: "Can I put my own branding on CMA reports?",
@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "What does Koqi AI do?",
     answer:
-      "Koqi AI has permissioned access to your contacts, deals, and MLS data. It drafts CMAs, pulls comps, summarizes your pipeline, and preps listing appointments. Every answer draws on your actual CRM records and live MLS data. You review everything before it ships. All data access is verified, authorized, and logged.",
+      "Koqi AI works from your contacts, deals, notes and live MLS data. It preps meetings, drafts follow-ups, builds client collections and starts CMAs. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
   },
   {
     question: "How do pricing estimates work?",

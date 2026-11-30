@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const steps = [
-  "Create your account and connect your MLS.",
+  "Create your account and choose your MLS.",
   "Run a CMA on a property you know well. Check the engine against your gut.",
-  "Submit an estimate. Your ACCS starts building the moment it closes.",
-  "Connect Follow Up Boss or Lofty and let the AI learn your pipeline. Optional, but this is where it gets fun.",
+  "Connect Follow Up Boss or Lofty and your contacts come with you.",
+  "Open Koqi each morning. It tells you the one thing worth your time and has the work ready.",
 ];
 
 export function HowItWorks() {
@@ -22,7 +22,7 @@ export function HowItWorks() {
           transition={{ duration: 0.6, ease }}
           className="font-display text-[28px] leading-snug text-white sm:text-4xl md:text-[48px] md:leading-tight"
         >
-          From download to your first score in under ten minutes.
+          From download to your first CMA in one sitting.
         </motion.h2>
 
         <div className="mx-auto mt-16 max-w-md text-left">

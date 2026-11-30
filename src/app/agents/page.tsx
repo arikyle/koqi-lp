@@ -338,9 +338,9 @@ export default function AgentsPage() {
                 },
                 {
                   screens: [
-                    { src: "/media/screen-ai-listings.png", alt: "AI surfacing new listings" },
-                    { src: "/media/screen-ai-analysis.png", alt: "AI market analysis" },
-                    { src: "/media/screen-ai-working.png", alt: "AI processing data" },
+                    { src: "/media/app-koqi-chat.png", alt: "Koqi AI with the one thing worth your time today" },
+                    { src: "/media/app-today.png", alt: "Today view with your next step" },
+                    { src: "/media/app-tasks.png", alt: "Tasks waiting for your approval" },
                   ],
                   label: "AI Coaching & Insights",
                   interval: 3500,
