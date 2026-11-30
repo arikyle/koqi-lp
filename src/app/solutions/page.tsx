@@ -10,51 +10,51 @@ import { AppStoreBadge } from "@/components/AppStoreBadge";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const cmaCenter = [
-  { src: "/media/screen-cma-report.png", alt: "CMA report cover" },
-  { src: "/media/screen-cma-estimate.png", alt: "Estimated market value" },
-  { src: "/media/screen-cma-comp-detail.png", alt: "Comp detail with adjustments" },
+  { src: "/media/screen-cma-report.webp", alt: "CMA report cover" },
+  { src: "/media/screen-cma-estimate.webp", alt: "Estimated market value" },
+  { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
 ];
 const cmaLeft = [
-  { src: "/media/screen-cma-property.png", alt: "Property entry" },
-  { src: "/media/screen-cma-market-context.png", alt: "Market context data" },
+  { src: "/media/screen-cma-property.webp", alt: "Property entry" },
+  { src: "/media/screen-cma-market-context.webp", alt: "Market context data" },
 ];
 const cmaRight = [
-  { src: "/media/screen-cma-value-evidence.png", alt: "Value evidence scatter" },
-  { src: "/media/screen-cma-market-position.png", alt: "Market position analysis" },
+  { src: "/media/screen-cma-value-evidence.webp", alt: "Value evidence scatter" },
+  { src: "/media/screen-cma-market-position.webp", alt: "Market position analysis" },
 ];
 
 const marketLeft = [
-  { src: "/media/screen-market-perspective.png", alt: "Perspective signal by ZIP" },
-  { src: "/media/screen-market-negotiation.png", alt: "Negotiation pressure map" },
+  { src: "/media/screen-market-perspective.webp", alt: "Perspective signal by ZIP" },
+  { src: "/media/screen-market-negotiation.webp", alt: "Negotiation pressure map" },
 ];
 const marketRight = [
-  { src: "/media/screen-market-decision.png", alt: "Decision brief with buyer leverage" },
-  { src: "/media/screen-market-price-detail.png", alt: "Price context and housing mix" },
+  { src: "/media/screen-market-decision.webp", alt: "Decision brief with buyer leverage" },
+  { src: "/media/screen-market-price-detail.webp", alt: "Price context and housing mix" },
 ];
 
 const aiScreens = [
-  { src: "/media/screen-ai-listings.png", alt: "AI surfacing new listings with coaching" },
-  { src: "/media/screen-ai-analysis.png", alt: "AI market snapshot analysis" },
-  { src: "/media/screen-ai-working.png", alt: "AI processing market data" },
-  { src: "/media/screen-ai-home.png", alt: "AI command center" },
+  { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
+  { src: "/media/app-today.webp", alt: "Today view with your next step" },
+  { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
+  { src: "/media/app-make.webp", alt: "Saved work folders" },
 ];
 
 const crmLeft = [
-  { src: "/media/screen-crm-contacts.png", alt: "CRM contacts list" },
-  { src: "/media/screen-crm-leads.png", alt: "CRM leads pipeline" },
+  { src: "/media/app-contacts.webp", alt: "CRM contacts list" },
+  { src: "/media/app-leads.webp", alt: "CRM leads pipeline" },
 ];
 const crmRight = [
-  { src: "/media/screen-crm-ai-deals.png", alt: "AI reviewing deals" },
-  { src: "/media/screen-crm-deal.png", alt: "Deal detail view" },
-  { src: "/media/screen-crm-contact-detail.png", alt: "Contact profile" },
+  { src: "/media/app-pipeline.webp", alt: "Deal pipeline by stage" },
+  { src: "/media/app-notifications.webp", alt: "Notifications for new leads and opened reports" },
+  { src: "/media/app-contact.webp", alt: "Contact profile" },
 ];
 
 const tools = [
-  { label: "CMA Engine", desc: "Score every comp", anchor: "cma" },
-  { label: "Market Intel", desc: "Read every ZIP", anchor: "market-insights" },
-  { label: "Koqi AI", desc: "Coach every move", anchor: "ai" },
-  { label: "CRM", desc: "Own every relationship", anchor: "crm" },
-  { label: "Campaigns", desc: "Reach every seller", anchor: "campaigns" },
+  { label: "Koqi AI", desc: "Prepares the next step", anchor: "ai" },
+  { label: "CMA", desc: "A price you can defend", anchor: "cma" },
+  { label: "Market", desc: "Know the neighborhood", anchor: "market-insights" },
+  { label: "CRM", desc: "Every client, in context", anchor: "crm" },
+  { label: "Campaigns", desc: "Outreach worth opening", anchor: "campaigns" },
 ];
 
 function ToolMap() {
@@ -68,7 +68,7 @@ function ToolMap() {
 
   return (
     <motion.div
-      initial={{ opacity: 0 }}
+      initial={false}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.8, delay: 0.3 }}
       className="relative mx-auto aspect-square w-full max-w-[380px]"
@@ -87,13 +87,13 @@ function ToolMap() {
         <motion.a
           key={tool.anchor}
           href={`#${tool.anchor}`}
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.5 + i * 0.08, ease }}
           className="group absolute -translate-x-1/2 -translate-y-1/2 text-center"
           style={pts[i]}
         >
-          <span className="block font-display text-[15px] text-white/50 transition-colors group-hover:text-white md:text-[19px]">
+          <span className="block font-display text-[15px] text-white/85 transition-colors group-hover:text-accent md:text-[19px]">
             {tool.label}
           </span>
           <span className="mt-1 block text-[11px] text-white/20 transition-colors group-hover:text-accent md:text-xs">
@@ -109,7 +109,7 @@ export default function SolutionsPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         {/* Hero */}
         <section className="relative overflow-hidden bg-[#0A0A0A] px-6 pb-24 pt-40 md:pb-32 md:pt-32">
           <div
@@ -125,30 +125,30 @@ export default function SolutionsPage() {
             <div className="grid items-center gap-16 md:grid-cols-2">
               <div>
                 <motion.h1
-                  initial={{ opacity: 0, scale: 0.92, filter: "blur(8px)" }}
+                  initial={{ scale: 0.92, filter: "blur(8px)" }}
                   animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
                   transition={{ duration: 1, ease }}
                   className="font-display text-[40px] leading-[1.08] text-white sm:text-6xl md:text-[72px]"
                 >
-                  Five tools that
+                  One conversation.
                   <br />
-                  talk to each other.
+                  Everything behind it.
                 </motion.h1>
 
                 <motion.p
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3, ease }}
                   className="mt-8 max-w-xl text-xl leading-relaxed text-white/50"
                 >
-                  CMA engine. Market intelligence. AI coaching.
-                  CRM and prospecting. Campaigns that convert. Each one is
-                  sharp alone. Together, they compound.
+                  Your CMAs, clients, market and outreach live in one place, and
+                  Koqi AI works across all of it. Ask for what you need. The
+                  work arrives prepared, for you to approve.
                 </motion.p>
               </div>
 
               <motion.div
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
@@ -171,7 +171,7 @@ export default function SolutionsPage() {
                 CMA Engine
               </p>
               <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                A CMA that gets smarter every time a home closes.
+                A CMA you can defend in the living room.
               </h2>
               <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-ink/70">
                 Most CMA tools hand you comps and walk away. Koqi walks you
@@ -235,10 +235,9 @@ export default function SolutionsPage() {
               transition={{ duration: 0.6, ease }}
               className="max-w-[640px] text-lg leading-relaxed text-ink/60"
             >
-              Every comp gets a similarity score. Adjustments show dollar
-              amounts. The report includes confidence bands and three pricing
-              scenarios (conservative, market, aspirational) with expected
-              days on market for each. Share it as a live link or export a
+              Every comp shows why it is there. Every adjustment is in dollars
+              a seller can follow. The report gives an honest range and
+              pricing positions for the conversation. Share it as a live link or export a
               polished PDF with your branding on every page.
             </motion.p>
           </div>
@@ -324,17 +323,16 @@ export default function SolutionsPage() {
                   Koqi AI
                 </p>
                 <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[56px] md:leading-[1.1]">
-                  An AI that doesn&apos;t summarize. It thinks.
+                  One thing worth your time today. Already prepared.
                 </h2>
                 <p className="mt-8 text-xl leading-relaxed text-ink/70">
-                  Ask it to analyze a ZIP and it pulls active listings, scores
-                  negotiation pressure, finds the new listings worth noting,
-                  and tells you which of your hot contacts might be shopping
-                  there. It reads your CRM, your CMAs, and live MLS data.
+                  Ask about a neighborhood and Koqi AI brings the listings worth
+                  noting and the clients of yours who might care. It works
+                  from your contacts, your CMAs, and live MLS data.
                   You review everything before it ships.
                 </p>
                 <p className="mt-6 text-base leading-relaxed text-ink/40">
-                  Every data access is verified, authorized, and logged.
+                  Nothing leaves your account without your approval.
                 </p>
               </motion.div>
 
@@ -434,9 +432,8 @@ export default function SolutionsPage() {
               className="max-w-[640px] text-lg leading-relaxed text-white/40"
             >
               The AI reads your full pipeline: prospects, contacts, deals, and
-              live market data. Ask which neighborhood to prospect next and it
-              cross-references your accuracy scores with seller signals to show
-              you where you&apos;ll win.
+              live market data. Ask where to prospect next and it shows you where
+              you&apos;ll win.
             </motion.p>
           </div>
         </section>
@@ -472,11 +469,11 @@ export default function SolutionsPage() {
                 },
                 {
                   title: "Audience builder",
-                  body: "Filter your prospecting database by ZIP, property type, equity estimate, or ownership duration. Build targeted audiences and the AI tailors the message to each segment.",
+                  body: "Choose a farm area or a list and Koqi AI tailors the message to the people in it.",
                 },
                 {
-                  title: "Compliance and measurement",
-                  body: "CAN-SPAM and DNC checks built in. Holdout groups on every campaign so you can measure lift. Send through your connected Gmail or export for direct mail. You know what works because you measured it.",
+                  title: "Sent as you, reviewed by you",
+                  body: "Campaigns go out through your own connected Gmail after you review them. Unsubscribes are always honoured.",
                 },
               ].map((item, i) => (
                 <motion.div
@@ -571,12 +568,6 @@ export default function SolutionsPage() {
                 className="text-sm text-muted transition-colors hover:text-accent"
               >
                 Brokerages
-              </Link>
-              <Link
-                href="/consumers"
-                className="text-sm text-muted transition-colors hover:text-accent"
-              >
-                Consumers
               </Link>
               <Link
                 href="/solutions"

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Nav } from "@/components/Nav";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import { blogPostSchema, breadcrumbSchema } from "@/lib/schema";
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: post.dateModified ?? post.datePublished,
       authors: ["Koqi"],
       tags: post.tags,
+      images: ["/opengraph-image"],
     },
     twitter: {
       card: "summary_large_image",
@@ -168,24 +170,14 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <div className="min-h-screen bg-stone-bg">
-      <header className="border-b border-stone-200 px-6 py-6">
-        <nav className="mx-auto flex max-w-3xl items-center justify-between">
-          <Link
-            href="/"
-            className="font-display text-xl text-accent transition-opacity hover:opacity-80"
-          >
-            Koqi
-          </Link>
-          <Link
-            href="/blog"
-            className="text-sm text-muted transition-colors hover:text-ink"
-          >
-            &larr; All posts
-          </Link>
-        </nav>
-      </header>
+      <Nav initialTone="light" />
+      <div className="h-24" aria-hidden="true" />
 
+      <main id="main">
       <article className="mx-auto max-w-3xl px-6 py-16">
+        <Link href="/blog" className="mb-8 inline-block text-sm text-muted transition-colors hover:text-ink">
+          &larr; All posts
+        </Link>
         <div className="flex items-center gap-3 text-sm text-muted">
           <time dateTime={post.datePublished}>
             {new Date(post.datePublished).toLocaleDateString("en-US", {
@@ -231,6 +223,7 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </div>
       </article>
+      </main>
 
       {relatedPosts.length > 0 && (
         <section className="border-t border-stone-200 px-6 py-16">

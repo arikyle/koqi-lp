@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Nav } from "@/components/Nav";
 import { getAllPosts, getAllCategories } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog | Real Estate Performance Intelligence Insights",
+  title: "Blog | Working smarter as a real estate agent",
   description:
-    "Expert insights on real estate agent performance metrics, pricing accuracy, ACCS scores, brokerage analytics, and the future of performance intelligence in real estate.",
+    "Practical writing for real estate agents on pricing, listing appointments, follow-up, prospecting and using AI well.",
   alternates: {
     canonical: "https://koqi.ai/blog",
   },
   openGraph: {
-    title: "Koqi Blog | Real Estate Performance Intelligence",
+    title: "Koqi Blog | Working smarter as a real estate agent",
     description:
-      "Expert insights on agent performance metrics, pricing accuracy, and brokerage analytics.",
+      "Practical writing for agents on pricing, follow-up, prospecting and using AI well.",
     url: "https://koqi.ai/blog",
     type: "website",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -24,30 +26,16 @@ export default function BlogPage() {
 
   return (
     <div className="min-h-screen bg-stone-bg">
-      <header className="border-b border-stone-200 px-6 py-6">
-        <nav className="mx-auto flex max-w-4xl items-center justify-between">
-          <Link
-            href="/"
-            className="font-display text-xl text-accent transition-opacity hover:opacity-80"
-          >
-            Koqi
-          </Link>
-          <Link
-            href="/"
-            className="text-sm text-muted transition-colors hover:text-ink"
-          >
-            &larr; Back to home
-          </Link>
-        </nav>
-      </header>
+      <Nav initialTone="light" />
+      <div className="h-24" aria-hidden="true" />
 
-      <main className="mx-auto max-w-4xl px-6 py-16">
+      <main id="main" className="mx-auto max-w-4xl px-6 py-16">
         <h1 className="font-display text-4xl text-ink md:text-5xl">
-          Performance Intelligence Blog
+          The Koqi Blog
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          Insights on real estate agent performance, pricing accuracy, and the
-          metrics that actually predict success.
+          Practical writing for agents on pricing, follow-up, prospecting and
+          using AI well.
         </p>
 
         <div className="mt-8 flex flex-wrap gap-2">

@@ -68,6 +68,10 @@ export function IPhoneFrame({ children, screens, interval = 3500 }: IPhoneFrameP
                     key={i}
                     src={screen.src}
                     alt={screen.alt}
+                    width={660}
+                    height={1430}
+                    loading="lazy"
+                    decoding="async"
                     animate={{ opacity: activeIndex === i ? 1 : 0 }}
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="absolute inset-0 h-full w-full object-cover object-top"

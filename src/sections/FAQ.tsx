@@ -7,22 +7,22 @@ const faqs = [
   {
     question: "What is Koqi and how does it work?",
     answer:
-      "Koqi is the AI-powered operating system for real estate. Your CRM stores your business. Koqi runs it. It measures pricing accuracy, market knowledge, and confidence calibration, distills them into one score called ACCS, and connects everything through an AI that works across your pipeline, your estimates, and live MLS data.",
+      "Koqi is a workspace for real estate agents. Your CMAs, contacts, leads, deals, listings and client collections live in one place, and Koqi AI works across all of it. Each day it points you to the one thing worth your time, prepares the work, and waits for your approval before anything is sent. Your pricing accuracy builds into one score called ACCS.",
   },
   {
     question: "What is the ACCS score?",
     answer:
-      "ACCS stands for Agent Competency & Calibration Score. It combines five dimensions: pricing accuracy, confidence calibration, local specialization, property type expertise, and engagement consistency. Your score always reflects current form. It decays with inactivity, so it can't be gamed or inflated by past performance alone.",
+      "ACCS stands for Agent Competency & Calibration Score. It is one number built from how your pricing holds up against verified sale prices. It reflects your current form, not a result from years ago, and it cannot be bought or inflated. Agents use it in listing presentations as proof they price homes right.",
   },
   {
     question: "What is the CMA tool?",
     answer:
-      "Koqi's CMA (Comparative Market Analysis) walks you through property valuation step by step: subject property lookup, comp selection, adjustments, risk assessment, and pricing scenarios. It uses live market data, scores comps by relevance, and feeds each CMA into your ACCS accuracy record. You get more precise each time you use it.",
+      "Koqi's CMA (Comparative Market Analysis) walks you from the subject property to a client-ready report: comparable sales from live MLS data, your read of the home, a value you can explain, and pricing positions for the conversation. Share it as a live link or a branded PDF. Each finished CMA also builds your pricing record.",
   },
   {
     question: "Which CRMs does Koqi integrate with?",
     answer:
-      "Koqi integrates with Follow Up Boss and Lofty. Contacts, deals, notes, and call logs sync automatically. When you run a CMA, Koqi matches the client to your existing contacts and links or creates deals on the fly. More integrations are coming.",
+      "Koqi connects to Follow Up Boss and Lofty. Contacts, deals, notes, and call logs sync into Koqi on a schedule, one way: Koqi never writes back to your CRM. You can also connect Google, Google Calendar and Microsoft for email and scheduling. More integrations are coming.",
   },
   {
     question: "Can I put my own branding on CMA reports?",
@@ -32,27 +32,22 @@ const faqs = [
   {
     question: "What does Koqi AI do?",
     answer:
-      "Koqi AI has permissioned access to your contacts, deals, and MLS data. It drafts CMAs, pulls comps, summarizes your pipeline, and preps listing appointments. Every answer draws on your actual CRM records and live MLS data. You review everything before it ships. All data access is verified, authorized, and logged.",
+      "Koqi AI works from your contacts, deals, notes and live MLS data. It preps meetings, drafts follow-ups, builds client collections and starts CMAs. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
   },
   {
     question: "How do pricing estimates work?",
     answer:
-      "You submit GPS-verified pricing estimates on real properties listed in your market. After the property sells, Koqi compares your estimate to the final sale price. Every estimate builds your accuracy record and sharpens your ACCS score. It turns the work you already do into deliberate practice.",
+      "You give your price opinion on real homes in your market. When a home sells, Koqi compares your call to the sale price and adds it to your record. It turns work you already do into practice, and into proof.",
   },
   {
     question: "Is Koqi free to use?",
     answer:
-      "Koqi is completely free during the public beta. Your ACCS score starts building from day one, so early access members get a head start on establishing their performance profile. Post-launch pricing will be role-based, with separate tiers for individual agents, brokerages, and consumers.",
+      "Koqi is completely free during the public beta. Your ACCS score starts building from day one, so early access members get a head start on establishing their performance profile. Post-launch pricing will be role-based, with separate tiers for individual agents and brokerages.",
   },
   {
     question: "How does Koqi help brokerages?",
     answer:
       "Koqi gives brokerages visibility into agent pricing skill, not only deal volume. Track ACCS trends across your team, identify coaching opportunities before they become attrition, and build a recruiting pitch backed by performance data your competitors can't match.",
-  },
-  {
-    question: "How is Koqi different from Zillow or Redfin for consumers?",
-    answer:
-      "Zillow and Redfin are advertising platforms that connect you with agents who pay for placement. Koqi matches you with agents based on verified performance data: pricing accuracy, local expertise, and property type specialization. No agent pays to appear. Valuations include confidence bands and expandable methodology. You see the data first, the agent second.",
   },
   {
     question: "What markets does Koqi cover?",

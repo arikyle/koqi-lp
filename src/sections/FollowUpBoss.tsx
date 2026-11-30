@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const bullets = [
-  "Incremental sync pulls only what changed, so it's fast and stays fast.",
-  "Credentials encrypted end to end, never stored in plaintext.",
-  "Sync logs show exactly what moved and why.",
-  "Fails loud: repeated errors pause the sync and tell you. Nothing breaks silently.",
+  "New records and updates come in on a schedule. You never copy a contact twice.",
+  "One way only. Koqi never writes to Follow Up Boss or Lofty.",
+  "Delete a synced contact in Koqi and the next sync leaves it out.",
+  "If a connection needs attention, Koqi tells you. Nothing breaks silently.",
 ];
 
 function FUBLogo() {
@@ -50,9 +50,9 @@ export function FollowUpBoss() {
               <p>
                 Connect Follow Up Boss or Lofty and your contacts, deals, notes,
                 and call logs flow in automatically, then keep flowing.
-                Import prospect lists, define farm areas, and the AI scores
-                seller opportunities before you ever pick up the phone. Your
-                CRM goes from a Rolodex to a growth engine.
+                Koqi AI reads them alongside your listings and your market, so
+                the follow-up it drafts sounds like you know the client.
+                Because you do.
               </p>
             </div>
 

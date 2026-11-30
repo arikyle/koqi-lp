@@ -11,12 +11,61 @@
   --color-ink: #1A1A1A;
   --color-accent: #2A9D8F;
   --color-muted: #666666;
+  /* Teal that holds 4.5:1 as text on cream and under white button text. */
+  --accent: #1C7A6E;
+}
+
+/* On dark sections the brighter brand teal is the readable one for text and marks. */
+[class*="bg-[#0A0A0A]"],
+[class*="bg-[#1A1A1A]"],
+[class*="bg-[#0a0a0a]"],
+.bg-black,
+.bg-ink {
+  --accent: #2A9D8F;
+}
+
+/* A filled teal button always carries white text, so it keeps the deeper teal everywhere. */
+.bg-accent {
+  --accent: #1C7A6E;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="tab"]:focus-visible {
+  outline: 2px solid #2A9D8F;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -80px;
+  z-index: 100;
+  border-radius: 999px;
+  background: #1A1A1A;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.skip-link:focus {
+  top: 16px;
+}
+
+/* With animations turned off, nothing waits on a scroll reveal to become readable. */
+@media (prefers-reduced-motion: reduce) {
+  main :not(img):not(video):not(.absolute)[style*="opacity: 0"],
+  main :not(img):not(video):not(.absolute)[style*="opacity:0"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 @theme inline {
   --color-stone-bg: #F7F5F1;
   --color-ink: #1A1A1A;
-  --color-accent: #2A9D8F;
+  --color-accent: var(--accent);
   --color-muted: #666666;
   --color-hero-overlay: rgba(0, 0, 0, 0.4);
   --font-display: var(--font-fraunces);
@@ -27,6 +76,12 @@ body {
   background: var(--color-stone-bg);
   color: var(--color-ink);
   font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* Tilted phone frames and wide rows must not make phones scroll sideways. */
+html,
+body {
+  overflow-x: clip;
 }
 
 .hero-gradient {

@@ -51,7 +51,7 @@ export function FinalCTA() {
           transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
           className="relative mt-6 max-w-md text-center text-lg leading-relaxed text-white/60"
         >
-          Run a CMA. Your estimate scores automatically. See what your accuracy actually looks like.
+          Run a CMA, bring your contacts, and let Koqi tell you what is worth your time tomorrow morning.
         </motion.p>
 
         <motion.div
@@ -90,7 +90,6 @@ export function FinalCTA() {
           <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-muted">
             <a href="/solutions" className="hover:text-accent transition-colors">Solutions</a>
             <a href="/brokerages" className="hover:text-accent transition-colors">Brokerages</a>
-            <a href="/consumers" className="hover:text-accent transition-colors">Consumers</a>
             <a href="/blog" className="hover:text-accent transition-colors">Blog</a>
             <a href="#faq" className="hover:text-accent transition-colors">FAQ</a>
             <a href="https://app.koqi.ai/privacy" className="hover:text-accent transition-colors">Privacy</a>

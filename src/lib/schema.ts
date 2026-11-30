@@ -73,7 +73,7 @@ export function softwareApplicationSchema() {
       "Brokerage team performance dashboards",
       "Agent ranking and recruiting tools",
     ],
-    screenshot: `${SITE_URL}/Dashboard.png`,
+    screenshot: `${SITE_URL}/Dashboard.webp`,
     url: SITE_URL,
     author: {
       "@type": "Organization",
@@ -133,7 +133,7 @@ export function blogPostSchema(post: {
     url: `${SITE_URL}/blog/${post.slug}`,
     datePublished: post.datePublished,
     dateModified: post.dateModified ?? post.datePublished,
-    image: post.image ?? `${SITE_URL}/og-default.png`,
+    image: post.image ?? `${SITE_URL}/opengraph-image`,
     author: {
       "@type": "Organization",
       name: "Koqi",

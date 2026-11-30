@@ -9,9 +9,8 @@ import { AppStoreBadge } from "@/components/AppStoreBadge";
 const headlineEase = [0.22, 1, 0.36, 1] as const;
 
 const headlines = [
-  { text: "The agents who price it right", className: "text-[32px] sm:text-5xl md:text-7xl" },
-  { text: "don’t guess.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
-  { text: "They know.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
+  { text: "Clients, comps and follow-ups.", className: "text-[32px] sm:text-5xl md:text-7xl" },
+  { text: "One conversation.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
 ];
 
 function FilmGrain() {
@@ -41,10 +40,12 @@ export function Hero() {
   const contentOpacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches && videoRef.current) {
-      videoRef.current.pause();
-    }
+    const video = videoRef.current;
+    if (!video || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const start = () => video.play().catch(() => {});
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => window.removeEventListener("load", start);
   }, []);
 
   return (
@@ -55,7 +56,7 @@ export function Hero() {
       >
         <video
           ref={videoRef}
-          autoPlay
+          preload="none"
           muted
           loop
           playsInline
@@ -77,45 +78,46 @@ export function Hero() {
         style={{ y: contentY, opacity: contentOpacity }}
       >
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.15, ease: headlineEase }}
           className="text-xs font-medium uppercase tracking-[0.2em] text-white/50"
         >
-          The performance OS for real estate
+          The AI workspace for real estate agents
         </motion.p>
 
-        <div className="flex flex-col gap-0">
+        <h1 className="flex flex-col gap-0">
           {headlines.map((line, i) => (
-            <motion.h1
+            <motion.span
               key={i}
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
                 delay: 0.3 + i * 0.12,
                 ease: headlineEase,
               }}
-              className={`font-display leading-tight text-white ${line.className}`}
+              className={`block font-display leading-tight text-white ${line.className}`}
             >
               {line.text}
-            </motion.h1>
+            </motion.span>
           ))}
-        </div>
+        </h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.9, ease: headlineEase }}
           className="max-w-[520px] text-lg leading-relaxed text-white/90"
         >
-          Koqi is the AI-powered operating system for your real estate business.
-          A CMA engine that learns from every closing. A score that proves your
-          accuracy. An AI that knows your pipeline and does the work.
+          Koqi puts your CMAs, contacts, listings and pipeline in one place, with
+          Koqi AI working beside you. It tells you the one thing worth your time
+          today, drafts the work, and waits for your approval before anything
+          goes out.
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.1, ease: headlineEase }}
           className="mt-2 flex flex-col items-start gap-4 sm:flex-row sm:items-center"
@@ -129,7 +131,7 @@ export function Hero() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 1.3, ease: headlineEase }}
           className="mt-8 text-sm text-white/60"
@@ -139,7 +141,7 @@ export function Hero() {
       </motion.div>
 
       <motion.div
-        initial={{ opacity: 0 }}
+        initial={false}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 1.4 }}
       >

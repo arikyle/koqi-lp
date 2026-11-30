@@ -7,7 +7,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const pillars = [
   {
     label: "Price",
-    body: "A CMA engine that grades itself against real closings.",
+    body: "A CMA you can defend, built from live MLS comps and your own read of the home.",
   },
   {
     label: "Prove",
@@ -15,11 +15,11 @@ const pillars = [
   },
   {
     label: "Run",
-    body: "CRM, prospecting, campaigns, and pipeline intelligence.",
+    body: "Contacts, leads, deals, farm areas, campaigns and client collections.",
   },
   {
     label: "Delegate",
-    body: "An AI that drafts the work, not just the reply.",
+    body: "Koqi AI drafts the follow-up, the report and the plan. You approve it.",
   },
 ];
 
@@ -40,10 +40,10 @@ export function Platform() {
 
           <p className="mt-8 text-lg leading-relaxed text-ink/80">
             Your comps, contacts, deals, estimates, and market history live in
-            one place, and Koqi&apos;s AI works across all of it. Ask about a
+            one place, and Koqi AI works across all of it. Ask about a
             listing and the answer draws on your pipeline, your past estimates,
-            and live MLS data at once. Every access is permissioned. Nothing
-            sits in a silo.
+            and live MLS data at once. Your contacts and notes stay yours.
+            Nothing sits in a silo.
           </p>
         </motion.div>
 

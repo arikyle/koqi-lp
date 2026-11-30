@@ -41,10 +41,15 @@ export function Brokerage() {
   const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "-15%"]);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches && videoRef.current) {
-      videoRef.current.pause();
-    }
+    const video = videoRef.current;
+    if (!video || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // The 49 MB video downloads and plays only when the section is near the screen.
+    const io = new IntersectionObserver(
+      ([entry]) => (entry.isIntersecting ? video.play().catch(() => {}) : video.pause()),
+      { rootMargin: "300px" }
+    );
+    io.observe(video);
+    return () => io.disconnect();
   }, []);
 
   return (
@@ -56,7 +61,7 @@ export function Brokerage() {
         >
           <video
             ref={videoRef}
-            autoPlay
+            preload="none"
             muted
             loop
             playsInline

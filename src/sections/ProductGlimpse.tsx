@@ -35,7 +35,7 @@ export function ProductGlimpse() {
       >
         <DeviceFrame>
           <img
-            src="/Dashboard.png"
+            src="/Dashboard.webp"
             alt="Koqi performance intelligence dashboard showing ACCS score, market analytics, and agent performance metrics"
             className="h-full w-full object-cover object-top"
           />

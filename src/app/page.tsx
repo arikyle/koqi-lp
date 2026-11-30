@@ -1,15 +1,15 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/sections/Hero";
 import { Tension } from "@/sections/Tension";
-import { Platform } from "@/sections/Platform";
+import { Conversation } from "@/sections/Conversation";
 import { CMA } from "@/sections/CMA";
 import { AICoach } from "@/sections/AICoach";
 import { ACCSScore } from "@/sections/ACCSScore";
-import { Rewards } from "@/sections/Rewards";
+
 import { FollowUpBoss } from "@/sections/FollowUpBoss";
 import { Territory } from "@/sections/Territory";
 import { Brokerage } from "@/sections/Brokerage";
-import { Consumer } from "@/sections/Consumer";
+
 import { Proof } from "@/sections/Proof";
 import { HowItWorks } from "@/sections/HowItWorks";
 import { FAQ } from "@/sections/FAQ";
@@ -22,16 +22,14 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Tension />
-        <Platform />
-        <CMA />
+        <Conversation />
         <AICoach />
-        <ACCSScore />
-        <Rewards />
+        <CMA />
         <FollowUpBoss />
         <Territory />
-        <Brokerage />
-        <Consumer />
+        <ACCSScore />
         <Proof />
+        <Brokerage />
         <HowItWorks />
         <FAQ />
         <FinalCTA />

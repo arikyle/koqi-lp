@@ -30,11 +30,11 @@ const SITE_URL = "https://koqi.ai";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Koqi | Performance Intelligence for Real Estate Agents",
+    default: "Koqi | The AI workspace for real estate agents",
     template: "%s | Koqi",
   },
   description:
-    "Koqi quantifies real estate agent skill with the ACCS score, sharpens pricing accuracy through deliberate practice, and gives brokerages data-driven visibility into agent performance. Free during beta.",
+    "The AI workspace for real estate agents: CMAs, CRM, prospecting and client collections in one place, with Koqi AI preparing the work. Free during beta.",
   keywords: [
     "real estate agent performance",
     "agent performance score",
@@ -75,9 +75,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Koqi — The performance OS for real estate",
+    title: "Koqi: the AI workspace for real estate agents",
     description:
-      "Quantify your pricing skill. Build your ACCS score. The AI-powered operating system for real estate agents. Free during beta.",
+      "CMAs, clients, listings and follow-ups in one place, with Koqi AI preparing the work for your approval. Free during beta.",
     url: SITE_URL,
     siteName: "Koqi",
     type: "website",
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Koqi — The performance OS for real estate",
+    title: "Koqi: the AI workspace for real estate agents",
     description:
       "Quantify your pricing skill. Build your ACCS score. The AI-powered operating system for real estate agents.",
     creator: "@koqiai",
@@ -142,6 +142,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <a href="#main" className="skip-link">Skip to content</a>
         <MotionProvider>
           <CursorGlow />
           <LenisProvider>{children}</LenisProvider>

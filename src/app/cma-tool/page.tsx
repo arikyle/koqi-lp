@@ -11,7 +11,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const differentiators = [
   {
     title: "Live market data",
-    body: "Appreciation rates and comp scoring pulled from current sales, not quarterly snapshots.",
+    body: "Built on current sales in your market, not a table someone updated last quarter.",
   },
   {
     title: "Accuracy builds over time",
@@ -48,7 +48,7 @@ export default function CMAToolPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         {/* Hero */}
         <section
           ref={heroRef}
@@ -68,7 +68,7 @@ export default function CMAToolPage() {
             className="relative z-10 mx-auto max-w-4xl text-center"
           >
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease }}
               className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-sm font-medium text-accent"
@@ -77,7 +77,7 @@ export default function CMAToolPage() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease }}
               className="mt-8 font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
@@ -88,7 +88,7 @@ export default function CMAToolPage() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3, ease }}
               className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-white/60"
@@ -99,7 +99,7 @@ export default function CMAToolPage() {
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.5, ease }}
               className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center"
@@ -125,7 +125,7 @@ export default function CMAToolPage() {
               className="overflow-hidden rounded-2xl border border-stone-200 shadow-2xl"
             >
               <img
-                src="/media/cma-valuation.png"
+                src="/media/cma-valuation.webp"
                 alt="Koqi CMA report for 22312 Delia Court showing estimated market value, confidence bands, and pricing slider"
                 className="w-full"
               />
@@ -148,13 +148,13 @@ export default function CMAToolPage() {
                   Intelligent comp selection
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-white/60">
-                  Koqi surfaces comps ranked by relevance: recency, similarity,
-                  and local market patterns. You pick the ones that fit. Koqi
-                  flags outliers before they skew your valuation.
+                  Koqi brings the sales that truly compare to the subject home.
+                  You pick the ones that fit. Koqi flags the ones that would
+                  skew your number before they do.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/60">
-                  Each comp card shows a relevance score, selection rationale,
-                  and applied adjustments with dollar amounts.
+                  Each comp shows why it is there and what it adds or takes away,
+                  in dollars a seller can follow.
                 </p>
               </motion.div>
 
@@ -166,7 +166,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-white/10"
               >
                 <img
-                  src="/media/cma-comp-detail.png"
+                  src="/media/cma-comp-detail.webp"
                   alt="Comparable property card showing relevance score, property details, selection rationale, and adjustment calculations"
                   className="w-full"
                 />
@@ -187,7 +187,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-stone-200 shadow-lg md:order-1"
               >
                 <img
-                  src="/media/cma-market-intel.png"
+                  src="/media/cma-market-intel.webp"
                   alt="Market intelligence dashboard showing months of supply, absorption rate, sale-to-list ratio, and trend charts for ZIP 91302"
                   className="w-full"
                 />
@@ -205,9 +205,9 @@ export default function CMAToolPage() {
                   Market-aware adjustments
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-muted">
-                  Hyperlocal data for your ZIP: months of supply, absorption rate,
-                  sale-to-list ratio, median $/sqft, and days on market. With
-                  12-month trend charts so you see where the market is heading.
+                  The market around the home, in plain view: supply, pace, what
+                  homes are selling for against their list price, and where the
+                  trend is heading.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-muted">
                   Your adjustments reflect what the market is doing right now,
@@ -252,7 +252,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-white/10"
               >
                 <img
-                  src="/media/cma-pricing-strategy.png"
+                  src="/media/cma-pricing-strategy.webp"
                   alt="Three pricing strategies showing conservative, market, and aspirational approaches with risk levels and trade-offs"
                   className="w-full"
                 />
@@ -341,7 +341,6 @@ export default function CMAToolPage() {
               <Link href="/" className="text-sm font-medium text-ink hover:text-accent transition-colors">koqi.ai</Link>
               <Link href="/agents" className="text-sm text-muted hover:text-accent transition-colors">Agents</Link>
               <Link href="/brokerages" className="text-sm text-muted hover:text-accent transition-colors">Brokerages</Link>
-              <Link href="/consumers" className="text-sm text-muted hover:text-accent transition-colors">Consumers</Link>
               <Link href="/cma-tool" className="text-sm text-accent transition-colors">CMA Tool</Link>
               <Link href="/pricing" className="text-sm text-muted hover:text-accent transition-colors">Pricing</Link>
             </div>

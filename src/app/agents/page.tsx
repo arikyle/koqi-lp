@@ -15,7 +15,7 @@ const valueProps = [
     number: "01",
     title: "AI that learns how you work",
     description:
-      "Koqi watches your pricing patterns across every CMA, every market, every property type. It finds the gaps you can't see yourself. The neighborhoods where you over-correct. The price bands where your confidence drifts. Then it tells you, plainly, before your next listing appointment.",
+      "Koqi sees your pricing across every CMA you run and finds the gaps you can't see yourself. Then it tells you, plainly, before your next listing appointment.",
   },
   {
     number: "02",
@@ -39,13 +39,13 @@ const valueProps = [
     number: "05",
     title: "A CRM that prospects for you",
     description:
-      "Connect Follow Up Boss or Lofty and your pipeline flows in automatically. Import property owner lists, build farm areas by ZIP, and let the AI score seller opportunities across your territory. When a prospect is ready, promote them to your CRM with one tap. The AI reads your full pipeline and tells you where to focus.",
+      "Connect Follow Up Boss or Lofty and your pipeline flows in automatically. Draw a farm area, see the people in it, and let Koqi AI draft the first conversation. It reads your full pipeline and tells you where to focus.",
   },
   {
     number: "06",
     title: "Campaigns that prove you know the neighborhood",
     description:
-      "Build audiences from your prospecting database and let the AI draft personalized outreach backed by real property data and market conditions. Send through Gmail or export for direct mail. Every campaign includes compliance checks and holdout measurement so you know what works.",
+      "Koqi AI drafts outreach that reads like you did the homework, because it did: real homes, real market conditions, your voice. Send through your own Gmail. Unsubscribes are always honoured.",
   },
 ];
 
@@ -61,7 +61,7 @@ export default function AgentsPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         {/* Hero */}
         <section
           ref={heroRef}
@@ -81,16 +81,16 @@ export default function AgentsPage() {
             className="relative z-10 mx-auto max-w-4xl text-center"
           >
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease }}
               className="text-xs font-medium uppercase tracking-[0.25em] text-accent"
             >
-              AI-native platform for real estate agents
+              The AI workspace for real estate agents
             </motion.p>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease }}
               className="mt-6 font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
@@ -103,20 +103,20 @@ export default function AgentsPage() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3, ease }}
               className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-white/60"
             >
-              Koqi is the AI operating system that measures your pricing
-              accuracy, coaches you on your blind spots, and builds a
-              reputation your competitors can&apos;t fake. Every CMA you
-              run makes you better. Every insight makes you faster. The
-              AI doesn&apos;t replace your instinct. It sharpens it.
+              Koqi prepares your day, builds the CMA with you, and keeps a
+              record that proves you price homes right. Every CMA you run
+              makes you better. Every morning starts with the work already
+              done. The AI doesn&apos;t replace your instinct. It sharpens
+              it.
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.5, ease }}
               className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center"
@@ -202,7 +202,7 @@ export default function AgentsPage() {
                   ACCS measures the five dimensions that actually predict
                   success: pricing accuracy, confidence calibration, local
                   specialization, property type expertise, and consistency.
-                  In real time. Always decaying. Impossible to coast on.
+                  Always current. Impossible to coast on.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/55">
                   The agents who score highest aren&apos;t always the ones
@@ -210,10 +210,9 @@ export default function AgentsPage() {
                   best. And now, for the first time, that&apos;s provable.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-white/55">
-                  Every CMA you run feeds into your score. The AI tracks
-                  your accuracy over time, across markets, across property
-                  types. Your score doesn&apos;t just measure you. It
-                  teaches you where to improve.
+                  Every CMA you run feeds into your score. Koqi tracks how your pricing holds up over time. Your score
+                  doesn&apos;t just measure you. It shows you where to
+                  improve.
                 </p>
               </motion.div>
             </div>
@@ -329,27 +328,27 @@ export default function AgentsPage() {
               {[
                 {
                   screens: [
-                    { src: "/media/screen-cma-report.png", alt: "CMA report" },
-                    { src: "/media/screen-cma-estimate.png", alt: "CMA estimate value" },
-                    { src: "/media/screen-cma-comp-detail.png", alt: "Comp detail with adjustments" },
+                    { src: "/media/screen-cma-report.webp", alt: "CMA report" },
+                    { src: "/media/screen-cma-estimate.webp", alt: "CMA estimate value" },
+                    { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
                   ],
                   label: "Run CMAs, Build Your Score",
                   interval: 4000,
                 },
                 {
                   screens: [
-                    { src: "/media/screen-ai-listings.png", alt: "AI surfacing new listings" },
-                    { src: "/media/screen-ai-analysis.png", alt: "AI market analysis" },
-                    { src: "/media/screen-ai-working.png", alt: "AI processing data" },
+                    { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
+                    { src: "/media/app-today.webp", alt: "Today view with your next step" },
+                    { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
                   ],
                   label: "AI Coaching & Insights",
                   interval: 3500,
                 },
                 {
                   screens: [
-                    { src: "/media/screen-market-perspective.png", alt: "Market perspective signals" },
-                    { src: "/media/screen-market-decision.png", alt: "Decision brief" },
-                    { src: "/media/screen-market-negotiation.png", alt: "Negotiation pressure" },
+                    { src: "/media/screen-market-perspective.webp", alt: "Market perspective signals" },
+                    { src: "/media/screen-market-decision.webp", alt: "Decision brief" },
+                    { src: "/media/screen-market-negotiation.webp", alt: "Negotiation pressure" },
                   ],
                   label: "Market Intelligence",
                   interval: 4500,
@@ -400,8 +399,8 @@ export default function AgentsPage() {
                   This isn&apos;t a tool you use once and forget. It&apos;s
                   a system that compounds. The agents who start earliest
                   will have the deepest track records, the highest scores,
-                  and the strongest proof when consumers start getting
-                  matched with agents by performance, not promises.
+                  and the strongest proof when sellers ask for
+                  performance, not promises.
                 </p>
               </div>
             </motion.div>
@@ -455,11 +454,10 @@ export default function AgentsPage() {
               transition={{ duration: 0.6, delay: 0.2, ease }}
               className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-white/55"
             >
-              Consumers will soon be matched with agents based on verified
-              performance data. The agents who build their score now, who
-              let the AI coach them, who run CMAs consistently, who treat
-              every deal as training data, will be the ones who get matched
-              first.
+              Sellers are starting to ask for proof, not promises. The
+              agents who build their record now, who run CMAs consistently
+              and show up prepared, will be the ones holding it when it
+              counts.
             </motion.p>
 
             <motion.div
@@ -489,7 +487,6 @@ export default function AgentsPage() {
               <Link href="/" className="text-sm font-medium text-white/70 hover:text-accent transition-colors">koqi.ai</Link>
               <Link href="/agents" className="text-sm text-accent transition-colors">Agents</Link>
               <Link href="/brokerages" className="text-sm text-white/40 hover:text-accent transition-colors">Brokerages</Link>
-              <Link href="/consumers" className="text-sm text-white/40 hover:text-accent transition-colors">Consumers</Link>
             </div>
             <p className="text-xs text-white/30">&copy; {new Date().getFullYear()} Koqi. All rights reserved.</p>
           </div>

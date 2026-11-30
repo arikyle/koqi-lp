@@ -6,7 +6,6 @@ import Link from "next/link";
 const navLinks = [
   { href: "/agents", label: "Agents" },
   { href: "/brokerages", label: "Brokerages" },
-  { href: "/consumers", label: "Consumers" },
   { href: "/solutions", label: "Solutions" },
   { href: "/pricing", label: "Pricing" },
 ];
@@ -16,8 +15,27 @@ const resourceLinks = [
   { href: "/#faq", label: "FAQ" },
 ];
 
-export function Nav() {
-  const [scrolled, setScrolled] = useState(false);
+// The header reads the page under it: white on dark sections and media, ink on cream.
+function toneUnderHeader(): "dark" | "light" {
+  const stack = document.elementsFromPoint(6, 36) // the page edge: section colour, not a card sitting in it;
+  for (const el of stack) {
+    if (el.closest("nav")) continue;
+    if (el.tagName === "VIDEO" || el.tagName === "IMG") return "dark";
+    const cs = getComputedStyle(el);
+    if (cs.backgroundImage !== "none") return "dark";
+    const m = cs.backgroundColor.match(/[\d.]+/g);
+    if (!m) continue;
+    const [r, g, b, alpha = "1"] = m;
+    if (Number(alpha) < 0.5) continue;
+    return (0.2126 * +r + 0.7152 * +g + 0.0722 * +b) / 255 < 0.45 ? "dark" : "light";
+  }
+  return "light";
+}
+
+export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }) {
+  const [tone, setTone] = useState<"dark" | "light">(initialTone);
+  const [atTop, setAtTop] = useState(true);
+  const scrolled = tone === "light";
   const [menuOpen, setMenuOpen] = useState(false);
   const [resourcesOpen, setResourcesOpen] = useState(false);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
@@ -25,12 +43,23 @@ export function Nav() {
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
-    function handleScroll() {
-      setScrolled(window.scrollY > window.innerHeight);
+    let frame = 0;
+    function read() {
+      frame = 0;
+      setTone(toneUnderHeader());
+      setAtTop(window.scrollY < 24);
     }
-
+    function handleScroll() {
+      if (!frame) frame = requestAnimationFrame(read);
+    }
+    read();
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    window.addEventListener("resize", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleScroll);
+      cancelAnimationFrame(frame);
+    };
   }, []);
 
   useEffect(() => {
@@ -54,7 +83,7 @@ export function Nav() {
   }
 
   const linkClass = `text-sm font-medium transition-colors duration-300 ${
-    scrolled ? "text-ink/60 hover:text-accent" : "text-white/60 hover:text-white"
+    scrolled ? "text-ink/70 hover:text-accent" : "text-white/75 hover:text-white"
   }`;
 
   return (
@@ -63,14 +92,18 @@ export function Nav() {
         className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-5 py-4 sm:px-8 sm:py-5 transition-all duration-500 ${
           scrolled
             ? "bg-stone-bg/80 shadow-[0_1px_0_0_#E7E5E4] backdrop-blur-xl"
-            : "bg-transparent"
+            : atTop
+              ? "bg-transparent"
+              : "bg-[#0A0A0A]/70 backdrop-blur-xl"
         }`}
       >
-        <Link href="/">
+        <Link href="/" className="group">
           <img
             src="/Koqi-BW.svg"
             alt="Koqi"
-            className={`h-16 w-auto transition-all duration-300 ${
+            width={64}
+            height={64}
+            className={`h-16 w-auto transition-all duration-300 group-hover:-translate-y-0.5 group-hover:opacity-80 ${
               scrolled ? "" : "invert"
             }`}
           />

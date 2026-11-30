@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Koqi — The performance OS for real estate";
+export const alt = "Koqi: the AI workspace for real estate agents";
 export const size = { width: 2400, height: 1260 };
 export const contentType = "image/png";
 
@@ -171,7 +171,7 @@ export default async function Image() {
               }}
             >
               <img
-                src={`${SITE}/media/mobile-dashboard.png`}
+                src={`${SITE}/media/app-today.png`}
                 width={368}
                 height={812}
                 style={{ objectFit: "cover" }}
@@ -206,7 +206,7 @@ export default async function Image() {
               }}
             >
               <img
-                src={`${SITE}/media/mobile-ai.png`}
+                src={`${SITE}/media/app-koqi-chat.png`}
                 width={308}
                 height={680}
                 style={{ objectFit: "cover" }}

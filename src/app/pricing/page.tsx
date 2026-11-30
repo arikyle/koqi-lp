@@ -9,32 +9,27 @@ import { MagneticButton } from "@/components/MagneticButton";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const included = [
-  "ACCS scoring across all five dimensions",
+  "Your ACCS score, built from verified sales",
   "Unlimited CMA reports with live market data",
   "AI coach with CRM and MLS access",
   "Follow Up Boss and Lofty integration",
-  "Prospecting database with seller scoring",
-  "AI-drafted campaigns with compliance built in",
-  "GPS-verified pricing estimates",
+  "Farm areas and prospecting",
+  "AI-drafted campaigns you review before sending",
+  "Pricing estimates scored against real sales",
   "ZIP-level territory intelligence",
 ];
 
 const tiers = [
   {
     name: "Agents",
-    description: "Performance scoring, CMA tool, AI coaching, prospecting, campaigns, and GPS-verified pricing estimates.",
+    description: "Performance scoring, CMA tool, Koqi AI, prospecting, campaigns, and pricing estimates.",
     status: "Free during beta",
   },
   {
     name: "Brokerages",
     description: "Team ACCS tracking, coaching signals, recruiting data, and roster-wide performance visibility.",
     status: "Contact us",
-  },
-  {
-    name: "Consumers",
-    description: "Agent matching by verified skill, property valuations with confidence bands, and taste-based search.",
-    status: "Coming soon",
-  },
+  }
 ];
 
 export default function PricingPage() {
@@ -48,7 +43,7 @@ export default function PricingPage() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         <section
           ref={heroRef}
           className="relative flex min-h-[70vh] items-center justify-center overflow-hidden bg-[#0A0A0A] px-6"
@@ -67,7 +62,7 @@ export default function PricingPage() {
             className="relative z-10 mx-auto max-w-3xl text-center"
           >
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease }}
               className="font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
@@ -78,7 +73,7 @@ export default function PricingPage() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2, ease }}
               className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-white/60"
@@ -138,10 +133,10 @@ export default function PricingPage() {
               transition={{ duration: 0.6, delay: 0.1, ease }}
               className="mx-auto mt-4 max-w-lg text-center text-lg text-white/50"
             >
-              Separate tiers for agents, brokerages, and consumers. Details coming.
+              Separate tiers for agents and brokerages. Details coming.
             </motion.p>
 
-            <div className="mt-16 grid gap-8 md:grid-cols-3">
+            <div className="mt-16 grid gap-8 md:grid-cols-2">
               {tiers.map((tier, i) => (
                 <motion.div
                   key={i}
@@ -206,7 +201,6 @@ export default function PricingPage() {
               <Link href="/" className="text-sm font-medium text-ink hover:text-accent transition-colors">koqi.ai</Link>
               <Link href="/agents" className="text-sm text-muted hover:text-accent transition-colors">Agents</Link>
               <Link href="/brokerages" className="text-sm text-muted hover:text-accent transition-colors">Brokerages</Link>
-              <Link href="/consumers" className="text-sm text-muted hover:text-accent transition-colors">Consumers</Link>
               <Link href="/cma-tool" className="text-sm text-muted hover:text-accent transition-colors">CMA Tool</Link>
               <Link href="/pricing" className="text-sm text-accent transition-colors">Pricing</Link>
             </div>

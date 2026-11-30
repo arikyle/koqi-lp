@@ -14,27 +14,27 @@ const phoneGroups = [
   {
     label: "Your Performance",
     screens: [
-      { src: "/media/screen-command-center.png", alt: "Command Center with ACCS score and active deals" },
-      { src: "/media/screen-accs-performance.png", alt: "ACCS Performance breakdown by category" },
-      { src: "/media/screen-estimates.png", alt: "Estimates dashboard with accuracy tracking" },
+      { src: "/media/screen-command-center.webp", alt: "Command Center with ACCS score and active deals" },
+      { src: "/media/screen-accs-performance.webp", alt: "ACCS Performance breakdown by category" },
+      { src: "/media/screen-estimates.webp", alt: "Estimates dashboard with accuracy tracking" },
     ],
     interval: 3500,
   },
   {
     label: "Your Market",
     screens: [
-      { src: "/media/screen-property-map.png", alt: "Property map with price markers" },
-      { src: "/media/screen-property-detail.png", alt: "Property detail with photos and specs" },
-      { src: "/media/screen-open-houses.png", alt: "Nearby open houses with RSVP" },
+      { src: "/media/screen-property-map.webp", alt: "Property map with price markers" },
+      { src: "/media/screen-property-detail.webp", alt: "Property detail with photos and specs" },
+      { src: "/media/screen-open-houses.webp", alt: "Nearby open houses with RSVP" },
     ],
     interval: 4000,
   },
   {
     label: "AI Coach",
     screens: [
-      { src: "/media/screen-ai-coach.png", alt: "Koqi AI performance coach" },
-      { src: "/media/screen-ai-typing.png", alt: "Asking the AI coach for score improvement tips" },
-      { src: "/media/screen-ai-response.png", alt: "AI coach delivering detailed performance analysis" },
+      { src: "/media/screen-ai-coach.webp", alt: "Koqi AI performance coach" },
+      { src: "/media/screen-ai-typing.webp", alt: "Asking the AI coach for score improvement tips" },
+      { src: "/media/screen-ai-response.webp", alt: "AI coach delivering detailed performance analysis" },
     ],
     interval: 4500,
   },
