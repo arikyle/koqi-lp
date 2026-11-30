@@ -6,20 +6,20 @@ import { IPhoneFrame } from "@/components/IPhoneFrame";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const centerScreens = [
-  { src: "/media/screen-cma-report.png", alt: "Koqi CMA report for 538 14th Street showing property photo, address, and valuation summary" },
-  { src: "/media/screen-cma-estimate.png", alt: "Estimated market value of $7,120,000 with pricing slider and confidence level" },
-  { src: "/media/screen-cma-comp-detail.png", alt: "Comparable sale detail for 721 Adelaide Place showing similarity score and adjustments" },
+  { src: "/media/screen-cma-report.webp", alt: "Koqi CMA report for 538 14th Street showing property photo, address, and valuation summary" },
+  { src: "/media/screen-cma-estimate.webp", alt: "Estimated market value of $7,120,000 with pricing slider and confidence level" },
+  { src: "/media/screen-cma-comp-detail.webp", alt: "Comparable sale detail for 721 Adelaide Place showing similarity score and adjustments" },
 ];
 
 const leftScreens = [
-  { src: "/media/app-cma-reports.png", alt: "CMA Reports list showing four reports, three marked as needing review before sharing" },
-  { src: "/media/screen-cma-property.png", alt: "CMA property entry showing 538 14th Street with MLS photo and details" },
-  { src: "/media/screen-cma-market-context.png", alt: "ZIP 90402 market evidence with active supply and market data coverage" },
+  { src: "/media/app-cma-reports.webp", alt: "CMA Reports list showing four reports, three marked as needing review before sharing" },
+  { src: "/media/screen-cma-property.webp", alt: "CMA property entry showing 538 14th Street with MLS photo and details" },
+  { src: "/media/screen-cma-market-context.webp", alt: "ZIP 90402 market evidence with active supply and market data coverage" },
 ];
 
 const rightScreens = [
-  { src: "/media/screen-cma-value-evidence.png", alt: "Value evidence scatter plot showing comparable sales by living area and price per square foot" },
-  { src: "/media/screen-cma-market-position.png", alt: "Market position showing estimated value within typical asking range" },
+  { src: "/media/screen-cma-value-evidence.webp", alt: "Value evidence scatter plot showing comparable sales by living area and price per square foot" },
+  { src: "/media/screen-cma-market-position.webp", alt: "Market position showing estimated value within typical asking range" },
 ];
 
 const features = [

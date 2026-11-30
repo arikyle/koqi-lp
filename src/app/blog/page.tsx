@@ -15,6 +15,7 @@ export const metadata: Metadata = {
       "Practical writing for agents on pricing, follow-up, prospecting and using AI well.",
     url: "https://koqi.ai/blog",
     type: "website",
+    images: ["/opengraph-image"],
   },
 };
 

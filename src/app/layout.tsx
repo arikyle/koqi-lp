@@ -30,11 +30,11 @@ const SITE_URL = "https://koqi.ai";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Koqi | Performance Intelligence for Real Estate Agents",
+    default: "Koqi | The AI workspace for real estate agents",
     template: "%s | Koqi",
   },
   description:
-    "Koqi is the AI workspace for real estate agents: CMAs, CRM, MLS search, prospecting and client collections in one place, with Koqi AI preparing the work for your approval. Free during beta.",
+    "The AI workspace for real estate agents: CMAs, CRM, prospecting and client collections in one place, with Koqi AI preparing the work. Free during beta.",
   keywords: [
     "real estate agent performance",
     "agent performance score",

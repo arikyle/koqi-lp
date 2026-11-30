@@ -328,27 +328,27 @@ export default function AgentsPage() {
               {[
                 {
                   screens: [
-                    { src: "/media/screen-cma-report.png", alt: "CMA report" },
-                    { src: "/media/screen-cma-estimate.png", alt: "CMA estimate value" },
-                    { src: "/media/screen-cma-comp-detail.png", alt: "Comp detail with adjustments" },
+                    { src: "/media/screen-cma-report.webp", alt: "CMA report" },
+                    { src: "/media/screen-cma-estimate.webp", alt: "CMA estimate value" },
+                    { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
                   ],
                   label: "Run CMAs, Build Your Score",
                   interval: 4000,
                 },
                 {
                   screens: [
-                    { src: "/media/app-koqi-chat.png", alt: "Koqi AI with the one thing worth your time today" },
-                    { src: "/media/app-today.png", alt: "Today view with your next step" },
-                    { src: "/media/app-tasks.png", alt: "Tasks waiting for your approval" },
+                    { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
+                    { src: "/media/app-today.webp", alt: "Today view with your next step" },
+                    { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
                   ],
                   label: "AI Coaching & Insights",
                   interval: 3500,
                 },
                 {
                   screens: [
-                    { src: "/media/screen-market-perspective.png", alt: "Market perspective signals" },
-                    { src: "/media/screen-market-decision.png", alt: "Decision brief" },
-                    { src: "/media/screen-market-negotiation.png", alt: "Negotiation pressure" },
+                    { src: "/media/screen-market-perspective.webp", alt: "Market perspective signals" },
+                    { src: "/media/screen-market-decision.webp", alt: "Decision brief" },
+                    { src: "/media/screen-market-negotiation.webp", alt: "Negotiation pressure" },
                   ],
                   label: "Market Intelligence",
                   interval: 4500,

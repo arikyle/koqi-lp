@@ -21,10 +21,10 @@ const callouts = [
 ];
 
 const aiScreens = [
-  { src: "/media/app-koqi-chat.png", alt: "Koqi AI greeting the agent with the one thing worth their time today" },
-  { src: "/media/app-today.png", alt: "Today view with the next step: prepare for the Smith buyers meeting" },
-  { src: "/media/app-tasks.png", alt: "Tasks list with a drafted follow-up waiting for the agent's approval" },
-  { src: "/media/app-make.png", alt: "Make folders holding saved CMAs, presentations, collections, campaigns and client drafts" },
+  { src: "/media/app-koqi-chat.webp", alt: "Koqi AI greeting the agent with the one thing worth their time today" },
+  { src: "/media/app-today.webp", alt: "Today view with the next step: prepare for the Smith buyers meeting" },
+  { src: "/media/app-tasks.webp", alt: "Tasks list with a drafted follow-up waiting for the agent's approval" },
+  { src: "/media/app-make.webp", alt: "Make folders holding saved CMAs, presentations, collections, campaigns and client drafts" },
 ];
 
 export function AICoach() {

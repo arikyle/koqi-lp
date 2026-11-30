@@ -125,7 +125,7 @@ export default function CMAToolPage() {
               className="overflow-hidden rounded-2xl border border-stone-200 shadow-2xl"
             >
               <img
-                src="/media/cma-valuation.png"
+                src="/media/cma-valuation.webp"
                 alt="Koqi CMA report for 22312 Delia Court showing estimated market value, confidence bands, and pricing slider"
                 className="w-full"
               />
@@ -166,7 +166,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-white/10"
               >
                 <img
-                  src="/media/cma-comp-detail.png"
+                  src="/media/cma-comp-detail.webp"
                   alt="Comparable property card showing relevance score, property details, selection rationale, and adjustment calculations"
                   className="w-full"
                 />
@@ -187,7 +187,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-stone-200 shadow-lg md:order-1"
               >
                 <img
-                  src="/media/cma-market-intel.png"
+                  src="/media/cma-market-intel.webp"
                   alt="Market intelligence dashboard showing months of supply, absorption rate, sale-to-list ratio, and trend charts for ZIP 91302"
                   className="w-full"
                 />
@@ -252,7 +252,7 @@ export default function CMAToolPage() {
                 className="overflow-hidden rounded-2xl border border-white/10"
               >
                 <img
-                  src="/media/cma-pricing-strategy.png"
+                  src="/media/cma-pricing-strategy.webp"
                   alt="Three pricing strategies showing conservative, market, and aspirational approaches with risk levels and trade-offs"
                   className="w-full"
                 />

@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: post.dateModified ?? post.datePublished,
       authors: ["Koqi"],
       tags: post.tags,
+      images: ["/opengraph-image"],
     },
     twitter: {
       card: "summary_large_image",
@@ -185,6 +186,7 @@ export default async function BlogPostPage({ params }: Props) {
         </nav>
       </header>
 
+      <main id="main">
       <article className="mx-auto max-w-3xl px-6 py-16">
         <div className="flex items-center gap-3 text-sm text-muted">
           <time dateTime={post.datePublished}>
@@ -231,6 +233,7 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </div>
       </article>
+      </main>
 
       {relatedPosts.length > 0 && (
         <section className="border-t border-stone-200 px-6 py-16">

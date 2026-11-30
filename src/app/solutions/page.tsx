@@ -10,43 +10,43 @@ import { AppStoreBadge } from "@/components/AppStoreBadge";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const cmaCenter = [
-  { src: "/media/screen-cma-report.png", alt: "CMA report cover" },
-  { src: "/media/screen-cma-estimate.png", alt: "Estimated market value" },
-  { src: "/media/screen-cma-comp-detail.png", alt: "Comp detail with adjustments" },
+  { src: "/media/screen-cma-report.webp", alt: "CMA report cover" },
+  { src: "/media/screen-cma-estimate.webp", alt: "Estimated market value" },
+  { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
 ];
 const cmaLeft = [
-  { src: "/media/screen-cma-property.png", alt: "Property entry" },
-  { src: "/media/screen-cma-market-context.png", alt: "Market context data" },
+  { src: "/media/screen-cma-property.webp", alt: "Property entry" },
+  { src: "/media/screen-cma-market-context.webp", alt: "Market context data" },
 ];
 const cmaRight = [
-  { src: "/media/screen-cma-value-evidence.png", alt: "Value evidence scatter" },
-  { src: "/media/screen-cma-market-position.png", alt: "Market position analysis" },
+  { src: "/media/screen-cma-value-evidence.webp", alt: "Value evidence scatter" },
+  { src: "/media/screen-cma-market-position.webp", alt: "Market position analysis" },
 ];
 
 const marketLeft = [
-  { src: "/media/screen-market-perspective.png", alt: "Perspective signal by ZIP" },
-  { src: "/media/screen-market-negotiation.png", alt: "Negotiation pressure map" },
+  { src: "/media/screen-market-perspective.webp", alt: "Perspective signal by ZIP" },
+  { src: "/media/screen-market-negotiation.webp", alt: "Negotiation pressure map" },
 ];
 const marketRight = [
-  { src: "/media/screen-market-decision.png", alt: "Decision brief with buyer leverage" },
-  { src: "/media/screen-market-price-detail.png", alt: "Price context and housing mix" },
+  { src: "/media/screen-market-decision.webp", alt: "Decision brief with buyer leverage" },
+  { src: "/media/screen-market-price-detail.webp", alt: "Price context and housing mix" },
 ];
 
 const aiScreens = [
-  { src: "/media/app-koqi-chat.png", alt: "Koqi AI with the one thing worth your time today" },
-  { src: "/media/app-today.png", alt: "Today view with your next step" },
-  { src: "/media/app-tasks.png", alt: "Tasks waiting for your approval" },
-  { src: "/media/app-make.png", alt: "Saved work folders" },
+  { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
+  { src: "/media/app-today.webp", alt: "Today view with your next step" },
+  { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
+  { src: "/media/app-make.webp", alt: "Saved work folders" },
 ];
 
 const crmLeft = [
-  { src: "/media/app-contacts.png", alt: "CRM contacts list" },
-  { src: "/media/app-leads.png", alt: "CRM leads pipeline" },
+  { src: "/media/app-contacts.webp", alt: "CRM contacts list" },
+  { src: "/media/app-leads.webp", alt: "CRM leads pipeline" },
 ];
 const crmRight = [
-  { src: "/media/app-pipeline.png", alt: "Deal pipeline by stage" },
-  { src: "/media/app-notifications.png", alt: "Notifications for new leads and opened reports" },
-  { src: "/media/app-contact.png", alt: "Contact profile" },
+  { src: "/media/app-pipeline.webp", alt: "Deal pipeline by stage" },
+  { src: "/media/app-notifications.webp", alt: "Notifications for new leads and opened reports" },
+  { src: "/media/app-contact.webp", alt: "Contact profile" },
 ];
 
 const tools = [

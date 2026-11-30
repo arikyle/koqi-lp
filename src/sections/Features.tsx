@@ -13,17 +13,17 @@ const features = [
   {
     title: "Your performance, quantified",
     body: "ACCS measures what matters: pricing accuracy, local expertise, confidence calibration, and consistency. One number. Always current. Impossible to game.",
-    screen: { src: "/media/screen-accs-performance.png", alt: "ACCS Performance breakdown by category" },
+    screen: { src: "/media/screen-accs-performance.webp", alt: "ACCS Performance breakdown by category" },
   },
   {
     title: "Train your pricing instincts on real deals",
     body: "Submit GPS-verified pricing estimates on real properties in your market. When they close, Koqi scores your accuracy. Every estimate sharpens your edge.",
-    screen: { src: "/media/screen-estimate-form.png", alt: "GPS-verified property estimate submission" },
+    screen: { src: "/media/screen-estimate-form.webp", alt: "GPS-verified property estimate submission" },
   },
   {
     title: "Know your market before your market knows you",
     body: "See where you dominate. See where you’re invisible. ZIP-level performance data turns guesswork into strategy.",
-    screen: { src: "/media/screen-property-map.png", alt: "Property map with ZIP-level accuracy data" },
+    screen: { src: "/media/screen-property-map.webp", alt: "Property map with ZIP-level accuracy data" },
   },
 ];
 

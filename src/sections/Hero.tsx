@@ -84,9 +84,9 @@ export function Hero() {
           The AI workspace for real estate agents
         </motion.p>
 
-        <div className="flex flex-col gap-0">
+        <h1 className="flex flex-col gap-0">
           {headlines.map((line, i) => (
-            <motion.h1
+            <motion.span
               key={i}
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -95,12 +95,12 @@ export function Hero() {
                 delay: 0.3 + i * 0.12,
                 ease: headlineEase,
               }}
-              className={`font-display leading-tight text-white ${line.className}`}
+              className={`block font-display leading-tight text-white ${line.className}`}
             >
               {line.text}
-            </motion.h1>
+            </motion.span>
           ))}
-        </div>
+        </h1>
 
         <motion.p
           initial={{ opacity: 0, y: 16 }}

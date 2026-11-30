@@ -251,16 +251,16 @@ export default function BrokeragesPage() {
               {[
                 {
                   screens: [
-                    { src: "/media/screen-agents-list.png", alt: "Agent rankings" },
-                    { src: "/media/screen-agent-details.png", alt: "Agent details" },
+                    { src: "/media/screen-agents-list.webp", alt: "Agent rankings" },
+                    { src: "/media/screen-agent-details.webp", alt: "Agent details" },
                   ],
                   label: "Team Rankings",
                   interval: 4000,
                 },
                 {
                   screens: [
-                    { src: "/media/screen-accs-performance.png", alt: "ACCS breakdown" },
-                    { src: "/media/screen-command-center.png", alt: "Command center" },
+                    { src: "/media/screen-accs-performance.webp", alt: "ACCS breakdown" },
+                    { src: "/media/screen-command-center.webp", alt: "Command center" },
                   ],
                   label: "Performance Analytics",
                   interval: 4500,

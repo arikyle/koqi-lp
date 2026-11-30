@@ -145,7 +145,7 @@ Every CMA you run feeds your ACCS score. When the property eventually sells, Koq
     description:
       "Reviews, transaction count, and years of experience are unreliable signals of agent quality. Here is what to look for instead, and the one question you should always ask.",
     datePublished: "2026-06-03",
-    category: "Consumer",
+    category: "Education",
     tags: ["choosing an agent", "home buying", "home selling", "agent quality", "consumer guide"],
     readingTime: "6 min read",
     content: `## The Old Playbook Is Broken
@@ -648,7 +648,7 @@ Koqi's AI coaching fills this gap by treating pricing as a trainable skill, not 
     description:
       "Reviews and transaction counts don't tell you if a real estate agent is actually skilled. Learn what metrics to look for and how ACCS provides verifiable quality signals.",
     datePublished: "2025-11-18",
-    category: "Consumer",
+    category: "Education",
     tags: ["choosing an agent", "agent quality", "consumer guide"],
     readingTime: "5 min read",
     content: `## The Problem with Current Agent Evaluation
@@ -702,7 +702,7 @@ When you can compare agents by actual pricing accuracy in your specific market, 
     description:
       "The true cost of a bad real estate agent is not the commission. It is the pricing. Overpricing and underpricing cost sellers tens of thousands of dollars in ways most never see.",
     datePublished: "2025-10-28",
-    category: "Consumer",
+    category: "Education",
     tags: ["choosing an agent", "consumer protection", "pricing mistakes"],
     readingTime: "5 min read",
     content: `## The Cost Nobody Talks About
@@ -1384,7 +1384,7 @@ The rest is up to you.`,
   },
   {
     slug: "one-thing-worth-your-time-today",
-    title: "The One Thing Worth Your Time Today: Why Agents Do Not Need Another Dashboard",
+    title: "The One Thing Worth Your Time Today: Skip the Dashboard",
     description:
       "Agents are buried in tools that report on the business and do none of it. Here is why a single prepared next step beats a screen full of charts.",
     datePublished: "2026-11-10",
@@ -1439,9 +1439,9 @@ That gap, between knowing the step and having it prepared, is where most of an a
   },
   {
     slug: "walk-into-a-listing-appointment-prepared",
-    title: "How to Walk Into a Listing Appointment With a Price You Can Defend",
+    title: "A Listing Appointment Price You Can Defend",
     description:
-      "Sellers do not hire the highest number. They hire the agent who can explain theirs. A practical guide to building a CMA that holds up at the kitchen table.",
+      "Sellers hire the agent who can explain their number. A practical guide to a CMA that holds up at the kitchen table.",
     datePublished: "2026-11-14",
     category: "Education",
     tags: ["listing appointment", "CMA", "pricing strategy", "seller presentation", "comparable sales"],
@@ -1496,7 +1496,7 @@ If the seller called a friend after you left and repeated your reasoning, would 
   },
   {
     slug: "farming-a-neighborhood-that-knows-your-name",
-    title: "Farming a Neighborhood: How to Become the Agent a Street Already Knows",
+    title: "Farming a Neighborhood: Be the Agent a Street Already Knows",
     description:
       "Geographic farming still works, but postcards alone do not. How to pick a farm, learn it properly and show up with something worth reading.",
     datePublished: "2026-11-18",
@@ -1555,7 +1555,7 @@ Pick a farm small enough to own. Learn it. Send something true every month. Talk
   },
   {
     slug: "your-crm-is-a-filing-cabinet",
-    title: "Your CRM Is a Filing Cabinet. Here Is How to Make It Work for You",
+    title: "Your CRM Is a Filing Cabinet. Make It Work for You",
     description:
       "A CRM remembers everything and does nothing. How to turn stored contacts into conversations without moving your whole business to a new system.",
     datePublished: "2026-11-21",
@@ -1610,9 +1610,9 @@ You will get replies. Then ask yourself how many more you would send if the find
   },
   {
     slug: "ai-drafts-you-approve",
-    title: "AI Drafts, You Approve: The Right Way for Agents to Use AI With Clients",
+    title: "AI Drafts, You Approve: Using AI With Clients the Right Way",
     description:
-      "AI can save an agent hours a week or cost them a client in one message. The difference is who has the final word. A practical standard for using AI in a relationship business.",
+      "AI can save an agent hours a week or cost them a client in one message. The difference is who has the final word.",
     datePublished: "2026-11-25",
     category: "Industry",
     tags: ["AI in real estate", "agent trust", "client communication", "automation", "Koqi AI"],

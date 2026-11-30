@@ -6,15 +6,15 @@ import { IPhoneFrame } from "@/components/IPhoneFrame";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const leftScreens = [
-  { src: "/media/app-farm-areas.png", alt: "Farm areas: draw the neighborhood you want to prospect on an aerial map" },
-  { src: "/media/screen-market-perspective.png", alt: "Market geography showing perspective signal by ZIP with heat map overlay" },
-  { src: "/media/screen-market-negotiation.png", alt: "Market geography showing negotiation pressure by ZIP" },
+  { src: "/media/app-farm-areas.webp", alt: "Farm areas: draw the neighborhood you want to prospect on an aerial map" },
+  { src: "/media/screen-market-perspective.webp", alt: "Market geography showing perspective signal by ZIP with heat map overlay" },
+  { src: "/media/screen-market-negotiation.webp", alt: "Market geography showing negotiation pressure by ZIP" },
 ];
 
 const rightScreens = [
-  { src: "/media/app-find-business.png", alt: "Find new business: choose a farm area or the agent network to see its people" },
-  { src: "/media/screen-market-decision.png", alt: "Decision brief showing buyer leverage score of 60 with market statistics" },
-  { src: "/media/screen-market-price-detail.png", alt: "Price context showing housing mix breakdown by property type" },
+  { src: "/media/app-find-business.webp", alt: "Find new business: choose a farm area or the agent network to see its people" },
+  { src: "/media/screen-market-decision.webp", alt: "Decision brief showing buyer leverage score of 60 with market statistics" },
+  { src: "/media/screen-market-price-detail.webp", alt: "Price context showing housing mix breakdown by property type" },
 ];
 
 export function Territory() {
