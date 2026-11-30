@@ -3,16 +3,16 @@ import Link from "next/link";
 import { getAllPosts, getAllCategories } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog | Real Estate Performance Intelligence Insights",
+  title: "Blog | Working smarter as a real estate agent",
   description:
-    "Expert insights on real estate agent performance metrics, pricing accuracy, ACCS scores, brokerage analytics, and the future of performance intelligence in real estate.",
+    "Practical writing for real estate agents on pricing, listing appointments, follow-up, prospecting and using AI well.",
   alternates: {
     canonical: "https://koqi.ai/blog",
   },
   openGraph: {
-    title: "Koqi Blog | Real Estate Performance Intelligence",
+    title: "Koqi Blog | Working smarter as a real estate agent",
     description:
-      "Expert insights on agent performance metrics, pricing accuracy, and brokerage analytics.",
+      "Practical writing for agents on pricing, follow-up, prospecting and using AI well.",
     url: "https://koqi.ai/blog",
     type: "website",
   },
@@ -43,11 +43,11 @@ export default function BlogPage() {
 
       <main className="mx-auto max-w-4xl px-6 py-16">
         <h1 className="font-display text-4xl text-ink md:text-5xl">
-          Performance Intelligence Blog
+          The Koqi Blog
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          Insights on real estate agent performance, pricing accuracy, and the
-          metrics that actually predict success.
+          Practical writing for agents on pricing, follow-up, prospecting and
+          using AI well.
         </p>
 
         <div className="mt-8 flex flex-wrap gap-2">
