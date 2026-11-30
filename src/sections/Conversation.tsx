@@ -81,15 +81,16 @@ export function Conversation() {
   const [step, setStep] = useState(0); // 0 ask, 1 answer, 2 card, 3 approved
   const [touched, setTouched] = useState(false);
   const s = scenarios[active];
+  // With animations off the prepared work is simply there.
+  const shown = reduced ? Math.max(step, 2) : step;
+  const go = (i: number) => {
+    setActive(i);
+    setStep(0);
+  };
 
   // The exchange plays once in view: the ask, the answer, then the prepared work.
   useEffect(() => {
-    if (!inView) return;
-    if (reduced) {
-      setStep(2);
-      return;
-    }
-    setStep(0);
+    if (!inView || reduced) return;
     const a = setTimeout(() => setStep(1), 700);
     const b = setTimeout(() => setStep(2), 1700);
     return () => {
@@ -101,9 +102,9 @@ export function Conversation() {
   // Until the visitor picks one, the three mornings rotate on their own.
   useEffect(() => {
     if (!inView || touched || reduced || step < 2) return;
-    const t = setTimeout(() => setActive((i) => (i + 1) % scenarios.length), step === 3 ? 2600 : 5200);
+    const t = setTimeout(() => go((active + 1) % scenarios.length), step === 3 ? 2600 : 5200);
     return () => clearTimeout(t);
-  }, [inView, touched, reduced, step]);
+  }, [inView, touched, reduced, step, active]);
 
   const dur = reduced ? 0 : 0.45;
 
@@ -135,7 +136,7 @@ export function Conversation() {
                 aria-selected={active === i}
                 onClick={() => {
                   setTouched(true);
-                  setActive(i);
+                  go(i);
                 }}
                 className={`group rounded-2xl px-6 py-5 text-left transition-colors duration-300 ${
                   active === i ? "bg-white text-ink" : "bg-white/[0.06] text-white/75 hover:bg-white/[0.12] hover:text-white"
@@ -167,7 +168,7 @@ export function Conversation() {
                   {s.ask}
                 </div>
 
-                {step >= 1 && (
+                {shown >= 1 && (
                   <motion.div
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -180,7 +181,7 @@ export function Conversation() {
                   </motion.div>
                 )}
 
-                {step >= 2 && (
+                {shown >= 2 && (
                   <motion.div
                     initial={{ opacity: 0, y: 14 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -198,10 +199,10 @@ export function Conversation() {
                           transition={{ duration: dur, delay: reduced ? 0 : 0.15 + i * 0.12, ease }}
                           className="flex items-start gap-3 text-base text-ink/80"
                         >
-                          <Check you={item.state === "you" && step < 3} />
+                          <Check you={item.state === "you" && shown < 3} />
                           <span>
                             {item.text}
-                            {item.state === "you" && step < 3 && (
+                            {item.state === "you" && shown < 3 && (
                               <span className="ml-2 text-sm font-medium text-amber-800">Needs you</span>
                             )}
                           </span>
@@ -210,7 +211,7 @@ export function Conversation() {
                     </ul>
 
                     <div className="mt-6 min-h-[48px]">
-                      {step < 3 ? (
+                      {shown < 3 ? (
                         <button
                           type="button"
                           onClick={() => {
