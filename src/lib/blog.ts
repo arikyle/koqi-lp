@@ -15,7 +15,7 @@ const posts: BlogPost[] = [
     slug: "how-accurate-are-automated-home-valuations",
     title: "How Accurate Are Automated Home Valuations? What the Data Actually Shows",
     description:
-      "Automated valuation models (AVMs) like Zestimates hit a wall around 7% error. Here is what causes that ceiling and how agent-input CMAs cut it nearly in half.",
+      "Automated valuation models (AVMs) like Zestimates hit a wall around 7% error. Here is what causes that ceiling and what an agent's own read of the home adds.",
     datePublished: "2026-06-18",
     category: "Industry",
     tags: ["AVM accuracy", "home valuation", "Zestimate", "CMA", "pricing accuracy"],
@@ -42,11 +42,11 @@ The accuracy ceiling exists because of what algorithms cannot see.
 
 ## What Happens When You Add Agent Input
 
-When a knowledgeable agent rates a property's condition and market position before running a valuation, accuracy improves dramatically.
+When a knowledgeable agent rates a property's condition and market position before running a valuation, the estimate starts from what the algorithm cannot see: the renovation, the deferred maintenance, the lot, the street.
 
-In benchmarks across California markets, adding a 30-second agent condition rating to the valuation engine cut median error to under 7%, verified against actual closing prices rather than list prices. That one input, the thing only a person who has seen the property can provide, was the difference.
+That 30-second condition rating is the one input only a person who has walked the property can provide. Koqi checks every estimate against the actual closing price, not the list price, so each agent can see how their own numbers hold up over time.
 
-This is not a surprise to anyone who works in real estate. The surprise is that no major platform had systematically measured the impact of combining algorithmic precision with human judgment. The data confirms what agents have always known: the algorithm needs them.
+This is not a surprise to anyone who works in real estate. The algorithm needs the agent.
 
 ## What This Means for Agents
 
