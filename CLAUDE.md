@@ -6,9 +6,9 @@ Performance intelligence platform for real estate. Single-page cinematic landing
 
 - **Design spec**: `.impeccable.md` in project root — read this before any visual work
 - **Stack**: Next.js 14+ / Tailwind v4 / Framer Motion / GSAP + ScrollTrigger / Lenis
-- **Fonts**: Fraunces 500 (display) + Inter 400/500 (body) via next/font
-- **Colors**: Background `#F7F5F1` / Ink `#1A1A1A` / Accent `#2A9D8F` / Muted `#666666`
-- **Logo**: Wordmark renders in `#2A9D8F` on page. Logo SVG source colors are NOT system tokens.
+- **Fonts**: Geist (headlines 600, body) and Geist Mono (data labels) via next/font, matching the app. No italic accent words.
+- **Colors**: the app's Ink and Sky: stone-950 `#0C0A09` / canvas `#FAFAF9` / ink `#1C1917` / sky `#0EA5E9` (`#38BDF8` on dark, `#0369A1` text on light)
+- **Logo**: the app's logo, `src/components/KoqiLogo.tsx` (ink with sky stem and i-dot)
 
 ## Design Bar
 
@@ -25,8 +25,8 @@ npm run lint   # eslint
 ## Structure
 
 ```
-src/components/  — Nav, LenisProvider, ACCSRing, DeviceFrame, ScrollCue
-src/sections/    — Hero, Tension, Features, ProductGlimpse, Rewards, Brokerage, Proof, FAQ, FinalCTA
+src/components/  — Nav, KoqiLogo, AppStoreBadge, LenisProvider, MotionProvider
+src/sections/    — home/ (Hero, Signals, DayTimeline, XRay, SellerCMA, FarmTrust, ProofBand, PageHero, FeatureRow, Closing) and FAQ
 src/app/         — layout.tsx (fonts, Lenis), page.tsx (composes sections), globals.css (tokens)
 ```
 

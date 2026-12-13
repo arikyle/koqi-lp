@@ -7,32 +7,32 @@
 }
 
 :root {
-  --color-stone-bg: #F7F5F1;
-  --color-ink: #1A1A1A;
-  --color-accent: #2A9D8F;
-  --color-muted: #666666;
-  /* Teal that holds 4.5:1 as text on cream and under white button text. */
-  --accent: #1C7A6E;
+  --color-stone-bg: #FAFAF9;
+  --color-ink: #1C1917;
+  --color-accent: #0EA5E9;
+  --color-muted: #57534E;
+  /* Sky text tone that holds 4.5:1 on stone and under white button text. */
+  --accent: #0369A1;
 }
 
-/* On dark sections the brighter brand teal is the readable one for text and marks. */
-[class*="bg-[#0A0A0A]"],
-[class*="bg-[#1A1A1A]"],
-[class*="bg-[#0a0a0a]"],
+/* On dark sections the lighter sky is the readable one for text and marks. */
+[class*="bg-[#0C0A09]"],
+[class*="bg-[#1C1917]"],
+[class*="bg-[#0C0A09]"],
 .bg-black,
 .bg-ink {
-  --accent: #2A9D8F;
+  --accent: #38BDF8;
 }
 
-/* A filled teal button always carries white text, so it keeps the deeper teal everywhere. */
+/* A filled sky button always carries white text, so it keeps the deeper sky everywhere. */
 .bg-accent {
-  --accent: #1C7A6E;
+  --accent: #0369A1;
 }
 
 a:focus-visible,
 button:focus-visible,
 [role="tab"]:focus-visible {
-  outline: 2px solid #2A9D8F;
+  outline: 2px solid #0EA5E9;
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -43,7 +43,7 @@ button:focus-visible,
   top: -80px;
   z-index: 100;
   border-radius: 999px;
-  background: #1A1A1A;
+  background: #1C1917;
   color: #fff;
   padding: 12px 20px;
   font-size: 14px;
@@ -63,13 +63,19 @@ button:focus-visible,
 }
 
 @theme inline {
-  --color-stone-bg: #F7F5F1;
-  --color-ink: #1A1A1A;
+  --color-stone-bg: #FAFAF9;
+  --color-ink: #1C1917;
   --color-accent: var(--accent);
-  --color-muted: #666666;
+  --color-muted: #57534E;
   --color-hero-overlay: rgba(0, 0, 0, 0.4);
-  --font-display: var(--font-fraunces);
-  --font-body: var(--font-inter);
+  --font-display: var(--font-geist);
+  --font-body: var(--font-geist);
+  --font-tight: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
+  --color-graphite: #0C0A09;
+  --color-panel: #1C1917;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-signal: #38BDF8;
 }
 
 body {
@@ -87,11 +93,11 @@ body {
 .hero-gradient {
   background: conic-gradient(
     from var(--hero-angle) at 30% 70%,
-    #1a1a1a 0deg,
+    #1C1917 0deg,
     #2d2926 60deg,
     #1f1d1b 120deg,
     #252220 200deg,
-    #1a1a1a 280deg,
+    #1C1917 280deg,
     #2a2624 360deg
   );
   animation: hero-rotate 40s linear infinite;
@@ -169,4 +175,49 @@ html.lenis body {
   10% { opacity: 1; }
   90% { opacity: 1; }
   100% { transform: translateY(-120px) scale(0.5); opacity: 0; }
+}
+
+/* Instrument styling for the homepage. */
+.headline {
+  font-family: var(--font-geist), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+.label {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.grid-bg-light {
+  background-image:
+    linear-gradient(rgba(26,26,26,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,26,26,0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 1px 0 rgba(255,255,255,0.05) inset, 0 30px 80px -30px rgba(0,0,0,0.6);
+}
+@keyframes ping-ring {
+  0% { transform: scale(0.4); opacity: 0.7; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.ping-ring { animation: ping-ring 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; transform-origin: center; transform-box: fill-box; }
+@media (prefers-reduced-motion: reduce) {
+  .ping-ring { animation: none; opacity: 0.35; }
+}
+
+/* Display type across every page: Geist, tight, never italic. */
+.font-display {
+  font-weight: 600;
+  letter-spacing: -0.03em;
 }

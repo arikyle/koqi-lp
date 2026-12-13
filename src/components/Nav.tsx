@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
+import { KoqiLogo } from "@/components/KoqiLogo";
 
 const navLinks = [
   { href: "/agents", label: "Agents" },
@@ -88,28 +89,25 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
 
   return (
     <>
-      <nav
-        className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-5 py-4 sm:px-8 sm:py-5 transition-all duration-500 ${
-          scrolled
-            ? "bg-stone-bg/80 shadow-[0_1px_0_0_#E7E5E4] backdrop-blur-xl"
-            : atTop
-              ? "bg-transparent"
-              : "bg-[#0A0A0A]/70 backdrop-blur-xl"
-        }`}
-      >
-        <Link href="/" className="group">
-          <img
-            src="/Koqi-BW.svg"
-            alt="Koqi"
-            width={64}
-            height={64}
-            className={`h-16 w-auto transition-all duration-300 group-hover:-translate-y-0.5 group-hover:opacity-80 ${
-              scrolled ? "" : "invert"
+      <nav className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
+        <div
+          className={`mx-auto flex max-w-[1200px] items-center justify-between rounded-full border py-2 pl-4 pr-2 transition-all duration-500 sm:pl-5 ${
+            scrolled
+              ? "border-black/[0.06] bg-[#FAFAF9]/80 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.18)] backdrop-blur-xl"
+              : atTop
+                ? "border-transparent bg-transparent"
+                : "border-white/[0.08] bg-[#0C0A09]/70 backdrop-blur-xl"
+          }`}
+        >
+        <Link href="/" className="group flex items-center" aria-label="Koqi home">
+          <KoqiLogo
+            className={`h-7 w-auto transition-colors duration-300 group-hover:opacity-80 ${
+              scrolled ? "text-ink" : "text-white"
             }`}
           />
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-7 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -152,7 +150,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
               } ${
                 scrolled
                   ? "border-stone-200 bg-stone-bg/95 shadow-lg backdrop-blur-xl"
-                  : "border-white/10 bg-[#1A1A1A]/90 shadow-2xl backdrop-blur-xl"
+                  : "border-white/10 bg-[#1C1917]/90 shadow-2xl backdrop-blur-xl"
               }`}
             >
               {resourceLinks.map((link) => (
@@ -186,7 +184,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
             href="https://apps.apple.com/app/koqi/id6761737958"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            className={`rounded-full px-5 py-2.5 text-sm font-medium transition-colors ${scrolled ? "bg-ink text-white hover:bg-black" : "bg-white text-ink hover:bg-white/90"}`}
           >
             Download App
           </a>
@@ -197,7 +195,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
             href="https://apps.apple.com/app/koqi/id6761737958"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${scrolled ? "bg-ink text-white" : "bg-white text-ink"}`}
           >
             Download App
           </a>
@@ -221,17 +219,18 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
             />
           </button>
         </div>
+        </div>
       </nav>
 
       {menuOpen && (
-        <div className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#0A0A0A]/95 backdrop-blur-md md:hidden">
+        <div className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#0C0A09]/95 backdrop-blur-md md:hidden">
           <div className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="font-display text-2xl text-white/80 transition-colors hover:text-accent"
+                className="headline text-3xl text-white/85 transition-colors hover:text-accent"
               >
                 {link.label}
               </Link>
@@ -240,7 +239,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
             <button
               type="button"
               onClick={() => setMobileResourcesOpen(!mobileResourcesOpen)}
-              className="font-display text-2xl text-white/80 transition-colors hover:text-accent flex items-center gap-2"
+              className="headline text-3xl text-white/85 transition-colors hover:text-accent flex items-center gap-2"
             >
               Resources
               <svg

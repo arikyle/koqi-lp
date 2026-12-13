@@ -4,6 +4,7 @@ import { Nav } from "@/components/Nav";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import { blogPostSchema, breadcrumbSchema } from "@/lib/schema";
+import { SiteFooter } from "@/sections/home/Closing";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -55,7 +56,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <h2
           key={i}
-          className="mb-4 mt-12 font-display text-2xl text-ink first:mt-0"
+          className="mb-4 mt-14 text-[28px] font-semibold tracking-[-0.025em] text-ink first:mt-0"
         >
           {line.slice(3)}
         </h2>
@@ -64,14 +65,14 @@ function renderMarkdown(content: string) {
       elements.push(
         <h3
           key={i}
-          className="mb-3 mt-8 font-display text-xl text-ink"
+          className="mb-3 mt-10 text-[22px] font-semibold tracking-[-0.02em] text-ink"
         >
           {line.slice(4)}
         </h3>
       );
     } else if (line.startsWith("- **")) {
       elements.push(
-        <li key={i} className="mb-2 text-base leading-relaxed text-muted">
+        <li key={i} className="mb-2 text-base leading-relaxed text-ink/70">
           <span
             dangerouslySetInnerHTML={{
               __html: line
@@ -109,7 +110,7 @@ function renderMarkdown(content: string) {
               {rows.map((row, ri) => (
                 <tr key={ri} className="border-b border-stone-100">
                   {row.map((cell, ci) => (
-                    <td key={ci} className="py-2 pr-4 text-muted">
+                    <td key={ci} className="py-2 pr-4 text-ink/70">
                       {cell}
                     </td>
                   ))}
@@ -125,7 +126,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <li
           key={i}
-          className="mb-2 text-base leading-relaxed text-muted"
+          className="mb-2 text-base leading-relaxed text-ink/70"
           dangerouslySetInnerHTML={{
             __html: line
               .replace(/^\d+\.\s+/, "")
@@ -140,7 +141,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <p
           key={i}
-          className="mb-4 text-base leading-relaxed text-muted"
+          className="mb-4 text-base leading-relaxed text-ink/70"
           dangerouslySetInnerHTML={{
             __html: line
               .replace(/\*\*(.*?)\*\*/g, '<strong class="text-ink">$1</strong>')
@@ -169,97 +170,82 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3);
 
   return (
-    <div className="min-h-screen bg-stone-bg">
-      <Nav initialTone="light" />
-      <div className="h-24" aria-hidden="true" />
-
+    <>
+      <Nav />
       <main id="main">
-      <article className="mx-auto max-w-3xl px-6 py-16">
-        <Link href="/blog" className="mb-8 inline-block text-sm text-muted transition-colors hover:text-ink">
-          &larr; All posts
-        </Link>
-        <div className="flex items-center gap-3 text-sm text-muted">
-          <time dateTime={post.datePublished}>
-            {new Date(post.datePublished).toLocaleDateString("en-US", {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
-          </time>
-          <span aria-hidden="true">&middot;</span>
-          <span>{post.readingTime}</span>
-          <span aria-hidden="true">&middot;</span>
-          <span>{post.category}</span>
-        </div>
+        <header className="relative overflow-hidden bg-[#0C0A09] px-6 pb-16 pt-36 text-white md:pt-44">
+          <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_70%_30%,black,transparent_70%)]" />
+          <div className="relative mx-auto max-w-3xl">
+            <Link href="/blog" className="label text-white/50 transition-colors hover:text-white">
+              &larr; All posts
+            </Link>
+            <p className="label mt-8 text-white/45">
+              {post.category} ·{" "}
+              <time dateTime={post.datePublished}>
+                {new Date(post.datePublished).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                })}
+              </time>{" "}
+              · {post.readingTime}
+            </p>
+            <h1 className="headline mt-5 text-[34px] md:text-[52px]">{post.title}</h1>
+            <p className="mt-5 text-lg leading-relaxed text-white/60">{post.description}</p>
+          </div>
+        </header>
 
-        <h1 className="mt-6 font-display text-3xl leading-snug text-ink md:text-4xl md:leading-snug">
-          {post.title}
-        </h1>
+        <article className="bg-white px-6 py-16 md:py-20">
+          <div className="mx-auto max-w-3xl [&_p]:text-[17px] [&_p]:leading-[1.75] [&_li]:text-[17px]">
+            {renderMarkdown(post.content)}
 
-        <p className="mt-4 text-lg text-muted">{post.description}</p>
+            <div className="mt-16 rounded-[22px] bg-[#0C0A09] p-8 text-white md:p-10">
+              <p className="label text-white/45">Koqi</p>
+              <p className="headline mt-3 text-2xl md:text-3xl">Find the sellers already in your contacts.</p>
+              <p className="mt-3 max-w-[460px] text-[15px] leading-relaxed text-white/60">
+                Every morning, three homeowners worth calling, with the reason and an opener. Free during beta.
+              </p>
+              <a
+                href="https://apps.apple.com/app/koqi/id6761737958"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-block rounded-full bg-white px-6 py-3 text-[15px] font-medium text-ink transition-colors hover:bg-white/90"
+              >
+                Download for iPhone
+              </a>
+            </div>
 
-        <div className="mt-12">{renderMarkdown(post.content)}</div>
-
-        <div className="mt-16 rounded-2xl bg-accent/5 border border-accent/10 p-8 text-center">
-          <p className="font-display text-xl text-ink">
-            Ready to build your ACCS score?
-          </p>
-          <p className="mt-2 text-sm text-muted">
-            Join the public beta and start quantifying your real estate skills.
-          </p>
-          <a
-            href="https://koqi.ai/#"
-            className="mt-6 inline-block rounded-full bg-accent px-8 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
-          >
-            Get Early Access
-          </a>
-        </div>
-
-        <div className="mt-4 flex flex-wrap gap-2">
-          {post.tags.map((tag) => (
-            <span key={tag} className="text-xs text-muted/70">
-              #{tag.replace(/\s+/g, "-")}
-            </span>
-          ))}
-        </div>
-      </article>
-      </main>
-
-      {relatedPosts.length > 0 && (
-        <section className="border-t border-stone-200 px-6 py-16">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="font-display text-2xl text-ink">
-              More from Koqi
-            </h2>
-            <div className="mt-8 space-y-8">
-              {relatedPosts.map((related) => (
-                <article key={related.slug}>
-                  <h3 className="font-display text-lg text-ink transition-colors hover:text-accent">
-                    <Link href={`/blog/${related.slug}`}>
-                      {related.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-1 text-sm text-muted">
-                    {related.description}
-                  </p>
-                </article>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {post.tags.map((tag) => (
+                <span key={tag} className="label rounded-full border border-ink/10 px-3 py-1 text-[10px] text-ink/45">
+                  {tag}
+                </span>
               ))}
             </div>
           </div>
-        </section>
-      )}
+        </article>
 
-      <footer className="border-t border-stone-200 px-6 py-8">
-        <p className="text-center text-sm text-muted">
-          <Link href="/" className="hover:text-accent transition-colors">
-            koqi.ai
-          </Link>
-          {" "}&middot;{" "}
-          <a href="mailto:hello@koqi.ai" className="hover:text-accent transition-colors">
-            hello@koqi.ai
-          </a>
-        </p>
-      </footer>
+        {relatedPosts.length > 0 && (
+          <section className="bg-[#F5F5F4] px-6 py-16 md:py-20">
+            <div className="mx-auto max-w-[1200px]">
+              <p className="label text-ink/45">More from Koqi</p>
+              <div className="mt-6 grid gap-px overflow-hidden rounded-[22px] border border-ink/[0.08] bg-ink/[0.08] md:grid-cols-3">
+                {relatedPosts.map((related) => (
+                  <article key={related.slug} className="relative bg-white p-7">
+                    <h3 className="text-[18px] font-semibold leading-snug tracking-[-0.01em]">
+                      <Link href={`/blog/${related.slug}`} className="after:absolute after:inset-0 hover:text-[#0369A1]">
+                        {related.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-[14px] leading-relaxed text-ink/55">{related.description}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+      </main>
+      <SiteFooter />
 
       <script
         type="application/ld+json"
@@ -287,6 +273,6 @@ export default async function BlogPostPage({ params }: Props) {
           ),
         }}
       />
-    </div>
+    </>
   );
 }

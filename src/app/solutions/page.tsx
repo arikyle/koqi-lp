@@ -1,592 +1,125 @@
-"use client";
-
-import { motion } from "framer-motion";
-import Link from "next/link";
 import { Nav } from "@/components/Nav";
-import { IPhoneFrame } from "@/components/IPhoneFrame";
-import { MagneticButton } from "@/components/MagneticButton";
-import { AppStoreBadge } from "@/components/AppStoreBadge";
+import { PageHero } from "@/sections/home/PageHero";
+import { FeatureRow } from "@/sections/home/FeatureRow";
+import { Closing } from "@/sections/home/Closing";
 
-const ease = [0.22, 1, 0.36, 1] as const;
-
-const cmaCenter = [
-  { src: "/media/screen-cma-report.webp", alt: "CMA report cover" },
-  { src: "/media/screen-cma-estimate.webp", alt: "Estimated market value" },
-  { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
+const tour = [
+  ["Koqi AI", "#ai"],
+  ["Seller CMA", "#cma"],
+  ["Market", "#market"],
+  ["CRM", "#crm"],
+  ["Farms", "#farms"],
+  ["Campaigns", "#campaigns"],
 ];
-const cmaLeft = [
-  { src: "/media/screen-cma-property.webp", alt: "Property entry" },
-  { src: "/media/screen-cma-market-context.webp", alt: "Market context data" },
-];
-const cmaRight = [
-  { src: "/media/screen-cma-value-evidence.webp", alt: "Value evidence scatter" },
-  { src: "/media/screen-cma-market-position.webp", alt: "Market position analysis" },
-];
-
-const marketLeft = [
-  { src: "/media/screen-market-perspective.webp", alt: "Perspective signal by ZIP" },
-  { src: "/media/screen-market-negotiation.webp", alt: "Negotiation pressure map" },
-];
-const marketRight = [
-  { src: "/media/screen-market-decision.webp", alt: "Decision brief with buyer leverage" },
-  { src: "/media/screen-market-price-detail.webp", alt: "Price context and housing mix" },
-];
-
-const aiScreens = [
-  { src: "/media/app-pro-brief.webp", alt: "Morning brief with ranked calls and the reason for each" },
-  { src: "/media/app-pro-neighbor.webp", alt: "Neighbor just sold: a home closed near one of your homeowners" },
-  { src: "/media/app-pro-radar.webp", alt: "Homeowner intent radar: who opened your shared CMAs" },
-  { src: "/media/app-pro-home.webp", alt: "Koqi home with a suggested call and a Get a listing appointment starting point" },
-];
-
-const crmLeft = [
-  { src: "/media/app-contacts.webp", alt: "CRM contacts list" },
-  { src: "/media/app-leads.webp", alt: "CRM leads pipeline" },
-];
-const crmRight = [
-  { src: "/media/app-pipeline.webp", alt: "Deal pipeline by stage" },
-  { src: "/media/app-notifications.webp", alt: "Notifications for new leads and opened reports" },
-  { src: "/media/app-contact.webp", alt: "Contact profile" },
-];
-
-const tools = [
-  { label: "Koqi AI", desc: "Prepares the next step", anchor: "ai" },
-  { label: "CMA", desc: "A price you can defend", anchor: "cma" },
-  { label: "Market", desc: "Know the neighborhood", anchor: "market-insights" },
-  { label: "CRM", desc: "Every client, in context", anchor: "crm" },
-  { label: "Campaigns", desc: "Outreach worth opening", anchor: "campaigns" },
-];
-
-function ToolMap() {
-  const pts = [
-    { left: "50%", top: "10%" },
-    { left: "88%", top: "37.6%" },
-    { left: "73.5%", top: "82.4%" },
-    { left: "26.5%", top: "82.4%" },
-    { left: "12%", top: "37.6%" },
-  ];
-
-  return (
-    <motion.div
-      initial={false}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.8, delay: 0.3 }}
-      className="relative mx-auto aspect-square w-full max-w-[380px]"
-    >
-      <div className="absolute left-1/2 top-1/2 z-10 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-[#0A0A0A]">
-        <svg
-          viewBox="235 65 600 570"
-          className="h-6 w-6"
-          aria-hidden="true"
-        >
-          <path fill="rgba(255,255,255,0.4)" d="M413.53,86.95c11.1,0,10.18,10.18,10.18,10.18v173.83l-168.81,171.92V99.28c0-14.59,13.63-13.15,13.63-13.15,0,0,133.9.82,145,.82ZM254.11,464.82v144.83c0,10.92,9.22,9.22,9.22,9.22h24.9s163.8-167.54,172.26-176c8.46-8.46,16.29,0,16.29,0l173.04,176h165.42c6.18,0,5.95-3.31,5.95-7.35s-6.11-9.17-6.11-9.17c0,0-230.14-235.17-241.31-246.34-11.17-11.17,0-21.42,0-21.42,0,0,238.62-235.6,238.82-242.87.21-7.27-6.65-5.82-6.65-5.82,0,0-175.78-.21-180.77,0s-8.73,5.82-8.73,5.82L254.11,464.82Z"/>
-        </svg>
-      </div>
-
-      {tools.map((tool, i) => (
-        <motion.a
-          key={tool.anchor}
-          href={`#${tool.anchor}`}
-          initial={{ y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.5 + i * 0.08, ease }}
-          className="group absolute -translate-x-1/2 -translate-y-1/2 text-center"
-          style={pts[i]}
-        >
-          <span className="block font-display text-[15px] text-white/85 transition-colors group-hover:text-accent md:text-[19px]">
-            {tool.label}
-          </span>
-          <span className="mt-1 block text-[11px] text-white/20 transition-colors group-hover:text-accent md:text-xs">
-            {tool.desc}
-          </span>
-        </motion.a>
-      ))}
-    </motion.div>
-  );
-}
 
 export default function SolutionsPage() {
   return (
     <>
       <Nav />
       <main id="main">
-        {/* Hero */}
-        <section className="relative overflow-hidden bg-[#0A0A0A] px-6 pb-24 pt-40 md:pb-32 md:pt-32">
-          <div
-            className="pointer-events-none absolute inset-0 opacity-[0.12]"
-            style={{
-              background:
-                "radial-gradient(ellipse at 50% 70%, #2A9D8F 0%, transparent 50%)",
-            }}
-            aria-hidden="true"
-          />
-
-          <div className="relative z-10 mx-auto max-w-6xl">
-            <div className="grid items-center gap-16 md:grid-cols-2">
-              <div>
-                <motion.h1
-                  initial={{ scale: 0.92, filter: "blur(8px)" }}
-                  animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-                  transition={{ duration: 1, ease }}
-                  className="font-display text-[40px] leading-[1.08] text-white sm:text-6xl md:text-[72px]"
-                >
-                  One conversation.
-                  <br />
-                  Everything behind it.
-                </motion.h1>
-
-                <motion.p
-                  initial={{ y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 0.3, ease }}
-                  className="mt-8 max-w-xl text-xl leading-relaxed text-white/50"
-                >
-                  Your CMAs, clients, market and outreach live in one place, and
-                  Koqi AI works across all of it. Ask for what you need. The
-                  work arrives prepared, for you to approve.
-                </motion.p>
-              </div>
-
-              <motion.div
-                initial={false}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-              >
-                <ToolMap />
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── CMA ENGINE ── */}
-        <section id="cma" className="bg-stone-bg px-6 py-24 md:py-40">
-          <div className="mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.6, ease }}
-            >
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
-                CMA Engine
-              </p>
-              <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                A CMA you can defend in the living room.
-              </h2>
-              <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-ink/70">
-                Most CMA tools hand you comps and walk away. Koqi walks you
-                through the valuation, scores every comp by relevance, applies
-                market-aware adjustments, and checks itself against verified
-                sale prices when the property closes. Run ten CMAs and
-                you&apos;ll feel the difference in your pricing instincts. Run
-                fifty and your ACCS score proves it.
-              </p>
-            </motion.div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-6xl">
-            <div
-              className="flex items-center justify-center gap-0 md:gap-4"
-              style={{ perspective: 1200 }}
-            >
-              <motion.div
-                initial={{ opacity: 0, x: -80 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, delay: 0.1, ease }}
-                className="hidden md:block"
-                style={{
-                  transform: "rotate(-8deg) translateY(24px) scale(0.88)",
-                }}
-              >
-                <IPhoneFrame screens={cmaLeft} interval={4000} />
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 60 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.8, ease }}
-                className="relative z-10"
-              >
-                <IPhoneFrame screens={cmaCenter} interval={3500} />
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 80 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, delay: 0.1, ease }}
-                className="hidden md:block"
-                style={{
-                  transform: "rotate(8deg) translateY(24px) scale(0.88)",
-                }}
-              >
-                <IPhoneFrame screens={cmaRight} interval={4500} />
-              </motion.div>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-5xl">
-            <motion.p
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, ease }}
-              className="max-w-[640px] text-lg leading-relaxed text-ink/60"
-            >
-              Every comp shows why it is there. Every adjustment is in dollars
-              a seller can follow. The report gives an honest range and
-              pricing positions for the conversation. Share it as a live link or export a
-              polished PDF with your branding on every page.
-            </motion.p>
-          </div>
-        </section>
-
-        {/* ── MARKET INTELLIGENCE ── */}
-        <section id="market-insights" className="bg-[#0A0A0A] px-6 py-24 md:py-40">
-          <div className="mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.6, ease }}
-            >
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
-                Market Intelligence
-              </p>
-              <h2 className="mt-6 font-display text-[32px] leading-snug text-white sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                Know your ZIP better than anyone selling in it.
-              </h2>
-              <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-white/50">
-                Koqi maps negotiation pressure, buyer leverage, and perspective
-                signals across every ZIP in your territory. Not a quarterly
-                PDF. A living view that shifts when the market shifts.
-              </p>
-            </motion.div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-4xl">
-            <div
-              className="flex flex-col items-center justify-center gap-8 md:flex-row md:gap-12"
-              style={{ perspective: 1200 }}
-            >
-              <motion.div
-                initial={{ opacity: 0, x: -50, rotateY: 10 }}
-                whileInView={{ opacity: 1, x: 0, rotateY: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, ease }}
-                style={{ transform: "rotate(-4deg)" }}
-              >
-                <IPhoneFrame screens={marketLeft} interval={4000} />
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 50, rotateY: -10 }}
-                whileInView={{ opacity: 1, x: 0, rotateY: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, delay: 0.15, ease }}
-                style={{ transform: "rotate(4deg)" }}
-              >
-                <IPhoneFrame screens={marketRight} interval={4500} />
-              </motion.div>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-5xl">
-            <motion.p
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, ease }}
-              className="max-w-[640px] text-lg leading-relaxed text-white/40"
-            >
-              Pull up a ZIP before a listing appointment and you&apos;ll know
-              the buyer leverage score, the median asking price, listings with
-              cuts, average market time, and the housing mix by property type.
-              Your scoreboard. Updated with every closing.
-            </motion.p>
-          </div>
-        </section>
-
-        {/* ── KOQI AI ── */}
-        <section id="ai" className="bg-stone-bg px-6 py-24 md:py-40">
-          <div className="mx-auto max-w-5xl">
-            <div className="grid items-center gap-16 md:grid-cols-2">
-              <motion.div
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.6, ease }}
-              >
-                <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
-                  Koqi AI
-                </p>
-                <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[56px] md:leading-[1.1]">
-                  Three calls worth making today. Already prepared.
-                </h2>
-                <p className="mt-8 text-xl leading-relaxed text-ink/70">
-                  Every weekday at 8 AM, Koqi AI checks your contacts against
-                  recent local sales and the CMAs you have shared, then hands you
-                  up to three calls with the reason and an opener. Ask it
-                  anything in between. You review everything before it ships.
-                </p>
-                <p className="mt-6 text-base leading-relaxed text-ink/40">
-                  Nothing leaves your account without your approval.
-                </p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, delay: 0.2, ease }}
-                className="flex justify-center"
-                style={{ perspective: 1200 }}
-              >
-                <div style={{ transform: "scale(1.1)" }}>
-                  <IPhoneFrame screens={aiScreens} interval={3000} />
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── CRM ── */}
-        <section id="crm" className="bg-[#0A0A0A] px-6 py-24 md:py-40">
-          <div className="mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.6, ease }}
-            >
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
-                CRM
-              </p>
-              <h2 className="mt-6 font-display text-[32px] leading-snug text-white sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                Your entire pipeline, from stranger to closing.
-              </h2>
-              <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-white/50">
-                Connect Follow Up Boss or Lofty and your contacts, deals,
-                notes, and call logs flow in automatically. Import property
-                owner lists and Koqi builds a prospecting database with seller
-                opportunity scores. Define farm areas by ZIP code and the AI
-                monitors them for listing opportunities. When a prospect is
-                ready, promote them to your CRM with one tap.
-              </p>
-
-              <div className="mt-10 flex items-center gap-8">
-                <p className="text-xs font-medium uppercase tracking-[0.15em] text-white/25">
-                  Integrates with
-                </p>
-                <div className="flex items-center gap-6">
-                  <svg viewBox="0 0 140 28" className="h-6 w-auto" aria-label="Follow Up Boss">
-                    <text x="0" y="21" fill="#E8552D" fontFamily="system-ui, -apple-system, sans-serif" fontSize="15" fontWeight="800" letterSpacing="-0.3">
-                      Follow Up Boss
-                    </text>
-                  </svg>
-                  <svg viewBox="0 0 60 28" className="h-6 w-auto" aria-label="Lofty">
-                    <text x="0" y="21" fill="#3B82F6" fontFamily="system-ui, -apple-system, sans-serif" fontSize="17" fontWeight="700" letterSpacing="-0.5">
-                      Lofty
-                    </text>
-                  </svg>
-                </div>
-              </div>
-            </motion.div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-4xl">
-            <div
-              className="flex flex-col items-center justify-center gap-8 md:flex-row md:gap-12"
-              style={{ perspective: 1200 }}
-            >
-              <motion.div
-                initial={{ opacity: 0, x: -50, rotateY: 10 }}
-                whileInView={{ opacity: 1, x: 0, rotateY: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, ease }}
-                style={{ transform: "rotate(-4deg)" }}
-              >
-                <IPhoneFrame screens={crmLeft} interval={4000} />
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 50, rotateY: -10 }}
-                whileInView={{ opacity: 1, x: 0, rotateY: 0 }}
-                viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.9, delay: 0.15, ease }}
-                style={{ transform: "rotate(4deg)" }}
-              >
-                <IPhoneFrame screens={crmRight} interval={3500} />
-              </motion.div>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-20 max-w-5xl">
-            <motion.p
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, ease }}
-              className="max-w-[640px] text-lg leading-relaxed text-white/40"
-            >
-              The AI reads your full pipeline: prospects, contacts, deals, and
-              live market data. Ask where to prospect next and it shows you where
-              you&apos;ll win.
-            </motion.p>
-          </div>
-        </section>
-
-        {/* ── CAMPAIGNS ── */}
-        <section id="campaigns" className="bg-stone-bg px-6 py-24 md:py-40">
-          <div className="mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.6, ease }}
-            >
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
-                Campaigns
-              </p>
-              <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[64px] md:leading-[1.1]">
-                Outreach that proves you know the neighborhood.
-              </h2>
-              <p className="mt-8 max-w-[640px] text-xl leading-relaxed text-ink/70">
-                Most agent outreach is generic, mass-produced, and ignored.
-                Koqi&apos;s campaign system writes letters and emails backed by
-                actual property data, market intelligence, and your verified
-                track record.
-              </p>
-            </motion.div>
-
-            <div className="mt-16 grid gap-8 sm:grid-cols-3">
-              {[
-                {
-                  title: "AI-drafted, data-backed",
-                  body: "The AI writes personalized buyer interest letters using real comps and market conditions for each property. Not templates. Not mail merge. Outreach that reads like you did the homework, because the AI actually did.",
-                },
-                {
-                  title: "Audience builder",
-                  body: "Choose a farm area or a list and Koqi AI tailors the message to the people in it.",
-                },
-                {
-                  title: "Sent as you, reviewed by you",
-                  body: "Campaigns go out through your own connected Gmail after you review them. Unsubscribes are always honoured.",
-                },
-              ].map((item, i) => (
-                <motion.div
-                  key={i}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-5%" }}
-                  transition={{ duration: 0.6, delay: i * 0.1, ease }}
-                  className=""
-                >
-                  <h3 className="font-display text-lg text-accent">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-base leading-relaxed text-muted">
-                    {item.body}
-                  </p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ── CTA ── */}
-        <section className="bg-[#0A0A0A] px-6 py-24 md:py-32">
-          <div className="mx-auto max-w-3xl text-center">
-            <motion.h2
-              initial={{ opacity: 0, scale: 0.88, filter: "blur(6px)" }}
-              whileInView={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.8, ease }}
-              className="font-display text-[32px] leading-snug text-white sm:text-5xl md:text-[64px] md:leading-tight"
-            >
-              Start with one tool.
-              <br />
-              The rest follow.
-            </motion.h2>
-
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2, ease }}
-              className="mx-auto mt-8 max-w-md text-lg leading-relaxed text-white/50"
-            >
-              Run a CMA. Connect your CRM. Launch a campaign. Let the AI
-              take it from there. Every action feeds the system and the
-              system feeds you back.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.4, ease }}
-              className="mt-10 flex flex-col items-center gap-5"
-            >
-              <AppStoreBadge />
-
-              <MagneticButton
-                href="https://form.typeform.com/to/d7BbovyW"
-                strength={0.3}
-              >
-                <span className="text-sm font-medium text-white/40 transition-colors duration-300 hover:text-accent">
-                  Or request a demo &rarr;
+        <PageHero
+          eyebrow="The product"
+          title="One app."
+          dim="The whole path to a listing."
+          body="Your contacts, CMAs, market and outreach live in one place, and Koqi AI works across all of it. Ask for what you need. The work arrives prepared, for you to approve."
+          image="/media/property-twilight.jpg"
+          secondary={{ label: "Take the tour", href: "#ai" }}
+        >
+          <nav aria-label="Product tour" className="panel grid grid-cols-2 gap-px overflow-hidden rounded-[22px] bg-white/[0.06]">
+            {tour.map(([label, href], i) => (
+              <a key={href} href={href} className="group bg-[#151311]/90 p-5 transition-colors hover:bg-[#1C1917]">
+                <span className="label text-white/35">{String(i + 1).padStart(2, "0")}</span>
+                <span className="mt-6 flex items-center justify-between text-[17px] font-medium text-white">
+                  {label}
+                  <span className="text-white/30 transition-colors group-hover:text-[#38BDF8]" aria-hidden="true">→</span>
                 </span>
-              </MagneticButton>
+              </a>
+            ))}
+          </nav>
+        </PageHero>
 
-              <p className="mt-2 text-sm text-white/30">
-                Free during beta. Your score starts building on day one.
-              </p>
-            </motion.div>
-          </div>
-        </section>
-
-        <footer className="border-t border-stone-200 bg-stone-bg px-6 py-12">
-          <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-              <Link
-                href="/"
-                className="text-sm font-medium text-ink transition-colors hover:text-accent"
-              >
-                koqi.ai
-              </Link>
-              <Link
-                href="/agents"
-                className="text-sm text-muted transition-colors hover:text-accent"
-              >
-                Agents
-              </Link>
-              <Link
-                href="/brokerages"
-                className="text-sm text-muted transition-colors hover:text-accent"
-              >
-                Brokerages
-              </Link>
-              <Link
-                href="/solutions"
-                className="text-sm text-accent transition-colors"
-              >
-                Solutions
-              </Link>
-              <Link
-                href="/pricing"
-                className="text-sm text-muted transition-colors hover:text-accent"
-              >
-                Pricing
-              </Link>
-            </div>
-            <p className="text-xs text-muted/60">
-              &copy; {new Date().getFullYear()} Koqi. All rights reserved.
-            </p>
-          </div>
-        </footer>
+        <FeatureRow
+          id="ai"
+          eyebrow="Koqi AI"
+          title="Three calls worth making today."
+          dim="Already prepared."
+          body="Every weekday at 8 AM, Koqi AI checks your contacts against recent local sales and the CMAs you have shared, then hands you up to three calls with the reason and an opener. Ask it anything in between. Nothing leaves your account without your approval."
+          points={[
+            ["Ask in plain words", "\"Get me a listing appointment this week\" returns a plan."],
+            ["Drafts, not sends", "Email, CMA and follow-up wait for your approval."],
+          ]}
+          shots={[
+            { src: "/media/app-pro-home.webp", alt: "Koqi AI home with suggested next steps" },
+            { src: "/media/app-pro-brief.webp", alt: "Morning brief with ranked calls" },
+          ]}
+        />
+        <FeatureRow
+          id="cma"
+          dark
+          flip
+          eyebrow="Seller CMA"
+          title="A CMA you can defend."
+          dim="In any living room."
+          body="Koqi walks you through the valuation, scores every comp by relevance and applies market-aware adjustments in dollars a seller can follow. Share it as a live link where sellers test a list price and see their net proceeds, or export a branded PDF."
+          points={[
+            ["Every comp explained", "Why it was picked, and what it adds or takes away."],
+            ["Live net proceeds", "Sellers drag the price and see what they keep."],
+          ]}
+          shots={[
+            { src: "/media/app-pro-cma-net.webp", alt: "Live CMA with net proceeds slider" },
+            { src: "/media/app-pro-cma-value.webp", alt: "CMA decision brief with value range" },
+          ]}
+        />
+        <FeatureRow
+          id="market"
+          eyebrow="Market intelligence"
+          title="Know the ZIP cold."
+          dim="Before you walk in."
+          body="Pull up a ZIP before a listing appointment and see buyer leverage, the median asking price, listings with price cuts, average market time and the housing mix. A living view that shifts when the market does."
+          shots={[
+            { src: "/media/screen-market-perspective.webp", alt: "ZIP market perspective" },
+            { src: "/media/screen-market-price-detail.webp", alt: "ZIP price detail" },
+          ]}
+        />
+        <FeatureRow
+          id="crm"
+          dark
+          flip
+          eyebrow="CRM"
+          title="Your whole pipeline."
+          dim="From stranger to closing."
+          body="Connect Follow Up Boss or Lofty and your contacts, deals, notes and call logs come in on a schedule, one way. Koqi never writes back to your CRM. Ask where to prospect next and it reads your whole pipeline to answer."
+          points={[
+            ["Works with", "Follow Up Boss, Lofty, Gmail, Google Calendar and iPhone contacts."],
+            ["One-tap outcomes", "Tap Booked appt when a call lands, so you see what works."],
+          ]}
+          shots={[
+            { src: "/media/app-contacts.webp", alt: "Contacts list" },
+            { src: "/media/app-pipeline.webp", alt: "Pipeline by stage" },
+          ]}
+        />
+        <FeatureRow
+          id="farms"
+          eyebrow="Farms"
+          title="Start with the doors"
+          dim="most likely to open."
+          body="Draw the neighborhood you want to own, or upload the list from your title rep. Koqi ranks every home by how long the owners have held it, whether they live there and what has sold nearby, then turns the top of the list into a mailer file or a walking route."
+          shots={[
+            { src: "/media/app-farm-areas.webp", alt: "Draw a farm area" },
+            { src: "/media/app-find-business.webp", alt: "Find new business from a list" },
+          ]}
+        />
+        <FeatureRow
+          id="campaigns"
+          dark
+          flip
+          eyebrow="Campaigns"
+          title="Outreach with substance."
+          dim="Not mail merge."
+          body="Koqi drafts letters and emails backed by real property data and market context. Choose a farm area or a list and Koqi tailors the message to each person. Campaigns go out through your connected Gmail after you review them. Unsubscribes are always honored."
+          shots={[{ src: "/media/app-leads.webp", alt: "Campaign audience and leads" }]}
+        />
+        <Closing />
       </main>
     </>
   );

@@ -85,13 +85,26 @@ export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-stone-bg px-6 py-24" id="faq">
-      <div className="mx-auto max-w-[720px]">
-        <h2 className="mb-12 font-display text-4xl text-ink">
-          Frequently Asked Questions
-        </h2>
+    <section className="bg-[#F5F5F4] px-6 py-28 md:py-32" id="faq">
+      <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-[1fr_1.6fr]">
+        <div>
+          <p className="label flex items-center gap-2 text-ink/50">
+            <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
+            Questions
+          </p>
+          <h2 className="headline mt-5 text-4xl text-ink md:text-[48px]">
+            What agents ask first.
+          </h2>
+          <p className="mt-5 max-w-[320px] text-[15px] leading-relaxed text-ink/55">
+            Anything else, write to{" "}
+            <a href="mailto:hello@koqi.ai" className="text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-ink">
+              hello@koqi.ai
+            </a>
+            .
+          </p>
+        </div>
 
-        <div className="divide-y divide-stone-200" role="list">
+        <div className="divide-y divide-ink/10 border-y border-ink/10" role="list">
           {faqs.map((faq, i) => (
             <div key={i} role="listitem">
               <button
@@ -99,7 +112,8 @@ export function FAQ() {
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
                 aria-expanded={openIndex === i ? "true" : "false"}
                 aria-controls={`faq-answer-${i}`}
-                className="flex w-full items-center justify-between py-6 text-left text-lg font-medium text-ink transition-colors hover:text-accent"
+                id={`faq-question-${i}`}
+                className="flex w-full items-center justify-between py-5 text-left text-[17px] font-medium text-ink transition-colors hover:text-ink/70"
               >
                 <span>{faq.question}</span>
                 <span className="ml-4 text-muted" aria-hidden="true">
@@ -113,11 +127,11 @@ export function FAQ() {
                 aria-labelledby={`faq-question-${i}`}
                 className="overflow-hidden transition-all duration-300"
                 style={{
-                  maxHeight: openIndex === i ? "300px" : "0",
+                  maxHeight: openIndex === i ? "480px" : "0",
                   opacity: openIndex === i ? 1 : 0,
                 }}
               >
-                <p className="pb-6 text-base leading-relaxed text-muted">
+                <p className="pb-6 pr-8 text-[15px] leading-relaxed text-ink/60">
                   {faq.answer}
                 </p>
               </div>

@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { Inter, Fraunces } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { LenisProvider } from "@/components/LenisProvider";
 import { MotionProvider } from "@/components/MotionProvider";
-import { CursorGlow } from "@/components/CursorGlow";
 import {
   organizationSchema,
   webSiteSchema,
@@ -11,17 +10,15 @@ import {
 } from "@/lib/schema";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const geist = Geist({
+  variable: "--font-geist",
   subsets: ["latin"],
-  weight: ["400", "500"],
   display: "swap",
 });
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
   subsets: ["latin"],
-  weight: ["500"],
   display: "swap",
 });
 
@@ -88,16 +85,9 @@ export const metadata: Metadata = {
       "Every morning, Koqi hands you the homeowners worth calling today, with the reason and an opener. Free during beta.",
     creator: "@koqiai",
   },
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/icon.svg",
-  },
   category: "technology",
   other: {
-    "theme-color": "#2A9D8F",
+    "theme-color": "#0EA5E9",
   },
 };
 
@@ -109,10 +99,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${fraunces.variable} antialiased`}
+      className={`${geist.variable} ${geistMono.variable} antialiased`}
     >
       <head>
-        <meta name="theme-color" content="#2A9D8F" />
+        <meta name="theme-color" content="#0EA5E9" />
         <link rel="canonical" href={SITE_URL} />
         <script
           type="application/ld+json"
@@ -142,7 +132,6 @@ export default function RootLayout({
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
         <MotionProvider>
-          <CursorGlow />
           <LenisProvider>{children}</LenisProvider>
         </MotionProvider>
       </body>
