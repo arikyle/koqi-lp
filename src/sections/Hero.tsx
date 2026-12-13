@@ -110,7 +110,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.9, ease: headlineEase }}
           className="max-w-[520px] text-lg leading-relaxed text-white/90"
         >
-          Every morning Koqi reads your CRM, the MLS and the CMAs you have
+          Every morning Koqi reads your CRM, recent local sales and the CMAs you have
           shared, and hands you the homeowners worth calling today, with the
           reason and the opener. You make the call. Nothing goes out without
           your approval.
@@ -136,7 +136,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1.3, ease: headlineEase }}
           className="mt-8 text-sm text-white/60"
         >
-          Live MLS data · Your CRM, ranked in five minutes · Built for California agents
+          Live market data · Your CRM, ranked in five minutes · Built for California agents
         </motion.div>
       </motion.div>
 

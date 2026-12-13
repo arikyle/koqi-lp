@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is Koqi and how does it work?",
     answer:
-      "Koqi is a prospecting app for listing agents. It reads your CRM, recent MLS sales near your homeowners and the CMAs you have shared, and each morning hands you up to three homeowners worth calling, with the reason and an opener. Your CMAs, contacts and follow-ups live in the same place, and Koqi AI prepares the work. Nothing is sent until you approve it.",
+      "Koqi is a prospecting app for listing agents. It reads your CRM, recent sales near your homeowners and the CMAs you have shared, and each morning hands you up to three homeowners worth calling, with the reason and an opener. Your CMAs, contacts and follow-ups live in the same place, and Koqi AI prepares the work. Nothing is sent until you approve it.",
   },
   {
     question: "What is CRM X-Ray?",
@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "What is the CMA tool?",
     answer:
-      "Koqi's CMA (Comparative Market Analysis) walks you from the subject property to a client-ready report: comparable sales from live MLS data, your read of the home, a value you can explain, and pricing positions for the conversation. Share it as a live link or a branded PDF. Each finished CMA also builds your pricing record.",
+      "Koqi's CMA (Comparative Market Analysis) walks you from the subject property to a client-ready report: recent comparable sales, your read of the home, a value you can explain, and pricing positions for the conversation. Share it as a live link or a branded PDF. Each finished CMA also builds your pricing record.",
   },
   {
     question: "Which CRMs does Koqi integrate with?",
@@ -47,7 +47,7 @@ const faqs = [
   {
     question: "What does Koqi AI do?",
     answer:
-      "Koqi AI works from your contacts, deals, notes and live MLS data. It finds the next conversation worth having, turns a voice note into a CMA and a follow-up, drafts outreach in your voice and preps appointments. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
+      "Koqi AI works from your contacts, deals, notes and live market data. It finds the next conversation worth having, turns a voice note into a CMA and a follow-up, drafts outreach in your voice and preps appointments. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
   },
   {
     question: "How do pricing estimates work?",

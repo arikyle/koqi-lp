@@ -7,7 +7,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const pillars = [
   {
     label: "Price",
-    body: "A CMA you can defend, built from live MLS comps and your own read of the home.",
+    body: "A CMA you can defend, built from recent comparable sales and your own read of the home.",
   },
   {
     label: "Prove",
@@ -42,7 +42,7 @@ export function Platform() {
             Your comps, contacts, deals, estimates, and market history live in
             one place, and Koqi AI works across all of it. Ask about a
             listing and the answer draws on your pipeline, your past estimates,
-            and live MLS data at once. Your contacts and notes stay yours.
+            and live market data at once. Your contacts and notes stay yours.
             Nothing sits in a silo.
           </p>
         </motion.div>

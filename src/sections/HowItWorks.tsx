@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const steps = [
-  "Download Koqi and choose your MLS.",
+  "Download Koqi and choose your market.",
   "Connect Follow Up Boss or Lofty, or import your contacts. CRM X-Ray gives you your first three calls.",
   "Turn on the 8 AM brief. Koqi watches sales near your homeowners and the CMAs you share.",
   "Make the calls. Tap Booked appt when one lands, so you can see what is working.",

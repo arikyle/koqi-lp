@@ -121,7 +121,7 @@ export function Conversation() {
             Your call list is ready.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-white/70">
-            Koqi AI works from your contacts, the MLS and the CMAs you have
+            Koqi AI works from your contacts, recent local sales and the CMAs you have
             shared. It finds the conversation worth having, prepares it, and
             stops. Nothing goes out until you say so.
           </p>

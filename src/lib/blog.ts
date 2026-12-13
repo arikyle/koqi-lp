@@ -1488,7 +1488,7 @@ What you leave behind matters. A clean report with your branding, the homes pict
 
 ## How Koqi Helps
 
-Koqi builds the CMA with you. It brings comparable sales from live MLS data, asks for your read of the home, and produces a report in your branding as a live link or a PDF. Change your read and the report follows, so the number on the page is always one you can explain.
+Koqi builds the CMA with you. It brings recent comparable sales, asks for your read of the home, and produces a report in your branding as a live link or a PDF. Change your read and the report follows, so the number on the page is always one you can explain.
 
 ## The Standard to Aim For
 
@@ -1600,7 +1600,7 @@ If you are evaluating a tool that works alongside your CRM, ask three questions.
 
 ## How Koqi Handles It
 
-Koqi connects to Follow Up Boss and Lofty. Your contacts, deals, notes and call logs come into Koqi on a schedule, one way. Koqi never writes to your CRM. Koqi AI reads those records alongside live MLS data, so when it suggests a follow-up, the reason is real and the draft is waiting for you to approve.
+Koqi connects to Follow Up Boss and Lofty. Your contacts, deals, notes and call logs come into Koqi on a schedule, one way. Koqi never writes to your CRM. Koqi AI reads those records alongside live market data, so when it suggests a follow-up, the reason is real and the draft is waiting for you to approve.
 
 ## Start Small
 

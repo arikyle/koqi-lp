@@ -59,7 +59,7 @@ export function softwareApplicationSchema() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "iOS, Android, Web",
     description:
-      "Koqi is a prospecting app for real estate listing agents. Every morning it reads the agent's CRM, recent MLS sales near their homeowners and activity on shared CMAs, and hands them up to three homeowners worth calling, with the reason and an opener. Nothing is sent without the agent's approval.",
+      "Koqi is a prospecting app for real estate listing agents. Every morning it reads the agent's CRM, recent sales near their homeowners and activity on shared CMAs, and hands them up to three homeowners worth calling, with the reason and an opener. Nothing is sent without the agent's approval.",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -168,8 +168,8 @@ export function howToSchema() {
     step: [
       {
         "@type": "HowToStep",
-        name: "Download Koqi and choose your MLS",
-        text: "Install the Koqi app and pick the MLS you work in.",
+        name: "Download Koqi and choose your market",
+        text: "Install the Koqi app and pick the market you work in.",
       },
       {
         "@type": "HowToStep",

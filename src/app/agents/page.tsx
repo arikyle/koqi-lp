@@ -108,7 +108,7 @@ export default function AgentsPage() {
               transition={{ duration: 0.6, delay: 0.3, ease }}
               className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-white/60"
             >
-              Koqi reads your contacts against the MLS every morning and hands
+              Koqi reads your contacts against recent local sales every morning and hands
               you the homeowners worth calling today: a sale on their street,
               years of equity, a CMA they keep opening. You get the reason and
               the opener. You make the call.
