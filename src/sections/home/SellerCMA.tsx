@@ -24,7 +24,7 @@ export function SellerCMA() {
           <h2 className="headline mt-5 text-4xl md:text-[56px]">
             A CMA the seller
             <br />
-            <span className="serif-em text-[#1C7A6E]">keeps opening.</span>
+            <span className="text-ink/40">keeps opening.</span>
           </h2>
           <p className="mt-6 max-w-[470px] text-[17px] leading-relaxed text-ink/60">
             Every CMA you share is a live page, not a PDF that gets filed. Sellers test a list price and see what
@@ -46,7 +46,7 @@ export function SellerCMA() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <div className="rounded-[26px] border border-ink/[0.08] bg-[#F7F5F1] p-3 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.35)]">
+          <div className="rounded-[26px] border border-ink/[0.08] bg-[#FAFAF9] p-3 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.35)]">
             <div className="rounded-[20px] border border-ink/[0.06] bg-white p-6 md:p-8">
               <div className="flex items-start justify-between gap-4">
                 <div>
@@ -64,7 +64,7 @@ export function SellerCMA() {
                 </div>
                 <div className="relative mt-5">
                   <div className="h-1.5 rounded-full bg-ink/[0.08]" />
-                  <div className="absolute left-0 top-0 h-1.5 rounded-full bg-[#2A9D8F]" style={{ width: `${pct}%` }} />
+                  <div className="absolute left-0 top-0 h-1.5 rounded-full bg-[#0EA5E9]" style={{ width: `${pct}%` }} />
                   <input
                     type="range"
                     min={LOW}
@@ -74,7 +74,7 @@ export function SellerCMA() {
                     onChange={(e) => setPrice(Number(e.target.value))}
                     aria-label="Test a list price"
                     aria-valuetext={money(price)}
-                    className="absolute inset-x-0 -top-2.5 h-6 w-full cursor-pointer appearance-none bg-transparent [&::-moz-range-thumb]:h-5 [&::-moz-range-thumb]:w-5 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-ink [&::-webkit-slider-thumb]:h-5 [&::-webkit-slider-thumb]:w-5 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-ink [&::-webkit-slider-thumb]:shadow-[0_0_0_5px_rgba(42,157,143,0.2)]"
+                    className="absolute inset-x-0 -top-2.5 h-6 w-full cursor-pointer appearance-none bg-transparent [&::-moz-range-thumb]:h-5 [&::-moz-range-thumb]:w-5 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-ink [&::-webkit-slider-thumb]:h-5 [&::-webkit-slider-thumb]:w-5 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-ink [&::-webkit-slider-thumb]:shadow-[0_0_0_5px_rgba(14, 165, 233,0.2)]"
                   />
                 </div>
                 <div className="mt-3 flex justify-between text-[11px] text-ink/40">
@@ -83,9 +83,9 @@ export function SellerCMA() {
                 </div>
               </div>
 
-              <div className="mt-8 rounded-2xl bg-[#0B0D0D] p-6 text-white">
+              <div className="mt-8 rounded-2xl bg-[#0C0A09] p-6 text-white">
                 <p className="label text-white/50">Estimated net proceeds</p>
-                <p className="headline mt-2 text-[44px] tabular-nums text-[#7FD8CB]" aria-live="polite">
+                <p className="headline mt-2 text-[44px] tabular-nums text-[#7DD3FC]" aria-live="polite">
                   {money(net)}
                 </p>
                 <dl className="mt-5 space-y-2 border-t border-white/10 pt-4 text-[13px]">

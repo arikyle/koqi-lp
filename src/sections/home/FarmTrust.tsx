@@ -18,7 +18,7 @@ const principles = [
 
 export function FarmTrust() {
   return (
-    <section className="relative bg-[#0B0D0D] px-6 py-28 text-white md:py-36">
+    <section className="relative bg-[#0C0A09] px-6 py-28 text-white md:py-36">
       <div className="mx-auto max-w-[1200px]">
         <div className="grid gap-16 lg:grid-cols-[1fr_1fr] lg:items-center">
           <Reveal className="order-2 lg:order-1">
@@ -74,7 +74,7 @@ export function FarmTrust() {
           </Reveal>
           <div className="mt-14 grid gap-px overflow-hidden rounded-[22px] border border-white/[0.08] bg-white/[0.08] sm:grid-cols-2 lg:grid-cols-4">
             {principles.map(([t, b], i) => (
-              <Reveal key={t} delay={i * 0.05} className="bg-[#0E1111] p-6">
+              <Reveal key={t} delay={i * 0.05} className="bg-[#151311] p-6">
                 <span className="label text-white/30">0{i + 1}</span>
                 <h3 className="mt-8 text-[17px] font-medium">{t}</h3>
                 <p className="mt-2 text-[14px] leading-relaxed text-white/50">{b}</p>

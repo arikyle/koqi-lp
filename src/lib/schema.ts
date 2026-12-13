@@ -6,7 +6,7 @@ export function organizationSchema() {
     "@type": "Organization",
     name: "Koqi",
     url: SITE_URL,
-    logo: `${SITE_URL}/Koqi-Gradient.svg`,
+    logo: `${SITE_URL}/koqi-logo.svg`,
     description:
       "Prospecting app for real estate listing agents. Koqi finds the homeowners worth calling today in an agent's own CRM, with the reason and an opener, and turns conversations into seller CMAs and follow-ups.",
     email: "hello@koqi.ai",
@@ -37,7 +37,7 @@ export function webSiteSchema() {
       name: "Koqi",
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}/Koqi-Gradient.svg`,
+        url: `${SITE_URL}/koqi-logo.svg`,
       },
     },
     potentialAction: {
@@ -148,7 +148,7 @@ export function blogPostSchema(post: {
       name: "Koqi",
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}/Koqi-Gradient.svg`,
+        url: `${SITE_URL}/koqi-logo.svg`,
       },
     },
     mainEntityOfPage: {

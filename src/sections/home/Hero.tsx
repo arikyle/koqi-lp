@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ease } from "./Reveal";
 import { AppleIcon } from "@/components/AppStoreBadge";
+import { BgVideo } from "./BgVideo";
 
 const APP_STORE_URL = "https://apps.apple.com/app/koqi/id6761737958";
 
@@ -54,15 +55,15 @@ function Radar() {
             width="18"
             height="18"
             rx="4"
-            fill={on ? "rgba(61,191,174,0.9)" : "rgba(255,255,255,0.1)"}
+            fill={on ? "rgba(56, 189, 248,0.9)" : "rgba(255,255,255,0.1)"}
           />
         );
       })}
-      <circle cx="220" cy="140" r="26" fill="none" stroke="#3DBFAE" strokeWidth="1.2" className="ping-ring" />
-      <circle cx="220" cy="140" r="26" fill="none" stroke="#3DBFAE" strokeWidth="1.2" className="ping-ring" style={{ animationDelay: "1.4s" }} />
-      <circle cx="220" cy="140" r="90" fill="none" stroke="rgba(61,191,174,0.25)" strokeDasharray="3 5" />
-      <rect x="208" y="128" width="24" height="24" rx="5" fill="#F7F5F1" />
-      <text x="220" y="176" textAnchor="middle" fill="rgba(255,255,255,0.55)" fontSize="9" fontFamily="var(--font-jb-mono)" letterSpacing="0.08em">
+      <circle cx="220" cy="140" r="26" fill="none" stroke="#38BDF8" strokeWidth="1.2" className="ping-ring" />
+      <circle cx="220" cy="140" r="26" fill="none" stroke="#38BDF8" strokeWidth="1.2" className="ping-ring" style={{ animationDelay: "1.4s" }} />
+      <circle cx="220" cy="140" r="90" fill="none" stroke="rgba(56, 189, 248,0.25)" strokeDasharray="3 5" />
+      <rect x="208" y="128" width="24" height="24" rx="5" fill="#FAFAF9" />
+      <text x="220" y="176" textAnchor="middle" fill="rgba(255,255,255,0.55)" fontSize="9" fontFamily="var(--font-geist-mono)" letterSpacing="0.08em">
         SOLD · $1.94M
       </text>
     </svg>
@@ -75,8 +76,8 @@ function BriefConsole() {
       <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-3.5">
         <div className="flex items-center gap-2.5">
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full rounded-full bg-[#3DBFAE] opacity-60 motion-safe:animate-ping" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#3DBFAE]" />
+            <span className="absolute inline-flex h-full w-full rounded-full bg-[#38BDF8] opacity-60 motion-safe:animate-ping" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#38BDF8]" />
           </span>
           <span className="label text-white/70">Morning brief</span>
         </div>
@@ -95,7 +96,7 @@ function BriefConsole() {
             <div className="min-w-0 flex-1">
               <div className="flex items-baseline justify-between gap-3">
                 <p className="text-[15px] font-medium text-white">{c.name}</p>
-                <span className="font-[family-name:var(--font-jb-mono)] text-xs text-[#3DBFAE]">{c.score}</span>
+                <span className="font-[family-name:var(--font-geist-mono)] text-xs text-[#38BDF8]">{c.score}</span>
               </div>
               <p className="mt-0.5 text-[13px] leading-snug text-white/60">{c.why}</p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
@@ -119,11 +120,17 @@ function BriefConsole() {
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#0B0D0D] text-white">
+    <section className="relative overflow-hidden bg-[#0C0A09] text-white">
+      <div className="absolute inset-0">
+        <BgVideo src="/media/hero.mp4" poster="/media/hero-poster.jpg" />
+      </div>
+      <div className="absolute inset-0 bg-[#0C0A09]/70" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0C0A09] via-[#0C0A09]/75 to-[#0C0A09]/30" />
+      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0C0A09] to-transparent" />
       <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_70%_40%,black,transparent_70%)]" />
       <div
         className="pointer-events-none absolute -right-40 top-10 h-[640px] w-[640px] rounded-full opacity-40 blur-3xl"
-        style={{ background: "radial-gradient(circle, rgba(42,157,143,0.35), transparent 65%)" }}
+        style={{ background: "radial-gradient(circle, rgba(14, 165, 233,0.35), transparent 65%)" }}
       />
 
       <div className="relative mx-auto grid max-w-[1200px] items-center gap-14 px-6 pb-20 pt-32 md:pb-28 md:pt-40 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
@@ -134,7 +141,7 @@ export function Hero() {
             transition={{ duration: 0.6, ease }}
             className="label flex items-center gap-2 text-white/55"
           >
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#3DBFAE]" aria-hidden="true" />
+            <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
             Prospecting for listing agents
           </motion.p>
           <h1 className="headline mt-6 text-[44px] sm:text-6xl lg:text-[76px]">
@@ -152,7 +159,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.22, ease }}
             >
-              is <span className="serif-em text-[#7FD8CB]">already</span> in your contacts.
+              is already in your contacts.
             </motion.span>
           </h1>
           <motion.p

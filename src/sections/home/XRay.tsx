@@ -25,8 +25,8 @@ function Count({ to, start }: { to: number; start: boolean }) {
 const rows = [
   { label: "Contacts read", value: 2480, pct: 100, tone: "bg-white/25" },
   { label: "Reachable homeowners", value: 1312, pct: 53, tone: "bg-white/40" },
-  { label: "Worth a call this month", value: 62, pct: 12, tone: "bg-[#2A9D8F]/70" },
-  { label: "Today", value: 3, pct: 4, tone: "bg-[#3DBFAE]" },
+  { label: "Worth a call this month", value: 62, pct: 12, tone: "bg-[#0EA5E9]/70" },
+  { label: "Today", value: 3, pct: 4, tone: "bg-[#38BDF8]" },
 ];
 
 const buckets = [
@@ -41,7 +41,7 @@ export function XRay() {
   const inView = useInView(ref, { once: true, margin: "-120px" });
 
   return (
-    <section className="relative overflow-hidden bg-[#0B0D0D] px-6 py-28 text-white md:py-36">
+    <section className="relative overflow-hidden bg-[#0C0A09] px-6 py-28 text-white md:py-36">
       <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_30%_50%,black,transparent_70%)]" />
       <div className="relative mx-auto grid max-w-[1200px] gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <Reveal>
@@ -63,7 +63,7 @@ export function XRay() {
         <div ref={ref} className="panel rounded-[22px] p-6 md:p-8">
           <div className="flex items-center justify-between">
             <span className="label text-white/60">X-Ray · Sample CRM</span>
-            <span className="label text-[#3DBFAE]">{inView ? "Complete" : "Reading"}</span>
+            <span className="label text-[#38BDF8]">{inView ? "Complete" : "Reading"}</span>
           </div>
           <div className="mt-8 space-y-5">
             {rows.map((r, i) => (
@@ -87,7 +87,7 @@ export function XRay() {
           </div>
           <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-4">
             {buckets.map(([n, l]) => (
-              <div key={l} className="bg-[#101313] p-4">
+              <div key={l} className="bg-[#151311] p-4">
                 <div className="headline text-xl text-white">{n}</div>
                 <div className="mt-1 text-[11px] leading-snug text-white/45">{l}</div>
               </div>

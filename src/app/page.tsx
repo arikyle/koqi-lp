@@ -3,6 +3,7 @@ import { Hero } from "@/sections/home/Hero";
 import { Signals } from "@/sections/home/Signals";
 import { DayTimeline } from "@/sections/home/DayTimeline";
 import { XRay } from "@/sections/home/XRay";
+import { StreetBand } from "@/sections/home/StreetBand";
 import { SellerCMA } from "@/sections/home/SellerCMA";
 import { FarmTrust } from "@/sections/home/FarmTrust";
 import { ProofBand } from "@/sections/home/ProofBand";
@@ -17,6 +18,7 @@ export default function Home() {
         <Hero />
         <Signals />
         <DayTimeline />
+        <StreetBand />
         <XRay />
         <SellerCMA />
         <FarmTrust />

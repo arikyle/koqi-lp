@@ -85,11 +85,11 @@ export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-[#F4F2EE] px-6 py-28 md:py-32" id="faq">
+    <section className="bg-[#F5F5F4] px-6 py-28 md:py-32" id="faq">
       <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-[1fr_1.6fr]">
         <div>
           <p className="label flex items-center gap-2 text-ink/50">
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#3DBFAE]" aria-hidden="true" />
+            <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
             Questions
           </p>
           <h2 className="headline mt-5 text-4xl text-ink md:text-[48px]">

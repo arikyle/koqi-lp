@@ -31,7 +31,7 @@ export function Reveal({
 export function Eyebrow({ children, dark = true }: { children: React.ReactNode; dark?: boolean }) {
   return (
     <p className={`label flex items-center gap-2 ${dark ? "text-white/50" : "text-ink/50"}`}>
-      <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#3DBFAE]" aria-hidden="true" />
+      <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
       {children}
     </p>
   );

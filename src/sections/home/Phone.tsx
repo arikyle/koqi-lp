@@ -6,7 +6,7 @@ import { ease } from "./Reveal";
 export function Phone({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
   return (
     <div className={`relative ${className}`}>
-      <div className="relative rounded-[46px] bg-[#1b1e1e] p-[9px] shadow-[0_50px_100px_-30px_rgba(0,0,0,0.65),0_0_0_1px_rgba(255,255,255,0.08)_inset]">
+      <div className="relative rounded-[46px] bg-[#1C1917] p-[9px] shadow-[0_50px_100px_-30px_rgba(0,0,0,0.65),0_0_0_1px_rgba(255,255,255,0.08)_inset]">
         <div className="relative overflow-hidden rounded-[38px] bg-white" style={{ aspectRatio: "660 / 1428" }}>
           <AnimatePresence mode="sync" initial={false}>
             <motion.img

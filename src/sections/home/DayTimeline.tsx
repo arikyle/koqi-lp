@@ -65,7 +65,7 @@ export function DayTimeline() {
   }, []);
 
   return (
-    <section id="day" className="relative bg-[#F4F2EE] px-6 py-28 text-ink md:py-36">
+    <section id="day" className="relative bg-[#F5F5F4] px-6 py-28 text-ink md:py-36">
       <div className="grid-bg-light pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent_30%)]" />
       <div className="relative mx-auto max-w-[1200px]">
         <Reveal className="max-w-[720px]">
@@ -91,7 +91,7 @@ export function DayTimeline() {
               >
                 <span
                   className={`absolute left-0 top-1/2 hidden h-[11px] w-[11px] -translate-y-1/2 rounded-full border-2 transition-colors duration-500 lg:block ${
-                    active === i ? "border-[#2A9D8F] bg-[#2A9D8F]" : "border-ink/20 bg-[#F4F2EE]"
+                    active === i ? "border-[#0EA5E9] bg-[#0EA5E9]" : "border-ink/20 bg-[#F5F5F4]"
                   }`}
                   aria-hidden="true"
                 />
@@ -101,7 +101,7 @@ export function DayTimeline() {
                   <div className="flex items-center gap-3">
                     <span className="label text-ink">{s.time}</span>
                     <span className="h-px w-6 bg-ink/20" />
-                    <span className="label text-[#1C7A6E]">{s.tag}</span>
+                    <span className="label text-[#0369A1]">{s.tag}</span>
                   </div>
                   <h3 className="headline mt-4 text-[30px] md:text-[40px]">{s.title}</h3>
                   <p className="mt-4 max-w-[480px] text-[17px] leading-relaxed text-ink/60">{s.body}</p>

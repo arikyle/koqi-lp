@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
+import { KoqiLogo } from "@/components/KoqiLogo";
 
 const navLinks = [
   { href: "/agents", label: "Agents" },
@@ -92,20 +93,16 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
         <div
           className={`mx-auto flex max-w-[1200px] items-center justify-between rounded-full border py-2 pl-4 pr-2 transition-all duration-500 sm:pl-5 ${
             scrolled
-              ? "border-black/[0.06] bg-[#F7F5F1]/80 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.18)] backdrop-blur-xl"
+              ? "border-black/[0.06] bg-[#FAFAF9]/80 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.18)] backdrop-blur-xl"
               : atTop
                 ? "border-transparent bg-transparent"
-                : "border-white/[0.08] bg-[#0B0D0D]/70 backdrop-blur-xl"
+                : "border-white/[0.08] bg-[#0C0A09]/70 backdrop-blur-xl"
           }`}
         >
         <Link href="/" className="group flex items-center" aria-label="Koqi home">
-          <img
-            src="/Koqi-BW.svg"
-            alt="Koqi"
-            width={40}
-            height={40}
-            className={`h-10 w-auto transition-opacity duration-300 group-hover:opacity-80 ${
-              scrolled ? "" : "invert"
+          <KoqiLogo
+            className={`h-7 w-auto transition-colors duration-300 group-hover:opacity-80 ${
+              scrolled ? "text-ink" : "text-white"
             }`}
           />
         </Link>
@@ -153,7 +150,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
               } ${
                 scrolled
                   ? "border-stone-200 bg-stone-bg/95 shadow-lg backdrop-blur-xl"
-                  : "border-white/10 bg-[#1A1A1A]/90 shadow-2xl backdrop-blur-xl"
+                  : "border-white/10 bg-[#1C1917]/90 shadow-2xl backdrop-blur-xl"
               }`}
             >
               {resourceLinks.map((link) => (
@@ -226,7 +223,7 @@ export function Nav({ initialTone = "dark" }: { initialTone?: "dark" | "light" }
       </nav>
 
       {menuOpen && (
-        <div className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#0A0A0A]/95 backdrop-blur-md md:hidden">
+        <div className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#0C0A09]/95 backdrop-blur-md md:hidden">
           <div className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <Link
