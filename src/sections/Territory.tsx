@@ -29,18 +29,18 @@ export function Territory() {
           className="text-center"
         >
           <h2 className="font-display text-[28px] leading-snug text-ink sm:text-4xl md:text-[48px] md:leading-tight">
-            Find your next client before they call someone else.
+            Working a farm? Start with the doors most likely to open.
           </h2>
 
           <p className="mx-auto mt-8 max-w-[640px] text-lg leading-relaxed text-ink/80">
-            Draw the neighborhood you want to own. Koqi keeps its market
-            report current, shows you the people in it, and drafts the
-            outreach for you to review. &ldquo;I know this area&rdquo; becomes
-            something you can show a seller.
+            Draw the neighborhood you want to own, or upload the list from your
+            title rep. Koqi ranks the homes by how long the owners have held
+            them, whether they live there and what has sold nearby, then turns
+            the top of the list into a mailer file or a walking route.
           </p>
 
           <p className="mt-4 text-lg font-medium text-ink">
-            Your farm, your market, your next conversation. In one place.
+            Every ranked home shows its reasons. No black box.
           </p>
         </motion.div>
 
@@ -54,7 +54,7 @@ export function Territory() {
           <div style={{ transform: "rotate(-4deg) translateY(12px)" }}>
             <IPhoneFrame screens={leftScreens} interval={4000} />
           </div>
-          <div style={{ transform: "rotate(4deg) translateY(12px)" }}>
+          <div className="hidden md:block" style={{ transform: "rotate(4deg) translateY(12px)" }}>
             <IPhoneFrame screens={rightScreens} interval={4500} />
           </div>
         </motion.div>

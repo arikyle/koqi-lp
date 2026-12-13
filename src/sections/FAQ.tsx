@@ -7,7 +7,22 @@ const faqs = [
   {
     question: "What is Koqi and how does it work?",
     answer:
-      "Koqi is a workspace for real estate agents. Your CMAs, contacts, leads, deals, listings and client collections live in one place, and Koqi AI works across all of it. Each day it points you to the one thing worth your time, prepares the work, and waits for your approval before anything is sent. Your pricing accuracy builds into one score called ACCS.",
+      "Koqi is a prospecting app for listing agents. It reads your CRM, recent MLS sales near your homeowners and the CMAs you have shared, and each morning hands you up to three homeowners worth calling, with the reason and an opener. Your CMAs, contacts and follow-ups live in the same place, and Koqi AI prepares the work. Nothing is sent until you approve it.",
+  },
+  {
+    question: "What is CRM X-Ray?",
+    answer:
+      "CRM X-Ray is the first thing you see after your contacts come in. Koqi sorts the whole list into people worth calling (a nearby sale, a past client with years of equity, a warm lead gone quiet), people it needs one more fact about, and noise like vendors and do-not-contacts. Then it gives you three calls to start with.",
+  },
+  {
+    question: "What is the morning brief?",
+    answer:
+      "A push at 8 AM on weekdays (you can change the time or pause it) with up to three ranked calls. It checks your CRM commitments and appointments, homes that just sold near your homeowners, and activity on CMAs you shared. Each call comes with the reason and a suggested opener.",
+  },
+  {
+    question: "Will I know when a homeowner opens my CMA?",
+    answer:
+      "Yes. Shared CMAs are live links. When a homeowner opens one again or tests a list price on the net proceeds slider, it shows up in your brief. The report tells homeowners about this activity, and they can opt out from the report itself.",
   },
   {
     question: "What is the ACCS score?",
@@ -32,7 +47,7 @@ const faqs = [
   {
     question: "What does Koqi AI do?",
     answer:
-      "Koqi AI works from your contacts, deals, notes and live MLS data. It preps meetings, drafts follow-ups, builds client collections and starts CMAs. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
+      "Koqi AI works from your contacts, deals, notes and live MLS data. It finds the next conversation worth having, turns a voice note into a CMA and a follow-up, drafts outreach in your voice and preps appointments. Anything that leaves your account, like an email or a calendar invite, waits as a draft until you approve it.",
   },
   {
     question: "How do pricing estimates work?",
@@ -57,7 +72,7 @@ const faqs = [
   {
     question: "How is Koqi different from a real estate CRM?",
     answer:
-      "A CRM stores your business: calls made, emails sent, appointments booked. Koqi runs it. Your ACCS score is an objective, verifiable measure of your pricing instincts and market expertise. The AI works across your CRM data, your estimates, and live MLS data in one place. No CRM does that.",
+      "A CRM stores your contacts. Koqi tells you which of them to call today and why: a sale on their street, years of equity, a CMA they keep opening. Keep Follow Up Boss or Lofty. Koqi reads from it and never writes back.",
   },
   {
     question: "Can I use my ACCS score for recruiting or marketing?",

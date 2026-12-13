@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const steps = [
-  "Create your account and choose your MLS.",
-  "Run a CMA on a property you know well. Check the engine against your gut.",
-  "Connect Follow Up Boss or Lofty and your contacts come with you.",
-  "Open Koqi each morning. It tells you the one thing worth your time and has the work ready.",
+  "Download Koqi and choose your MLS.",
+  "Connect Follow Up Boss or Lofty, or import your contacts. CRM X-Ray gives you your first three calls.",
+  "Turn on the 8 AM brief. Koqi watches sales near your homeowners and the CMAs you share.",
+  "Make the calls. Tap Booked appt when one lands, so you can see what is working.",
 ];
 
 export function HowItWorks() {
@@ -22,7 +22,7 @@ export function HowItWorks() {
           transition={{ duration: 0.6, ease }}
           className="font-display text-[28px] leading-snug text-white sm:text-4xl md:text-[48px] md:leading-tight"
         >
-          From download to your first CMA in one sitting.
+          From download to your first three calls in five minutes.
         </motion.h2>
 
         <div className="mx-auto mt-16 max-w-md text-left">

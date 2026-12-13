@@ -42,8 +42,8 @@ function WordReveal({
 }
 
 const paragraphs = [
-  "Your CRM stores names. Your MLS shows listings. Your inbox holds the follow-ups you meant to send.",
-  "None of it tells you what to do next. Koqi reads all of it, picks the next step, prepares the work, and hands it to you to approve.",
+  "The sellers you need are already in there. The past client who bought six years ago. The neighbor of a home that sold on Friday. The lead who asked about pricing and went quiet.",
+  "Nobody has time to find them. Koqi finds them every morning, explains why each one matters now, and gets out of the way so you can pick up the phone.",
 ];
 
 export function Tension() {
@@ -57,7 +57,7 @@ export function Tension() {
           transition={{ duration: 0.8, ease }}
           className="font-display text-4xl leading-snug text-ink md:text-[56px] md:leading-tight"
         >
-          The industry keeps handing agents more dashboards. What wins clients is showing up prepared.
+          Your CRM has thousands of names. You call the same twenty.
         </motion.h2>
 
         <motion.div

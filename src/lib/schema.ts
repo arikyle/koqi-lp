@@ -8,11 +8,13 @@ export function organizationSchema() {
     url: SITE_URL,
     logo: `${SITE_URL}/Koqi-Gradient.svg`,
     description:
-      "Performance intelligence platform for real estate agents and brokerages. Koqi quantifies agent skill, sharpens pricing instincts, and rewards continuous improvement.",
+      "Prospecting app for real estate listing agents. Koqi finds the homeowners worth calling today in an agent's own CRM, with the reason and an opener, and turns conversations into seller CMAs and follow-ups.",
     email: "hello@koqi.ai",
     sameAs: [],
     foundingDate: "2024",
     knowsAbout: [
+      "Real Estate Prospecting",
+      "Comparative Market Analysis",
       "Real Estate Agent Performance",
       "Pricing Accuracy Analytics",
       "Real Estate Technology",
@@ -29,7 +31,7 @@ export function webSiteSchema() {
     name: "Koqi",
     url: SITE_URL,
     description:
-      "Performance intelligence platform for real estate agents and brokerages.",
+      "Prospecting app for real estate listing agents.",
     publisher: {
       "@type": "Organization",
       name: "Koqi",
@@ -57,7 +59,7 @@ export function softwareApplicationSchema() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "iOS, Android, Web",
     description:
-      "Koqi is a performance intelligence platform for real estate agents. It quantifies agent skill through the ACCS (Agent Competency & Calibration Score), rewards accurate pricing estimates, and gives brokerages visibility into who is actually good — not just who is busy.",
+      "Koqi is a prospecting app for real estate listing agents. Every morning it reads the agent's CRM, recent MLS sales near their homeowners and activity on shared CMAs, and hands them up to three homeowners worth calling, with the reason and an opener. Nothing is sent without the agent's approval.",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -66,14 +68,16 @@ export function softwareApplicationSchema() {
       availability: "https://schema.org/PreOrder",
     },
     featureList: [
-      "ACCS — Agent Competency & Calibration Score",
-      "Estimate-to-Earn pricing challenges",
-      "ZIP-level market performance data",
-      "AI coaching for real estate agents",
-      "Brokerage team performance dashboards",
-      "Agent ranking and recruiting tools",
+      "CRM X-Ray: the contacts worth calling, ranked in minutes",
+      "8 AM morning brief with up to three ranked calls",
+      "Neighbor-just-sold alerts for your homeowners",
+      "Voice note to seller CMA and follow-up",
+      "Live seller CMA with a net proceeds slider",
+      "Ranked farm lists for mailers and door-knocking",
+      "Follow Up Boss and Lofty sync",
+      "ACCS pricing accuracy score",
     ],
-    screenshot: `${SITE_URL}/Dashboard.webp`,
+    screenshot: `${SITE_URL}/media/app-pro-brief.webp`,
     url: SITE_URL,
     author: {
       "@type": "Organization",
@@ -158,29 +162,29 @@ export function howToSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to Improve Your Real Estate Pricing Accuracy with Koqi",
+    name: "How to find listing appointments in your own CRM with Koqi",
     description:
-      "Use Koqi's Estimate-to-Earn system to sharpen your pricing instincts and build a verifiable performance score.",
+      "Use Koqi to find the homeowners worth calling in your contacts, get a ranked call list every morning, and turn conversations into seller CMAs.",
     step: [
       {
         "@type": "HowToStep",
-        name: "Sign up for early access",
-        text: "Join the Koqi private beta to get your ACCS score and start building your performance profile.",
+        name: "Download Koqi and choose your MLS",
+        text: "Install the Koqi app and pick the MLS you work in.",
       },
       {
         "@type": "HowToStep",
-        name: "Submit pricing estimates",
-        text: "Estimate the sale price of real properties in your market. Koqi compares your estimate to the actual sale price.",
+        name: "Bring your contacts",
+        text: "Connect Follow Up Boss or Lofty, or import your contacts. CRM X-Ray sorts them and gives you three calls to start with.",
       },
       {
         "@type": "HowToStep",
-        name: "Earn rewards for accuracy",
-        text: "The closer your estimate to the final sale price, the more you earn. Consistent accuracy raises your ACCS score.",
+        name: "Turn on the morning brief",
+        text: "Each weekday at 8 AM Koqi sends up to three ranked calls, with nearby sales, equity check-ins and CMA activity.",
       },
       {
         "@type": "HowToStep",
-        name: "Track your performance",
-        text: "Monitor your ACCS across five dimensions: pricing accuracy, confidence calibration, local specialization, property type expertise, and engagement.",
+        name: "Make the calls and log what lands",
+        text: "Call with the suggested opener, start a seller CMA by voice after the conversation, and tap Booked appt when one lands.",
       },
     ],
   };

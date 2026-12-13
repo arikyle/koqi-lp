@@ -33,10 +33,10 @@ const marketRight = [
 ];
 
 const aiScreens = [
-  { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
-  { src: "/media/app-today.webp", alt: "Today view with your next step" },
-  { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
-  { src: "/media/app-make.webp", alt: "Saved work folders" },
+  { src: "/media/app-pro-brief.webp", alt: "Morning brief with ranked calls and the reason for each" },
+  { src: "/media/app-pro-neighbor.webp", alt: "Neighbor just sold: a home closed near one of your homeowners" },
+  { src: "/media/app-pro-radar.webp", alt: "Homeowner intent radar: who opened your shared CMAs" },
+  { src: "/media/app-pro-home.webp", alt: "Koqi home with a suggested call and a Get a listing appointment starting point" },
 ];
 
 const crmLeft = [
@@ -323,13 +323,13 @@ export default function SolutionsPage() {
                   Koqi AI
                 </p>
                 <h2 className="mt-6 font-display text-[32px] leading-snug text-ink sm:text-5xl md:text-[56px] md:leading-[1.1]">
-                  One thing worth your time today. Already prepared.
+                  Three calls worth making today. Already prepared.
                 </h2>
                 <p className="mt-8 text-xl leading-relaxed text-ink/70">
-                  Ask about a neighborhood and Koqi AI brings the listings worth
-                  noting and the clients of yours who might care. It works
-                  from your contacts, your CMAs, and live MLS data.
-                  You review everything before it ships.
+                  Every weekday at 8 AM, Koqi AI checks your contacts against
+                  recent MLS sales and the CMAs you have shared, then hands you
+                  up to three calls with the reason and an opener. Ask it
+                  anything in between. You review everything before it ships.
                 </p>
                 <p className="mt-6 text-base leading-relaxed text-ink/40">
                   Nothing leaves your account without your approval.

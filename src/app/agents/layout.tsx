@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Koqi for agents",
-  description: "Show up prepared: Koqi AI drafts the work, your CMA holds up, and your record proves you price homes right.",
+  description: "Find the listing appointments already in your contacts: CRM X-Ray, an 8 AM call list, nearby-sale alerts, voice-to-CMA and live seller CMAs.",
   alternates: { canonical: "https://koqi.ai/agents" },
 };
 
