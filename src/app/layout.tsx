@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { Inter, Fraunces } from "next/font/google";
+import { Inter, Inter_Tight, Fraunces, JetBrains_Mono } from "next/font/google";
 import { LenisProvider } from "@/components/LenisProvider";
 import { MotionProvider } from "@/components/MotionProvider";
-import { CursorGlow } from "@/components/CursorGlow";
 import {
   organizationSchema,
   webSiteSchema,
@@ -18,10 +17,25 @@ const inter = Inter({
   display: "swap",
 });
 
+const interTight = Inter_Tight({
+  variable: "--font-inter-tight",
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  display: "swap",
+});
+
+const mono = JetBrains_Mono({
+  variable: "--font-jb-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
+});
+
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
   weight: ["500"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -109,7 +123,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${fraunces.variable} antialiased`}
+      className={`${inter.variable} ${interTight.variable} ${mono.variable} ${fraunces.variable} antialiased`}
     >
       <head>
         <meta name="theme-color" content="#2A9D8F" />
@@ -142,7 +156,6 @@ export default function RootLayout({
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
         <MotionProvider>
-          <CursorGlow />
           <LenisProvider>{children}</LenisProvider>
         </MotionProvider>
       </body>

@@ -1,19 +1,13 @@
 import { Nav } from "@/components/Nav";
-import { Hero } from "@/sections/Hero";
-import { Tension } from "@/sections/Tension";
-import { Conversation } from "@/sections/Conversation";
-import { CMA } from "@/sections/CMA";
-import { XRay, MorningBrief, VoiceCapture } from "@/sections/ProspectingLoop";
-import { ACCSScore } from "@/sections/ACCSScore";
-
-import { FollowUpBoss } from "@/sections/FollowUpBoss";
-import { Territory } from "@/sections/Territory";
-import { Brokerage } from "@/sections/Brokerage";
-
-import { Proof } from "@/sections/Proof";
-import { HowItWorks } from "@/sections/HowItWorks";
+import { Hero } from "@/sections/home/Hero";
+import { Signals } from "@/sections/home/Signals";
+import { DayTimeline } from "@/sections/home/DayTimeline";
+import { XRay } from "@/sections/home/XRay";
+import { SellerCMA } from "@/sections/home/SellerCMA";
+import { FarmTrust } from "@/sections/home/FarmTrust";
+import { ProofBand } from "@/sections/home/ProofBand";
 import { FAQ } from "@/sections/FAQ";
-import { FinalCTA } from "@/sections/FinalCTA";
+import { Closing } from "@/sections/home/Closing";
 
 export default function Home() {
   return (
@@ -21,20 +15,14 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <Tension />
-        <Conversation />
+        <Signals />
+        <DayTimeline />
         <XRay />
-        <MorningBrief />
-        <VoiceCapture />
-        <CMA />
-        <Territory />
-        <FollowUpBoss />
-        <ACCSScore />
-        <Proof />
-        <Brokerage />
-        <HowItWorks />
+        <SellerCMA />
+        <FarmTrust />
+        <ProofBand />
         <FAQ />
-        <FinalCTA />
+        <Closing />
       </main>
     </>
   );

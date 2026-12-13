@@ -70,6 +70,12 @@ button:focus-visible,
   --color-hero-overlay: rgba(0, 0, 0, 0.4);
   --font-display: var(--font-fraunces);
   --font-body: var(--font-inter);
+  --font-tight: var(--font-inter-tight);
+  --font-mono: var(--font-jb-mono);
+  --color-graphite: #0B0D0D;
+  --color-panel: #121515;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-signal: #3DBFAE;
 }
 
 body {
@@ -169,4 +175,49 @@ html.lenis body {
   10% { opacity: 1; }
   90% { opacity: 1; }
   100% { transform: translateY(-120px) scale(0.5); opacity: 0; }
+}
+
+/* Instrument styling for the homepage. */
+.headline {
+  font-family: var(--font-inter-tight), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+.serif-em {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.label {
+  font-family: var(--font-jb-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.grid-bg-light {
+  background-image:
+    linear-gradient(rgba(26,26,26,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,26,26,0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 1px 0 rgba(255,255,255,0.05) inset, 0 30px 80px -30px rgba(0,0,0,0.6);
+}
+@keyframes ping-ring {
+  0% { transform: scale(0.4); opacity: 0.7; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.ping-ring { animation: ping-ring 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; transform-origin: center; transform-box: fill-box; }
+@media (prefers-reduced-motion: reduce) {
+  .ping-ring { animation: none; opacity: 0.35; }
 }
