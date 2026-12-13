@@ -95,10 +95,10 @@ export default function AgentsPage() {
               transition={{ duration: 0.8, delay: 0.1, ease }}
               className="mt-6 font-display text-[36px] leading-tight text-white sm:text-5xl md:text-[72px] md:leading-[1.1]"
             >
-              You know your market.
+              The sellers are in your phone.
               <br />
               <span className="text-white/50">
-                Koqi proves it.
+                Koqi finds them.
               </span>
             </motion.h1>
 
@@ -108,11 +108,10 @@ export default function AgentsPage() {
               transition={{ duration: 0.6, delay: 0.3, ease }}
               className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-white/60"
             >
-              Koqi prepares your day, builds the CMA with you, and keeps a
-              record that proves you price homes right. Every CMA you run
-              makes you better. Every morning starts with the work already
-              done. The AI doesn&apos;t replace your instinct. It sharpens
-              it.
+              Koqi reads your contacts against the MLS every morning and hands
+              you the homeowners worth calling today: a sale on their street,
+              years of equity, a CMA they keep opening. You get the reason and
+              the opener. You make the call.
             </motion.p>
 
             <motion.div
@@ -328,20 +327,20 @@ export default function AgentsPage() {
               {[
                 {
                   screens: [
-                    { src: "/media/screen-cma-report.webp", alt: "CMA report" },
-                    { src: "/media/screen-cma-estimate.webp", alt: "CMA estimate value" },
+                    { src: "/media/app-pro-cma-net.webp", alt: "Shared seller CMA with a price slider and net proceeds" },
+                    { src: "/media/app-pro-voice.webp", alt: "Voice note turned into a CMA and a follow-up" },
                     { src: "/media/screen-cma-comp-detail.webp", alt: "Comp detail with adjustments" },
                   ],
-                  label: "Run CMAs, Build Your Score",
+                  label: "Seller CMAs",
                   interval: 4000,
                 },
                 {
                   screens: [
-                    { src: "/media/app-koqi-chat.webp", alt: "Koqi AI with the one thing worth your time today" },
-                    { src: "/media/app-today.webp", alt: "Today view with your next step" },
-                    { src: "/media/app-tasks.webp", alt: "Tasks waiting for your approval" },
+                    { src: "/media/app-pro-brief.webp", alt: "Morning brief with ranked calls and the reason for each" },
+                    { src: "/media/app-pro-neighbor.webp", alt: "Neighbor just sold: a home closed near one of your homeowners" },
+                    { src: "/media/app-pro-xray.webp", alt: "CRM X-Ray: the contacts worth calling, ranked" },
                   ],
-                  label: "AI Coaching & Insights",
+                  label: "Daily Prospecting",
                   interval: 3500,
                 },
                 {

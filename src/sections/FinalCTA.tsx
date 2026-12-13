@@ -39,9 +39,9 @@ export function FinalCTA() {
           transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           className="relative text-center font-display text-[32px] leading-snug text-white sm:text-5xl md:text-[64px] md:leading-tight"
         >
-          Your pricing instinct is an asset.
+          Your next listing appointment
           <br />
-          Start proving it.
+          is already in your phone.
         </motion.h2>
 
         <motion.p
@@ -51,7 +51,7 @@ export function FinalCTA() {
           transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
           className="relative mt-6 max-w-md text-center text-lg leading-relaxed text-white/60"
         >
-          Run a CMA, bring your contacts, and let Koqi tell you what is worth your time tomorrow morning.
+          Bring your contacts tonight. Tomorrow at 8 AM, Koqi tells you who to call and why.
         </motion.p>
 
         <motion.div
@@ -74,7 +74,7 @@ export function FinalCTA() {
           </MagneticButton>
 
           <p className="mt-2 text-sm text-white/40">
-            Free during beta. Your score starts building on day one.
+            Free during beta. California agents first.
           </p>
         </motion.div>
       </section>
@@ -101,11 +101,6 @@ export function FinalCTA() {
           </p>
           <p className="mt-2 text-center text-[10px] leading-relaxed text-muted/40">
             Koqi performance scoring technology is patent pending.
-          </p>
-          <p className="mt-2 text-center text-[10px] leading-relaxed text-muted/40">
-            *Accuracy measured against actual closing prices across California markets
-            with agent condition input provided. Individual results vary by market and
-            data availability. Benchmarked monthly against closed sales.
           </p>
         </div>
       </footer>

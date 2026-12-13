@@ -3,7 +3,7 @@ import { Hero } from "@/sections/Hero";
 import { Tension } from "@/sections/Tension";
 import { Conversation } from "@/sections/Conversation";
 import { CMA } from "@/sections/CMA";
-import { AICoach } from "@/sections/AICoach";
+import { XRay, MorningBrief, VoiceCapture } from "@/sections/ProspectingLoop";
 import { ACCSScore } from "@/sections/ACCSScore";
 
 import { FollowUpBoss } from "@/sections/FollowUpBoss";
@@ -23,10 +23,12 @@ export default function Home() {
         <Hero />
         <Tension />
         <Conversation />
-        <AICoach />
+        <XRay />
+        <MorningBrief />
+        <VoiceCapture />
         <CMA />
-        <FollowUpBoss />
         <Territory />
+        <FollowUpBoss />
         <ACCSScore />
         <Proof />
         <Brokerage />

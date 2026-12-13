@@ -9,8 +9,8 @@ import { AppStoreBadge } from "@/components/AppStoreBadge";
 const headlineEase = [0.22, 1, 0.36, 1] as const;
 
 const headlines = [
-  { text: "Clients, comps and follow-ups.", className: "text-[32px] sm:text-5xl md:text-7xl" },
-  { text: "One conversation.", className: "text-[28px] sm:text-[42px] md:text-[64px]" },
+  { text: "Your next listing", className: "text-[36px] sm:text-5xl md:text-7xl" },
+  { text: "is already in your contacts.", className: "text-[24px] sm:text-[42px] md:text-[64px]" },
 ];
 
 function FilmGrain() {
@@ -83,7 +83,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.15, ease: headlineEase }}
           className="text-xs font-medium uppercase tracking-[0.2em] text-white/50"
         >
-          The AI workspace for real estate agents
+          Prospecting for listing agents
         </motion.p>
 
         <h1 className="flex flex-col gap-0">
@@ -110,10 +110,10 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.9, ease: headlineEase }}
           className="max-w-[520px] text-lg leading-relaxed text-white/90"
         >
-          Koqi puts your CMAs, contacts, listings and pipeline in one place, with
-          Koqi AI working beside you. It tells you the one thing worth your time
-          today, drafts the work, and waits for your approval before anything
-          goes out.
+          Every morning Koqi reads your CRM, the MLS and the CMAs you have
+          shared, and hands you the homeowners worth calling today, with the
+          reason and the opener. You make the call. Nothing goes out without
+          your approval.
         </motion.p>
 
         <motion.div
@@ -136,7 +136,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1.3, ease: headlineEase }}
           className="mt-8 text-sm text-white/60"
         >
-          Median error under 7%* · Verified against real closing prices · Benchmarked monthly
+          Live MLS data · Your CRM, ranked in five minutes · Built for California agents
         </motion.div>
       </motion.div>
 

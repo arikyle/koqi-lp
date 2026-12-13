@@ -17,36 +17,36 @@ type Scenario = {
 // Sample conversations. Names, addresses and counts are illustrative.
 const scenarios: Scenario[] = [
   {
-    ask: "What is worth my time today?",
-    answer: "One thing. The Smith buyers tour on Saturday and nothing is confirmed yet.",
-    cardTitle: "Prepare for the Smith buyers",
+    ask: "Get me a listing appointment this week.",
+    answer: "Start with Maya Lin. A home closed 0.2 miles from her house on Friday.",
+    cardTitle: "Call Maya Lin today",
     items: [
-      { text: "Three homes that fit their brief, in a collection", state: "ready" },
-      { text: "Tour confirmation email, drafted in your voice", state: "ready" },
-      { text: "Notes from your last call, summarized", state: "ready" },
+      { text: "Why now: the sale on her street, and what it means for her value", state: "ready" },
+      { text: "A one-line opener you can say on the phone", state: "ready" },
+      { text: "Seller CMA for 1482 Harbor View Dr, ready to share", state: "ready" },
     ],
-    action: "Approve and send",
-    done: "Sent from your Gmail. Saved to the Smiths' record.",
+    action: "Call Maya",
+    done: "Call logged. Follow-up set for Thursday.",
   },
   {
-    ask: "Price 12 Ocean Avenue for Thursday.",
-    answer: "CMA started. I need one thing from you before the number means anything.",
-    cardTitle: "CMA for 12 Ocean Avenue",
+    ask: "I just left the Lins. Kitchen redone, moving in spring.",
+    answer: "Got it. I pulled the details out of your note. Check them before I save anything.",
+    cardTitle: "Voice note to CMA and follow-up",
     items: [
-      { text: "Comparable sales pulled from live MLS data", state: "ready" },
+      { text: "Contact, address and timeline filled in from your note", state: "ready" },
+      { text: "Seller CMA started with the 2022 kitchen remodel", state: "ready" },
       { text: "Your read of the home's condition", state: "you" },
-      { text: "Report in your branding, link and PDF", state: "ready" },
     ],
     action: "Add my read",
-    done: "Report rebuilt around your read. Ready to share.",
+    done: "CMA rebuilt around your read. Reminder set for 9 AM.",
   },
   {
-    ask: "Who in my farm should hear from me?",
-    answer: "A home on Harbor Lane closed on Friday. The neighbors will want to know.",
-    cardTitle: "Market note for the Harbor Lane farm",
+    ask: "Did anyone open my CMAs this week?",
+    answer: "Devon opened the Bayside CMA three times and moved the price slider twice.",
+    cardTitle: "Devon Ortiz is looking at the numbers",
     items: [
-      { text: "A short note on the sale and what it means", state: "ready" },
-      { text: "The owners nearby, from your farm area", state: "ready" },
+      { text: "What he looked at, and when", state: "ready" },
+      { text: "A short check-in that offers an exact net sheet", state: "ready" },
       { text: "Goes out only after you review it", state: "you" },
     ],
     action: "Review and send",
@@ -118,11 +118,12 @@ export function Conversation() {
           <h2 className="mt-6 font-display text-[32px] leading-[1.1] text-white sm:text-5xl md:text-[64px]">
             Ask once.
             <br />
-            The work is already done.
+            Your call list is ready.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-white/70">
-            Koqi AI works from your contacts, your listings and your market. It
-            prepares the next step and stops. Nothing goes out until you say so.
+            Koqi AI works from your contacts, the MLS and the CMAs you have
+            shared. It finds the conversation worth having, prepares it, and
+            stops. Nothing goes out until you say so.
           </p>
         </div>
 
@@ -146,7 +147,7 @@ export function Conversation() {
               </button>
             ))}
             <p className="mt-3 text-sm text-white/55">
-              Three sample mornings. Pick one.
+              Three sample moments. Pick one.
             </p>
           </div>
 
