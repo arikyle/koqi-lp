@@ -327,7 +327,7 @@ export default function SolutionsPage() {
                 </h2>
                 <p className="mt-8 text-xl leading-relaxed text-ink/70">
                   Every weekday at 8 AM, Koqi AI checks your contacts against
-                  recent MLS sales and the CMAs you have shared, then hands you
+                  recent local sales and the CMAs you have shared, then hands you
                   up to three calls with the reason and an opener. Ask it
                   anything in between. You review everything before it ships.
                 </p>

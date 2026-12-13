@@ -11,7 +11,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const included = [
   "Your ACCS score, built from verified sales",
   "Unlimited CMA reports with live market data",
-  "AI coach with CRM and MLS access",
+  "AI coach with your CRM and market data",
   "Follow Up Boss and Lofty integration",
   "Farm areas and prospecting",
   "AI-drafted campaigns you review before sending",

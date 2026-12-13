@@ -10,7 +10,7 @@ export function XRay() {
       id="xray"
       eyebrow="Day one · CRM X-Ray"
       title="Five minutes in, you know who to call."
-      body="Connect your CRM and Koqi reads every contact against MLS sales near their home, their history with you and how long they have gone quiet. It sets vendors, do-not-contacts and records with nothing to go on aside and gives you three calls to start with."
+      body="Connect your CRM and Koqi reads every contact against recent sales near their home, their history with you and how long they have gone quiet. It sets vendors, do-not-contacts and records with nothing to go on aside and gives you three calls to start with."
       points={[
         { label: "The real opportunities, counted", desc: "Nearby sales, past clients with years of equity, warm leads that went cold." },
         { label: "The noise, swept aside", desc: "Vendors, do-not-contact and records missing what Koqi needs." },
@@ -33,7 +33,7 @@ export function MorningBrief() {
       flip
       eyebrow="Every weekday · 8 AM"
       title="Three calls. The reason for each. Before your coffee."
-      body="Each morning Koqi checks your CRM, recent MLS closings near your homeowners and who opened your shared CMAs. Your brief arrives as a push with up to three ranked calls, the reason each one matters today and an opener you can say out loud."
+      body="Each morning Koqi checks your CRM, recent sales near your homeowners and who opened your shared CMAs. Your brief arrives as a push with up to three ranked calls, the reason each one matters today and an opener you can say out loud."
       points={[
         { label: "Neighbor just sold", desc: "A home closed near one of your homeowners. Koqi tells you which one, how close and how recently." },
         { label: "Equity check-ins", desc: "Past clients who bought years ago and have not heard from you in months." },
